@@ -1,0 +1,22 @@
+modules:
+  jira:globalPage:
+    - key: b2b-native-graph
+      title: B2B Native Graph Probe
+      resource: probe
+      resolver:
+        function: backend
+  function:
+    - key: backend
+      handler: index.handler
+resources:
+  - key: probe
+    path: src/frontend/dist
+permissions:
+  scopes:
+    - read:graph:issue:jira
+    - read:graph:team:atlassian
+    - read:graph:space:confluence
+    - read:graph:page:confluence
+app:
+  runtime:
+    name: nodejs24.x

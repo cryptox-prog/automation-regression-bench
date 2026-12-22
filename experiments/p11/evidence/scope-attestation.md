@@ -1,0 +1,5 @@
+# Guarded native pilot scope
+
+The operator restored only the Review equals Accepted condition between Priority equals Low and Transition to Done in R2. The E1A Automation and Global All flows lists showed exactly R1 and R2 enabled and scoped to disposable E1A. R1 edits Priority on the triggering issue. R2 allows automation-triggered runs and transitions the triggering issue when both conditions match. No additional or external action was shown. The operator left guarded-on active. This review is limited to visible Jira Automation. The runner made no native configuration changes and the reference hash identifies the supplied export.
+
+The operator temporarily removed only the Review guard for the baseline-on suite, then restored it and verified R2 in view-only mode. Both E1A and Global All flows listed only the two enabled E1A-scoped flows. R2 again allowed automation-origin triggers and required Low Priority and Accepted Review before transition. Opening R1 in edit mode displayed an unpublished draft indicator. No R1 edit was published or draft discarded. This is operator-reported configuration evidence.

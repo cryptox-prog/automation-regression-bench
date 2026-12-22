@@ -1,0 +1,70 @@
+{
+  "site": "one-atlas-yeam.atlassian.net",
+  "siteStatus": "active",
+  "expires": "2027-03-09",
+  "environment": "b2a-demo",
+  "registrationReused": true,
+  "jiraInstallation": "CLI confirmed complete; list showed up-to-date",
+  "project": {
+    "key": "MOBL",
+    "id": "10010",
+    "browsePreflight": true,
+    "ownerMatchesOriginalFixtureOwner": true
+  },
+  "configuredDeployment": {
+    "status": "deployed",
+    "version": "2.1.0",
+    "lint": "No issues found",
+    "sourceChanged": false
+  },
+  "browserRovoTest": "verified",
+  "externalExposureChanged": false,
+  "jiraIssuesOrAutomationChanged": false,
+  "ownerAuditDeployment": {
+    "version": "2.2.0",
+    "result": "deployed",
+    "lint": "clean",
+    "output": "boolean matches only",
+    "liveCheck": {
+      "surface": "Native Rovo",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-discover-suite",
+        "traceId": "f0fd99a4-fb87-4d2d-9d71-2a7c1d11524b",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.2.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": false,
+        "configuredOwnerMatchesAudit": true,
+        "callerMatchesOwnerAudit": false,
+        "status": "denied",
+        "reason": "record_unavailable"
+      },
+      "externalExposure": "Disabled"
+    }
+  },
+  "ownerBindingRedeployment": {
+    "version": "2.3.0",
+    "source": "User-supplied signed-in Jira account ID in workspace environment",
+    "formatValidated": true,
+    "differsFromPriorBinding": true,
+    "encrypted": true,
+    "environment": "b2a-demo",
+    "lint": "clean",
+    "ownerAuditVariableRemoved": true,
+    "browserRetest": "six correlated Native Rovo and Studio traces; both positive reads and fabricated ID verified"
+  },
+  "browserExternalMcpTest": {
+    "status": "verified",
+    "receipt": "demo-external-mcp-success-2026-12-10.json",
+    "finalExposure": "Disabled",
+    "testOAuthGrantRemoved": true
+  }
+}

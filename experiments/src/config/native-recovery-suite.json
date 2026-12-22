@@ -1,0 +1,101 @@
+{
+  "schema": 2,
+  "id": "aa99e425-65de-4d31-9e0d-a119db27af75",
+  "version": "ddecad06-2b5a-4be8-828b-5d5735f6f8e1",
+  "title": "Regression comparison suite",
+  "description": "Predeclared Jira issue regression scenarios",
+  "savedAt": "2026-12-08T17:43:20.087Z",
+  "scenarios": [
+    {
+      "schema": 1,
+      "title": "E · Direct Priority edit honors review",
+      "initial": {
+        "status": "10009",
+        "priority": "3",
+        "review": "10032",
+        "dueDate": null
+      },
+      "edits": [
+        {
+          "field": "priority",
+          "value": "4",
+          "checkpoint": {
+            "waitSeconds": 60,
+            "timeoutSeconds": 90,
+            "required": [],
+            "forbidden": [
+              {
+                "field": "status",
+                "to": "10001",
+                "actor": "automation"
+              }
+            ],
+            "assertions": [
+              {
+                "field": "status",
+                "op": "eq",
+                "value": "10009"
+              },
+              {
+                "field": "priority",
+                "op": "eq",
+                "value": "4"
+              }
+            ]
+          }
+        }
+      ],
+      "id": "97892b79-95b5-4a43-a3dc-77911b93a46a",
+      "version": "419f3a64-86a3-4035-9cde-dcd4c3d85117",
+      "savedAt": "2026-12-08T17:43:20.087Z"
+    },
+    {
+      "schema": 1,
+      "title": "C · Review edit alone leaves Priority and status unchanged",
+      "initial": {
+        "status": "10009",
+        "priority": "3",
+        "review": "10032",
+        "dueDate": null
+      },
+      "edits": [
+        {
+          "field": "review",
+          "value": "10033",
+          "checkpoint": {
+            "waitSeconds": 60,
+            "timeoutSeconds": 90,
+            "required": [],
+            "forbidden": [
+              {
+                "field": "status",
+                "to": "10001",
+                "actor": "automation"
+              }
+            ],
+            "assertions": [
+              {
+                "field": "status",
+                "op": "eq",
+                "value": "10009"
+              },
+              {
+                "field": "priority",
+                "op": "eq",
+                "value": "3"
+              },
+              {
+                "field": "review",
+                "op": "eq",
+                "value": "10033"
+              }
+            ]
+          }
+        }
+      ],
+      "id": "7831be25-c308-43d3-84b7-316768207a95",
+      "version": "d33d793f-7e15-421b-a6c1-8a94ed87b734",
+      "savedAt": "2026-12-08T17:43:20.087Z"
+    }
+  ]
+}

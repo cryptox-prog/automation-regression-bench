@@ -1,0 +1,38 @@
+{
+  "source": "Operator report of signed-in Forge Bench UI and suite receipt summary",
+  "appVersion": "6.2.0",
+  "suiteRunId": "142561bf-0deb-4c98-a6b4-60c805d8ccbb",
+  "revision": "guarded-on",
+  "completedAt": "2026-12-09T15:02:57+05:30",
+  "counts": {
+    "passed": 2,
+    "failed": 0,
+    "unresolved": 0
+  },
+  "cases": [
+    {
+      "scenario": "E \u00b7 Direct Priority edit honors review",
+      "issueKey": "E1A-34",
+      "status": "observed-pass",
+      "observed": {
+        "status": "To Do",
+        "review": "Pending",
+        "priority": "Low"
+      },
+      "change": "Priority Medium \u2192 Low"
+    },
+    {
+      "scenario": "C \u00b7 Review edit alone leaves Priority and status unchanged",
+      "issueKey": "E1A-35",
+      "status": "observed-pass",
+      "observed": {
+        "status": "To Do",
+        "review": "Accepted",
+        "priority": "Medium"
+      },
+      "change": "Review Pending \u2192 Accepted"
+    }
+  ],
+  "guardedOnLeftActive": true,
+  "limit": "No full receipts, pinned version IDs, individual HTTP status codes or hosted interruption result were supplied."
+}

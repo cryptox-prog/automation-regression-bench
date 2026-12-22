@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-10",
+  "source": "Signed-in browser packet and correlated Forge logs",
+  "environment": "b2a-demo",
+  "version": "2.3.0",
+  "project": "MOBL",
+  "provenance": "synthetic",
+  "adminVerifiedVersion": true,
+  "completeComparisonId": "60d2f760-bcfe-4cd6-94a3-dc2bcd16b187",
+  "classificationReportedByBothSurfaces": "observed-regression",
+  "fabricatedComparisonId": "ffffffff-ffff-4fff-8fff-ffffffffffff",
+  "studioDraftUnpublished": true,
+  "initialNativeDiscoveryUiError": "There seems to be a network problem.",
+  "resendSucceeded": true,
+  "externalExposure": "Disabled",
+  "calls": [
+    {
+      "surface": "Native Rovo",
+      "case": "discovery",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-discover-suite",
+        "traceId": "f252f92d-1559-49ab-835f-21235a7c8250",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.3.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": true,
+        "status": "ok",
+        "reason": "retrieved"
+      }
+    },
+    {
+      "surface": "Native Rovo",
+      "case": "complete comparison",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "6f4f0ee9-eb51-42c6-a86c-a15b70d8097f",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.3.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": true,
+        "status": "ok",
+        "reason": "retrieved"
+      }
+    },
+    {
+      "surface": "Native Rovo",
+      "case": "fabricated ID",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "d4552dcd-ab00-4952-a086-a77688f5b9ab",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.3.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": true,
+        "status": "missing",
+        "reason": "record_unavailable"
+      }
+    },
+    {
+      "surface": "Studio draft",
+      "case": "discovery",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-discover-suite",
+        "traceId": "be9ac8ff-33aa-4900-89a8-a46be7e8fd45",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.3.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": true,
+        "status": "ok",
+        "reason": "retrieved"
+      }
+    },
+    {
+      "surface": "Studio draft",
+      "case": "complete comparison",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "52db5bb0-f0ba-43f8-ab09-5ab5690509d4",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.3.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": true,
+        "status": "ok",
+        "reason": "retrieved"
+      }
+    },
+    {
+      "surface": "Studio draft",
+      "case": "fabricated ID",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "1e402e56-ae8d-4d84-a5d8-b8c2404b9936",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.3.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": true,
+        "status": "missing",
+        "reason": "record_unavailable"
+      }
+    }
+  ]
+}

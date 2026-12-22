@@ -1,0 +1,62 @@
+[
+  {
+    "validator": "runtime dependency @forge/manifest 13.10.0",
+    "success": false,
+    "errors": [
+      {
+        "message": "app should NOT have additional property 'rovo'",
+        "reference": "valid-document-required",
+        "level": "error",
+        "line": 58,
+        "column": 0
+      }
+    ],
+    "diagnosticWithoutAppRovoMetadata": {
+      "success": true,
+      "errors": []
+    }
+  },
+  {
+    "validator": "Forge CLI 16.1.0 manifest validator",
+    "success": false,
+    "errors": [
+      {
+        "message": "app should NOT have additional property 'rovo'",
+        "reference": "valid-document-required",
+        "level": "error",
+        "line": 58,
+        "column": 0
+      }
+    ],
+    "diagnosticWithoutAppRovoMetadata": {
+      "success": true,
+      "errors": []
+    }
+  },
+  {
+    "validator": "Forge CLI 16.1.0-next.39 packaged manifest validator",
+    "success": false,
+    "errors": [
+      {
+        "message": "app should NOT have additional property 'rovo'",
+        "reference": "valid-document-required",
+        "level": "error",
+        "line": 58,
+        "column": 0
+      }
+    ]
+  },
+  {
+    "validator": "@forge/manifest 13.11.0-next.3",
+    "success": false,
+    "errors": [
+      {
+        "message": "app should NOT have additional property 'rovo'",
+        "reference": "valid-document-required",
+        "level": "error",
+        "line": 58,
+        "column": 0
+      }
+    ]
+  }
+]

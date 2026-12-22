@@ -1,0 +1,8 @@
+{
+  "source": "Standalone process was stopped after confirmed Jira edit and before checkpoint",
+  "suiteRunId": "2fcf991d-2606-4d56-beac-dd50cd21c288",
+  "firstChildRunId": "9ebc504c-1637-4f67-b2c7-d6a399f92f8e",
+  "queuedChildRunId": "d262f51a-b68c-48de-a2c8-729f39cfea3a",
+  "observedEditHttp": 204,
+  "cancelAction": "reopen original durable journal and cancel only queued work"
+}

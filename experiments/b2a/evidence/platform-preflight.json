@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-09",
+  "environment": "development",
+  "app": "B2A Regression Bench",
+  "forgeAccount": {
+    "status": "authenticated",
+    "source": "forge whoami",
+    "cliVersion": "16.0.0"
+  },
+  "developerSpace": {
+    "status": "existing Codegeist space found",
+    "source": "forge developer-spaces list"
+  },
+  "registration": {
+    "status": "registered",
+    "source": "Forge CLI 16.0.0 forge register --non-interactive --accept-terms --developer-space-id [redacted]",
+    "termsAccepted": true,
+    "authorization": "Explicit user approval on 2026-12-09",
+    "cliResult": "Registered B2A Regression Bench",
+    "appIdLocation": "manifest.yml"
+  },
+  "jiraOwnerPreflight": {
+    "endpoint": "GET /rest/api/3/myself",
+    "directHostStatus": 401,
+    "scopedTokenHostStatus": 401,
+    "ownerBindingVerified": true,
+    "scopedProjectLookupStatus": 200,
+    "scopedProjectMatches": true,
+    "scopedProjectBrowseStatus": 200,
+    "scopedProjectBrowseGranted": true,
+    "ownerBindingSource": "X-AAccountId on the successful authenticated scoped Jira permission response"
+  },
+  "deployment": {
+    "environment": "development",
+    "version": "2.0.0",
+    "cliVersion": "16.0.0",
+    "exactSourceManifest": true,
+    "modules": [
+      "rovo:agent",
+      "rovo:mcp",
+      "action",
+      "function"
+    ],
+    "appRovoMetadataIncluded": true,
+    "forgeDeploymentResult": "Deployed; packaging, upload and manifest validation completed",
+    "earlierAttempt": {
+      "cliVersion": "16.1.0",
+      "status": "failed during lint",
+      "error": "fetch failed"
+    },
+    "lintWarnings": [
+      "Cannot find destructured export discoverSuite",
+      "Cannot find destructured export getComparison"
+    ],
+    "boundRedeployment": {
+      "version": "2.1.0",
+      "environment": "development",
+      "cliVersion": "16.0.0",
+      "exactSourceManifest": true,
+      "lint": "No issues found",
+      "forgeDeploymentResult": "Deployed; packaging, upload and manifest validation completed",
+      "configurationApplied": true
+    },
+    "principalCompatibilityRedeployment": {
+      "version": "2.2.0",
+      "environment": "development",
+      "lint": "No issues found",
+      "result": "Deployed",
+      "liveRetest": "trusted external principal and installation present; asUser consent required"
+    },
+    "jiraConsentCheckRedeployment": {
+      "version": "2.3.0",
+      "environment": "development",
+      "result": "Deployed",
+      "lint": "No issues found",
+      "scopesChanged": false,
+      "browserExecution": "pending"
+    },
+    "jiraConsentCustomUiRedeployment": {
+      "version": "2.4.0",
+      "environment": "development",
+      "lint": "No issues found",
+      "result": "Deployed",
+      "scopesChanged": false,
+      "browserExecution": "pending"
+    }
+  },
+  "installation": {
+    "environment": "development",
+    "product": "Jira",
+    "site": "approved E1A disposable development site",
+    "firstAttempt": "client returned fetch failed while the installation completed server-side",
+    "retry": "Forge returned already installed, status COMPLETE",
+    "installList": "major 2 (Latest), Up-to-date",
+    "configuration": [
+      "encrypted fixture owner",
+      "project key",
+      "project ID",
+      "installation ID"
+    ]
+  },
+  "invocations": [],
+  "toolDiscovery": [],
+  "externalMcp": {
+    "appSpecificUnauthenticatedInitialize": {
+      "httpStatus": 401,
+      "oauthChallengePresent": true
+    },
+    "authenticatedConnection": false,
+    "toolsListed": false,
+    "toolsCalled": false
+  }
+}

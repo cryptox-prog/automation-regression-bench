@@ -1,0 +1,20 @@
+{
+  "transport": "Jira REST",
+  "issue": "E1A-12",
+  "detail": {
+    "statuses": {
+      "issue": 200,
+      "history": 200
+    },
+    "issue": {
+      "id": "10016",
+      "state": {
+        "status": "To Do",
+        "review": "Pending",
+        "priority": "Medium",
+        "duedate": null
+      }
+    },
+    "entries": []
+  }
+}

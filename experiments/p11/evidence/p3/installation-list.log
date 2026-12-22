@@ -1,0 +1,9 @@
+Forge 16.1.0 authenticated read-only installation inventory, 13 December 2026.
+
+| Environment / Jira site | Major shown | Status |
+| --- | --- | --- |
+| Staging / one-atlas-yeam | 3 | Up-to-date |
+| Staging / arb-judge-p12 | 2 | Outdated |
+| Production / Jason's independent Jira Free site | 3 | Up-to-date |
+
+The CLI inventory reports major versions. The deployment receipt gives staging 3.1.0. No installation consent or changes were applied.

@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Kolkata",
+  "version": "2.2.0",
+  "client": "MCP Inspector 2.13.0",
+  "source": "Signed-in browser packet and correlated Forge development logs",
+  "freshToolsList": "succeeded",
+  "invocations": [
+    {
+      "at": "22:24:35.977",
+      "input": {
+        "projectKey": "E1A"
+      },
+      "evidenceRefs": [],
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-discover-suite",
+        "traceId": "5508d045-b7ed-4692-8fc4-134b73a33248",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.2.0",
+        "jira": {
+          "consentRequired": true,
+          "decision": "denied"
+        },
+        "status": "denied",
+        "reason": "record_unavailable"
+      }
+    },
+    {
+      "at": "22:25:08.281",
+      "input": {
+        "projectKey": "E1A",
+        "comparisonId": "ffffffff-ffff-4fff-8fff-ffffffffffff"
+      },
+      "evidenceRefs": [],
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "daf5994c-e4ae-420b-8f31-05841f658014",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.2.0",
+        "jira": {
+          "consentRequired": true,
+          "decision": "denied"
+        },
+        "status": "denied",
+        "reason": "record_unavailable"
+      }
+    }
+  ],
+  "completeComparisonAttempted": false,
+  "missingOutcomeVerified": false,
+  "cleanup": {
+    "exposure": "Disabled",
+    "exposureVerifiedAt": "22:25:34.174",
+    "inspectorGrantRemoved": true,
+    "grantRemovalVerifiedAt": "22:36:27.294",
+    "establishedSessionCalledAfterGrantRemoval": false
+  }
+}

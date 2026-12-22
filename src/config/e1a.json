@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "cloudId": "6d6d4532-0ffc-441d-b2b9-fe1e1d820d56",
+  "projectId": "10002",
+  "projectKey": "E1A",
+  "issueTypeId": "10011",
+  "reviewFieldId": "customfield_10058",
+  "automationAccountId": "557058:f58131cb-b67d-43c7-b30d-6b58d40bd077",
+  "options": {
+    "status": [
+      {
+        "id": "10009",
+        "label": "To Do"
+      },
+      {
+        "id": "10001",
+        "label": "Done"
+      }
+    ],
+    "review": [
+      {
+        "id": "10032",
+        "label": "Pending"
+      },
+      {
+        "id": "10033",
+        "label": "Accepted"
+      }
+    ],
+    "priority": [
+      {
+        "id": "3",
+        "label": "Medium"
+      },
+      {
+        "id": "4",
+        "label": "Low"
+      }
+    ]
+  },
+  "configurations": [
+    {
+      "id": "guarded",
+      "label": "Guarded-on",
+      "exportHash": "922924874c979ebf3c9a848906213601d45db5b5f8659a0a2a1940a2718af3ef"
+    },
+    {
+      "id": "baseline",
+      "label": "Baseline-on",
+      "exportHash": "5e2fc94865f2484979d5a4f961450ed2b9978182aa7bdfb9e16fbc2c755e13ec"
+    }
+  ],
+  "examples": {
+    "open": "10009",
+    "done": "10001",
+    "pending": "10032",
+    "accepted": "10033",
+    "medium": "3",
+    "low": "4"
+  }
+}

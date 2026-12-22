@@ -1,0 +1,21 @@
+capability,uncertainty_ids,candidate_ids,platform_result,evidence_class,requirement_or_next_check
+Forge CLI and SDK setup,U001;U003,C01-C10,passed,observed local,CLI 16.0.0 and dependency install succeeded after network approval
+Forge authentication,U001;U003,C01-C10,passed,observed live,forge whoami exited successfully
+Forge registration,U001;U003,C01-C10,passed,observed live,Operator completed terms and assigned app ID was verified
+Manifest lint deploy install,U001;U003,C01-C10,passed,observed live,Forge lint passed and version 2.0.0 installed in Jira with read scope
+Resolver invocation and first user-context reads,U004;U005,C01-C10,passed,observed live,E0TEST-1 issue and empty history page returned 200 through asUser
+User context access and denied linked read,U004,C01-C10,inconclusive,documented and untested,Positive control plus second account with same source access and denied target access
+Issue fields links and linked issue reads,U004;U006;U021;U035,C01;C03;C04;C05;C06;C07;C08;C09,inconclusive,documented and untested,Capture authorized responses and distinguish omitted fields from explicit null
+Priority history ID actor timestamp and old and new values,U004;U006;U030;U031,C01;C03;C04;C05;C06;C07;C08;C09,passed,observed live,E0TEST-1 history 10001 exposed a pseudonymized actor and timestamp and both priority IDs and labels
+Status and relationship history coverage,U006;U030;U031,C04;C09,inconclusive,untested,Capture complete histories around controlled status transition and relationship edits
+JSM approval read scope deployment and installation,U010;U011,C01;C06,passed,observed live,Version 3.0.0 installed with read:servicedesk-request
+JSM approval list via current Jira REST token,U010;U011,C01;C06,failed,observed live,HTTP 401 on approval fixture and JSM request control
+Native approval list detail and renewed rounds,U010;U011,C01;C06,inconclusive,missing access,Requires authorized JSM read path and one eligible approver and repeat status entry
+Native approval to exact specification version,U006;U011;U012,C01;C06,inconclusive,untested,Compare reviewed snapshot with native round and stale or inaccessible snapshot
+Ordinary link reconstruction at action,U030;U031,C04;C09,inconclusive,untested,Compare full history with manually witnessed link swap and action
+Native historized relationship at action,U030;U031;U033,C04;C09,inconclusive,untested,Run controlled fixture using Parent or documented supported relation with complete history
+Automation export path,U016,C02;C10,inconclusive,documented and missing access,Global Jira administrator exports all site flows from disposable site
+Automation trigger guard action and retrigger fixture,U016;U017;U020,C02;C10,inconclusive,missing artifact,Inspect paired exports and optionally replay with audit evidence
+Authorized linked issue and missing issue control via Jira REST,U004;U006,C01;C03;C04;C05;C06;C07;C08;C09,passed,observed live,Known linked issue 200 and nonexistent key 404 under scoped Jira credential
+Ordinary link reconstruction in one controlled sequential Jira REST run,U030;U031,C04;C09,passed,observed live,Source history placed first peer link before transition and removal and replacement afterward
+Native Parent reconstruction in one Jira REST subtask fixture,U030;U031;U033,C04;C09,passed,observed live,Child changelog retained both parent IDs and keys after the transition and parent histories corroborated the move

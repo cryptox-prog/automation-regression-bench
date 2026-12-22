@@ -1,0 +1,48 @@
+# P2 integration readiness
+
+**Status on 13 December 2026.** The integrated candidate deployed as **staging 3.0.0** and installed on Jira at **one-atlas-yeam** under the existing Bench application ID. The browser smoke passed connection, agent discovery, project-key clarification and Studio tool registration. Native Rovo and independent external MCP retrieval passed. Studio execution and the production release decision are pending. [Browser smoke receipt](evidence/p2/staging-browser-smoke.md)
+
+## Environment and blockers
+
+Forge CLI 16.1.0 identified **one-atlas-yeam.atlassian.net** as the account’s existing active Forge demo site, expiring **9 March 2027**. It returned the existing site without provisioning a second one. The organizers list Jira, Confluence, Jira Service Management, Rovo Enterprise, Studio and seeded data for this site type. Pranav’s signed-in browser verified Jira, Confluence, Rovo Chat, Studio and Atlassian Administration. Billing lists Jira and Confluence as **Enterprise Demo**, Rovo as **Free**, its site instance as **Free Site Instance**, and Rovo Dev as **Standard Demo**. A specific Rovo Enterprise entitlement remains unverified. Direct and scoped-token REST checks returned 401. App-owned MCP on this site has prior B2A verification with synthetic records. [Site receipt and installation inventory](evidence/p2/site-provision.md) · [Codegeist environment](https://codegeist2026.devpost.com/resources)
+
+This resolves which supported site to target and establishes the existing Rovo/Studio test route. It confirms the demo site lifecycle and working access to the Rovo surfaces needed for testing. No additional P2 integration capability was demonstrated. The first Bench installation on the demo site is staging 3.0.0. Its existing seeded data supplies no Bench comparisons. The verified development and independent production receipts are installation-local. The ARBP2 review covered 196 inventory entries and inspected all 21 enabled global and multi-project definitions. It found no project-creation trigger. Fixture creation and transitions can reach existing rules. The authorized empty ARBP2 project now exists. Its inventory lists zero project-specific or applicable multi-project flows and ten enabled global flows. Create, Done and return-to-To-Do transitions showed no custom validators or post-functions, and the Jira site-wide webhook registry was empty. Connected-app event subscriptions are outside the admin UI’s comprehensive visibility. The known global trigger paths and this remaining visibility gap require an explicit decision before any controlled fixture run. [Scope assessment](evidence/p2/arbp2-scope-assessment.md) · [Project verification](evidence/p2/arbp2-project-verification.md)
+
+Environment discovery on ARBP2 recognized Review and both required statuses. The two Priority selectors were empty. Jira lists Priority as available for Task, and it is absent from its configured context fields. Fixture setup paused at that gate. The subsequent authorized comparison completed with four suite fixtures and one actor reference Task. [Environment discovery](evidence/p2/arbp2-environment-discovery.md)
+
+## Implementation and authorization
+
+The Rovo agent and app-owned MCP module share two GET actions. Discovery lists up to four recent visible terminal runs for an exact Jira project. Comparison accepts the ordered pair of existing immutable run UUIDs and computes the same classifications as the Bench UI. It returns pinned versions, operator-attested revision references, expected checkpoints, terminal observations, bounded actor history and Jira issue/receipt references. Results over 8 KiB withhold the projection. More than four recent runs may require retrieving the exact pair from the Bench UI.
+
+Trusted Forge principal and installation context establish the tenant and user. Jira `asUser()` verifies an active matching identity, project administration and Browse rights, then rechecks both sets of fixture issues and their changelogs. Unavailable and unauthorized repository records share a generic response. The adapter uses the existing owner namespace and reads only, with no duplicate persistence or added egress. Prior privacy reporting and erasure code remains in use. Native Rovo/MCP propagation of the required Forge installation and user context still needs verification. [Evidence adapter](src/evidence-read.ts) · [Tests and locked build](evidence/p2/build-and-tests.log)
+
+## Native comparison
+
+The same pinned E/C suite completed twice with zero unresolved scenarios. Removing the Review guard exposed an E regression from To Do to Done while Review stayed Pending, and C remained an unchanged pass. Jira history records the Automation for Jira transition after the initiating Priority edit. R2’s Review guard was restored and the rule is enabled. Native Rovo retrieved the exact pair using `bench-get-comparison` with status `ok` and trace `560b45db-0aa1-487c-98a7-8c3d9e1eb256`. It cited five history entries and distinguished operator-attested revisions from observations. The baseline was republished after export and byte equivalence remains unverified. Native discovery and authorization controls remain open. [Staging comparison and Rovo trace](evidence/p2/arbp2-native-comparison.md)
+
+## Acceptance gates
+
+| Gate | Status | Evidence |
+|---|---|---|
+| G1 Shared adapter | PASS | Local tests cover repository layouts. Native Rovo retrieved the actual ARBP2 comparison. |
+| G2 Authorization and privacy | PASS | Local owner, project, visibility, conflicting identity, read-only and erasure coverage. |
+| G3 Native Rovo | PASS | Exact ordered ARBP2 comparison returned E regressed and C unchanged with Jira history. |
+| G4 App-owned MCP | PASS | Inspector discovered and retrieved the same ARBP2 evidence as Rovo. Studio created one unpublished draft, then the browser timed out before tool execution. [Studio retry](evidence/p2/studio-mcp-attempt.md) · [External MCP receipt](evidence/p2/arbp2-external-mcp.md) |
+| G5 Missing, ambiguous and incomplete | BLOCKED | Invalid, absent, erased, oversized and unresolved local cases pass. Rovo project-key clarification and external MCP fabricated-pair rejection passed. Native ambiguous suite selection and incomplete-receipt outcomes remain pending. |
+| G6 Unauthorized access | BLOCKED | Both-side visibility and owner controls pass locally. Native identity and permission controls remain unverified. |
+| G7 Core build and workflows | PASS | Locked install, TypeScript, core/privacy/integration and synthetic smoke tests, UI build, audit and Forge bundle passed. |
+| G8 Judge installation | BLOCKED | P1.2 Jira Free install is verified. The alternate staging site is Jira Standard. Integrated P2 Free compatibility and distribution are pending. [Target preflight](evidence/p2/jira-free-target-preflight.md) |
+| G9 Bonus requirements | BLOCKED | Documented module criteria are addressed in source. The submitted release still needs successful judge installation and native verification. |
+| G10 Reproduction and demo instructions | PASS | Tested local source restore and documented staging, demo, release and recovery steps. Production execution remains pending. |
+
+## Distribution and release
+
+Forge CLI 16.1.0 staging lint returned zero errors and warnings and a major-version approval due to the added `read:jira-user` scope for `/myself`. Expect administrator review for the new scope and verify upgrade and consent behavior before production. Rovo is documented for Standard, Premium and Enterprise. Installation-link sharing is available to eligible unlicensed, non-Marketplace production apps. The docs and B2A receipts do not establish that an integrated Bench release with these modules installs on Jira Free. Codegeist requires a working judge installation link and a submission that functions as depicted. The manifest includes `rovo:agent`, `rovo:mcp` and `app.rovo`, which becomes mandatory for MCP manifests on January 5, 2027. External tool exposure is off by default and requires installation-specific admin opt-in and OAuth. [Staging lint](evidence/p2/forge-lint-16.1.log) · [Forge distribution](https://developer.atlassian.com/platform/forge/distribute-your-apps/) · [Rovo editions](https://support.atlassian.com/organization-administration/docs/manage-rovo-access/) · [MCP manifest and opt-in](https://developer.atlassian.com/platform/forge/manifest-reference/modules/rovo-mcp/) · [Codegeist rules](https://codegeist2026.devpost.com/rules)
+
+Forge accepted the staging major-version approval and installed the five declared scopes. The authorized release actions targeted staging on the demo site. Production 3.0.0 and its private Jira share link remain in service. [Staging deployment](evidence/p2/staging-deploy.log) · [Staging installation](evidence/p2/staging-install.log) Reuse the verified Rovo and external MCP evidence. Studio still requires a successful browser session for an unpublished draft. Approve fixture mutations only after the exact project and its applicable automation are cleared. Gate production on verified distribution and Jira Free core compatibility. Retain the integration that can be demonstrated under those conditions.
+
+## Evidence index
+
+- [Locked build and tests](evidence/p2/build-and-tests.log) · [Audit](evidence/p2/npm-audit.json) · [Forge bundle](evidence/p2/forge-bundle.log)
+- [3.0.0 source archive](evidence/p2/rollback/p11-production-3.0.0.tar.gz) · [SHA-256](evidence/p2/rollback/SHA256SUMS) · [Restore verification](evidence/p2/rollback/restore.log)
+- [P2 demo and recovery instructions](P2_DEMO_INSTRUCTIONS.md) · [Independent P1.2 acceptance](evidence/p12/judge-native-acceptance-2026-12-12.md)

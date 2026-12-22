@@ -1,0 +1,13 @@
+{
+  "mode": "history",
+  "response": {
+    "status": 200,
+    "body": {
+      "maxResults": 10,
+      "startAt": 0,
+      "total": 0,
+      "isLast": true,
+      "values": []
+    }
+  }
+}

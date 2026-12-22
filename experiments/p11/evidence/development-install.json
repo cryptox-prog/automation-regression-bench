@@ -1,0 +1,29 @@
+{
+  "source": "Forge CLI deploy and install --upgrade",
+  "environment": "development",
+  "site": "existing authorized E1A installation",
+  "version": "6.0.0",
+  "status": "deployed and upgraded",
+  "lint": "No issues found after correcting the manifest key",
+  "scopes": [
+    "read:jira-work",
+    "write:jira-work",
+    "storage:app"
+  ],
+  "legacyProbe": "Omitted from product manifest; preserved in previous milestone source and evidence",
+  "hostedBrowserExecution": "The 6.0.0 native page was initially blocked. Hosted Custom UI 6.2.0 later verified execution, comparison and reload recovery.",
+  "diagnosticDeployment": {
+    "version": "6.1.0",
+    "status": "deployed",
+    "scopesChanged": false,
+    "page": "Apps \u2192 Bench connection check",
+    "browserStatus": "PASS: operator observed signed-in resolver response and Jira browse permission"
+  },
+  "customUiBenchDeployment": {
+    "version": "6.2.0",
+    "status": "deployed",
+    "scopesChanged": false,
+    "backendAndStorageContractsChanged": false,
+    "browserStatus": "PASS: guarded suite, compatible revision comparison, and same-run resume with queued cancellation verified by operator receipts."
+  }
+}

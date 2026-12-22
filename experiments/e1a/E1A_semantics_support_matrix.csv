@@ -1,0 +1,13 @@
+feature,official_documentation,native_export_evidence,native_execution_evidence,current_model_support,required_check
+Rule and component identifiers,,rules[].id and idUuid; trigger.id and components[].id,,Unverified,Find identifiers and correlate export with rule and audit UI
+Field value changed trigger,Documented,jira.issue.field.changed v2; ANY_CHANGE; fields contain duedate or priority; actions empty,,Unverified,Map field IDs and operation filter; replay Due date and Priority events
+Literal guards,Documented,jira.issue.condition v3; Priority EQUALS ID 4; guarded revision adds Review EQUALS NAME Accepted,A02 Review Pending failed; A04 Review Accepted passed,Unverified,Verify equality interpretation for both Review values and Low priority
+Priority edit,Documented,jira.issue.edit v12; SET Priority to ID 4; no advanced fields,A01 changed Medium to Low; A05 same-value write succeeded without new R2 audit through 90 seconds,Unverified,Verify changed and same-value writes separately
+Status transition,Documented,jira.issue.transition v11; destinationStatus NAME Done,A01 and A10 changed To Do to Done; A06 reported Done while already Done,Unverified,Confirm exact status ID and actor permissions; observe resulting status
+Rule enablement,,rules[].state is ENABLED for both,,Unverified,Locate explicit representation or record admin confirmation
+Allow flow trigger,Documented,R2 rules[].canOtherRuleTrigger changes false to true; R1 remains false,R2 followed R1 in A01; A03 with setting off had no matching R2 through 83 seconds,Unverified,Diff enabled and disabled exports and replay both configurations
+Scope and actor,Documented,actor has type and value; ruleScope.resources and trigger.value.eventFilters present,,Unverified,Record scoped projects and actor alias; confirm workflow permissions
+Events and pending execution,,,,Unsupported pending evidence,Establish observable causal edges and scope any scheduling assumptions
+Guard snapshot or refetch,,,,Unsupported pending evidence,Verify behavior before making a claim about asynchronous reads
+Workflow restrictions,,,A09 blocked before replay by workflow editor; actor exclusion unverified,Unsupported pending evidence,Capture restriction and audit action failure for the actual actor
+Smart values and expressions,Documented,A10 jira.comparator.condition v1; left operand is issue.priority.name smart value,A10 comparator passed and Jira reached Done/Pending; typed importer abstained,Outside literal subset,Detect and abstain on relevant unsupported components

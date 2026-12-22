@@ -1,0 +1,9 @@
+{
+  "users": ["<approved account ID>"],
+  "issues": {"change": "<issue ARI>", "unassigned": "<issue ARI>", "unrelated": "<issue ARI if seeded>"},
+  "teams": {"delivery": "<team ARI>", "unrelated": "<team ARI>"},
+  "spaces": {"delivery": "<space ARI>", "unrelated": "<space ARI>"},
+  "pages": {"review-policy": "<page ARI>", "pagination-control": "<page ARI>", "unrelated": "<page ARI>"},
+  "projects": {},
+  "keys": {"issueTeam": "<UUID>", "teamSpace": "<UUID>", "spacePage": "<UUID>"}
+}

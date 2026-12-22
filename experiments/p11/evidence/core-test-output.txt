@@ -1,0 +1,15 @@
+✔ Immutable scenario edits and suite versions survive archival (29.743049ms)
+✔ Ownership, project authorization and fixture rechecks fail closed (14.749253ms)
+✔ Live-shaped metadata supports designated options and rejects environment mapping failures (2.76445ms)
+✔ Typed Priority adapter checks editmeta and sends ID payload (0.765748ms)
+✔ Comparison classifications, changed versions, mappings and missing observations (1.058452ms)
+✔ P1.0 native ledger yields one regression and two unchanged controls (2.449324ms)
+✔ Sequential suite claims, cancellation, interrupted recovery and observation expiry (76.400981ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 182.553896

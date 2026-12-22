@@ -1,0 +1,97 @@
+{
+  "run": {
+    "schema": 1,
+    "id": "c5e66f6e-6b9f-4c81-b55c-819d0c66857d",
+    "projectId": "10002",
+    "startedAt": "2026-12-08T12:24:07.450Z",
+    "scenario": {
+      "schema": 1,
+      "title": "D · Deliberately wrong initial status",
+      "initial": {
+        "status": "10001",
+        "review": "10032",
+        "priority": "3",
+        "dueDate": null
+      },
+      "edits": [
+        {
+          "field": "dueDate",
+          "value": "2026-12-22",
+          "checkpoint": {
+            "waitSeconds": 60,
+            "timeoutSeconds": 90,
+            "required": [
+              {
+                "field": "priority",
+                "to": "4",
+                "actor": "automation"
+              }
+            ],
+            "forbidden": [],
+            "assertions": [
+              {
+                "field": "status",
+                "op": "neq",
+                "value": "10001"
+              }
+            ]
+          }
+        }
+      ],
+      "id": "850bf1f5-619c-4a17-862d-37844539ac8f",
+      "version": "85b3b21e-e754-428b-815d-9c5c6a52d6d7",
+      "savedAt": "2026-12-08T12:24:07.417Z"
+    },
+    "configuration": {
+      "id": "guarded",
+      "label": "Guarded-on",
+      "exportHash": "922924874c979ebf3c9a848906213601d45db5b5f8659a0a2a1940a2718af3ef",
+      "kind": "operator-attested",
+      "confirmedAt": "2026-12-08T12:24:07.448Z"
+    }
+  },
+  "events": [
+    {
+      "phase": "create-claim",
+      "at": "2026-12-08T12:24:07.470Z"
+    },
+    {
+      "phase": "create",
+      "at": "2026-12-08T12:24:08.784Z",
+      "fixture": {
+        "id": "10024",
+        "key": "E1A-20",
+        "createdAt": "2026-12-08T12:24:08.784Z"
+      },
+      "httpStatus": 201
+    },
+    {
+      "phase": "terminal",
+      "at": "2026-12-08T12:24:23.519Z",
+      "snapshot": {
+        "state": {
+          "status": "10009",
+          "priority": "3",
+          "review": "10032",
+          "dueDate": null
+        },
+        "changes": [],
+        "capturedAt": "2026-12-08T12:24:23.518Z",
+        "http": {
+          "issue": 200,
+          "history": 200
+        }
+      },
+      "result": {
+        "classification": "initial-state-mismatch",
+        "reason": "Verified post-setup state differs from the declared seed",
+        "completedAt": "2026-12-08T12:24:23.519Z"
+      }
+    }
+  ],
+  "result": {
+    "classification": "initial-state-mismatch",
+    "reason": "Verified post-setup state differs from the declared seed",
+    "completedAt": "2026-12-08T12:24:23.519Z"
+  }
+}

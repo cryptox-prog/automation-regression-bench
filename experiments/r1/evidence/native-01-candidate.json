@@ -1,0 +1,106 @@
+{
+  "targetSeconds": 60,
+  "artifacts": [
+    "3c80a919a6248980c409428442dfc06333f0e1fb5b67554c7a370db873d09c27",
+    "a72eea2ac043a30952f382070f429d0c5f3745b6e0c209809e561daee764d16d"
+  ],
+  "mapping": "d1b55404f5d88dd7821afb34e5a616f3d0bbd1363b3deadfd0a0b20b544fad5a",
+  "receipts": [
+    {
+      "key": "ARBTEST2-34",
+      "initial": {
+        "priority": "High",
+        "start": null,
+        "due": "2031-05-11",
+        "status": "To Do"
+      },
+      "final": {
+        "priority": "High",
+        "start": "2031-05-11",
+        "due": "2031-05-25",
+        "status": "To Do"
+      },
+      "editAcknowledged": "2026-12-22T14:10:54.882Z",
+      "captured": "2026-12-22T14:11:59.731Z",
+      "elapsedMs": 64849,
+      "history": [
+        {
+          "field": "Start date",
+          "at": "2026-12-22T09:10:54.301-0500",
+          "to": "2031-05-11",
+          "actor": "operator"
+        },
+        {
+          "field": "duedate",
+          "at": "2026-12-22T09:10:58.040-0500",
+          "to": "2031-05-25",
+          "actor": "rule actor"
+        }
+      ]
+    },
+    {
+      "key": "ARBTEST2-35",
+      "initial": {
+        "priority": "Medium",
+        "start": null,
+        "due": "2031-05-11",
+        "status": "To Do"
+      },
+      "final": {
+        "priority": "Medium",
+        "start": "2031-05-11",
+        "due": "2031-05-14",
+        "status": "To Do"
+      },
+      "editAcknowledged": "2026-12-22T14:12:26.462Z",
+      "captured": "2026-12-22T14:13:31.988Z",
+      "elapsedMs": 65526,
+      "history": [
+        {
+          "field": "Start date",
+          "at": "2026-12-22T09:12:25.874-0500",
+          "to": "2031-05-11",
+          "actor": "operator"
+        },
+        {
+          "field": "duedate",
+          "at": "2026-12-22T09:12:28.971-0500",
+          "to": "2031-05-14",
+          "actor": "rule actor"
+        }
+      ]
+    },
+    {
+      "key": "ARBTEST2-36",
+      "initial": {
+        "priority": "Low",
+        "start": null,
+        "due": "2031-05-11",
+        "status": "To Do"
+      },
+      "final": {
+        "priority": "Low",
+        "start": "2031-05-11",
+        "due": "2031-05-14",
+        "status": "To Do"
+      },
+      "editAcknowledged": "2026-12-22T14:13:58.732Z",
+      "captured": "2026-12-22T14:15:07.590Z",
+      "elapsedMs": 68858,
+      "history": [
+        {
+          "field": "Start date",
+          "at": "2026-12-22T09:13:58.299-0500",
+          "to": "2031-05-11",
+          "actor": "operator"
+        },
+        {
+          "field": "duedate",
+          "at": "2026-12-22T09:14:01.263-0500",
+          "to": "2031-05-14",
+          "actor": "rule actor"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Kolkata",
+  "source": "Signed-in browser packet",
+  "appVersion": "2.2.0",
+  "accountConnectedApps": {"at": "22:46:19", "observed": "No apps have been added."},
+  "jiraAppsMenu": {"at": "22:48:27", "observed": "Bench connection check (Dev) only", "b2aConsentRouteFound": false},
+  "externalExposureFinal": "Disabled",
+  "inspectorGrantCreated": false,
+  "toolsCalled": false
+}

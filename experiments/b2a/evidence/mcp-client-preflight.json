@@ -1,0 +1,15 @@
+{
+  "client": "MCP Inspector 2.13.0",
+  "transport": "Streamable HTTP",
+  "clientUi": { "loopbackOnly": true, "httpStatus": 200, "secretStorage": "memory" },
+  "appEndpoint": {
+    "unauthenticatedInitializeStatus": 401,
+    "protectedResourceMetadataStatus": 200,
+    "authorizationServerMetadataStatus": 200,
+    "dynamicClientRegistrationAdvertised": true,
+    "pkceMethods": ["S256"]
+  },
+  "externalExposureChanged": false,
+  "oauthCompleted": false,
+  "toolsListedOrCalled": false
+}

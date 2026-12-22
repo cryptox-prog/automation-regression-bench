@@ -1,0 +1,23 @@
+modules:
+  jira:issuePanel:
+    - key: e01-panel
+      title: E0.1 Platform Probe
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+      resource: panel
+      render: native
+      resolver:
+        function: probe
+  function:
+    - key: probe
+      handler: index.handler
+resources:
+  - key: panel
+    path: src/panel.tsx
+permissions:
+  scopes:
+    - read:jira-work
+    - read:servicedesk-request
+app:
+  runtime:
+    name: nodejs24.x
+  id: ari:cloud:ecosystem::app/34b87eaa-5a4a-4bab-ad83-e3a96b7b284c

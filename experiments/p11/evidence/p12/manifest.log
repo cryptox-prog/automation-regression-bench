@@ -1,0 +1,35 @@
+{
+  "app": {
+    "runtime": {
+      "name": "nodejs24.x"
+    },
+    "id": "ari:cloud:ecosystem::app/34b87eaa-5a4a-4bab-ad83-e3a96b7b284c"
+  },
+  "permissions": {
+    "scopes": [
+      "read:jira-work",
+      "write:jira-work",
+      "storage:app"
+    ]
+  },
+  "resources": [
+    {
+      "key": "bench",
+      "path": "static/bench/dist"
+    },
+    {
+      "key": "bridge-check",
+      "path": "static/bridge-probe/dist"
+    }
+  ],
+  "handlers": [
+    {
+      "key": "bench",
+      "handler": "bench.handler"
+    },
+    {
+      "key": "bench-diagnostic",
+      "handler": "diagnostic.handler"
+    }
+  ]
+}

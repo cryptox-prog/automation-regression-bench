@@ -1,0 +1,68 @@
+{
+  "targetSeconds": 60,
+  "artifacts": [
+    "b1d04a25173a371adfeeee563353b4d4ca1a4f9b401ca6ccba8effa1308968cf",
+    "540e0af48d536b759585a8b737dcc532873818b3dfec575f05b37ddad9a40e26"
+  ],
+  "mapping": "d1b55404f5d88dd7821afb34e5a616f3d0bbd1363b3deadfd0a0b20b544fad5a",
+  "receipts": [
+    {
+      "key": "ARBTEST2-1",
+      "initial": {
+        "priority": "Critical",
+        "start": null,
+        "due": "2031-05-11",
+        "status": "To Do"
+      },
+      "final": {
+        "priority": "Critical",
+        "start": "2031-05-11",
+        "due": "2031-05-11",
+        "status": "To Do"
+      },
+      "editAcknowledged": "2026-12-21T11:18:45.754Z",
+      "captured": "2026-12-21T11:19:51.910Z",
+      "elapsedMs": 66156,
+      "history": [
+        {
+          "field": "Start date",
+          "at": "2026-12-21T06:18:44.677-0500",
+          "to": "2031-05-11",
+          "actor": "operator"
+        }
+      ]
+    },
+    {
+      "key": "ARBTEST2-2",
+      "initial": {
+        "priority": "High",
+        "start": null,
+        "due": "2031-05-11",
+        "status": "To Do"
+      },
+      "final": {
+        "priority": "High",
+        "start": "2031-05-11",
+        "due": "2031-05-20",
+        "status": "To Do"
+      },
+      "editAcknowledged": "2026-12-21T11:20:11.990Z",
+      "captured": "2026-12-21T11:21:19.036Z",
+      "elapsedMs": 67046,
+      "history": [
+        {
+          "field": "Start date",
+          "at": "2026-12-21T06:20:11.544-0500",
+          "to": "2031-05-11",
+          "actor": "operator"
+        },
+        {
+          "field": "duedate",
+          "at": "2026-12-21T06:20:13.543-0500",
+          "to": "2031-05-20",
+          "actor": "rule actor"
+        }
+      ]
+    }
+  ]
+}

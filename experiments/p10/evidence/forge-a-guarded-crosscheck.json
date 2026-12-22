@@ -1,0 +1,54 @@
+{
+  "issueKey": "E1A-21",
+  "capturedAt": "2026-12-08T12:40:17.826Z",
+  "issueHttp": 200,
+  "historyHttp": 200,
+  "fixtureIdentityMatches": true,
+  "state": {
+    "status": {
+      "id": "10009",
+      "label": "To Do"
+    },
+    "review": {
+      "id": "10032",
+      "label": "Pending"
+    },
+    "priority": {
+      "id": "4",
+      "label": "Low"
+    },
+    "dueDate": "2026-12-22"
+  },
+  "historyTotal": 2,
+  "historyComplete": true,
+  "history": [
+    {
+      "id": "10098",
+      "at": "2026-12-08T18:07:11.220+0530",
+      "actor": "other actor",
+      "changes": [
+        {
+          "field": "duedate",
+          "from": null,
+          "to": "2026-12-22",
+          "fromLabel": null,
+          "toLabel": "2026-12-22 00:00:00.0"
+        }
+      ]
+    },
+    {
+      "id": "10099",
+      "at": "2026-12-08T18:07:13.380+0530",
+      "actor": "Automation for Jira",
+      "changes": [
+        {
+          "field": "priority",
+          "from": "3",
+          "to": "4",
+          "fromLabel": "Medium",
+          "toLabel": "Low"
+        }
+      ]
+    }
+  ]
+}

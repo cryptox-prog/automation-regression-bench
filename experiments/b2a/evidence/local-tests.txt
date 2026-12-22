@@ -1,0 +1,17 @@
+✔ suite discovery composes with both pinned comparisons (5.239075ms)
+✔ missing identity cannot be supplied by any payload context (1.781346ms)
+✔ wrong installation and wrong project deny before user calls (0.361381ms)
+✔ authorized Jira browser still cannot read another owner’s records (0.206355ms)
+✔ Jira permission denied, unverified, and thrown all withhold records (0.400064ms)
+✔ malformed and missing comparison IDs have no data or evidence (0.265896ms)
+✔ oversized projection is withheld in its entirety (0.233672ms)
+✔ documented nested Forge principal authorizes without a flat action account (0.202148ms)
+✔ conflicting trusted identity shapes and payload-only principal deny before Jira (0.277447ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 76.559627

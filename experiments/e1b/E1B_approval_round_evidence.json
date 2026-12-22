@@ -1,0 +1,85 @@
+{
+  "fixture": "E0TEST-5",
+  "observed": {
+    "fixture_metadata": "evidence/direct-fixture-preflight.json",
+    "forge_installation": "E0 development v3.0.0 with read:servicedesk-request, inherited evidence",
+    "direct_request_http": 401,
+    "direct_approval_list_http": 401,
+    "direct_workflow_scheme_http": 401,
+    "fixture_discovery": "evidence/fixture-discovery.json",
+    "forge_issue_positive_control": "evidence/forge-issue-positive-control.json",
+    "forge_unconfigured_approval_list": "evidence/forge-approval-list-baseline.json",
+    "forge_configured_approval_list": "evidence/forge-approval-list-positive-control.json"
+  },
+  "forge_caller_role": "Authorized Forge Jira viewer for E0TEST-5; canAnswerApproval false",
+  "forge_pending_list": "evidence/forge-approval-list-pending.json",
+  "forge_pending_detail": "evidence/forge-approval-detail-pending.json",
+  "forge_completed_list": null,
+  "forge_completed_detail": null,
+  "forge_renewed_list": null,
+  "forge_renewed_detail": null,
+  "round_ids": [
+    "1"
+  ],
+  "native_decisions": [
+    {
+      "round_id": "1",
+      "finalDecision": "pending"
+    }
+  ],
+  "approver_identities": [],
+  "creation_and_completion_times": [
+    {
+      "round_id": "1",
+      "createdDate": {
+        "iso8601": "2026-12-05T23:10:50+0530",
+        "jira": "2026-12-05T23:10:50.850+0530",
+        "friendly": "Saturday 11:10 PM",
+        "epochMillis": 1796492450850
+      },
+      "completedDate": null
+    }
+  ],
+  "pagination_verified": true,
+  "authorization_denial_tested": false,
+  "capture_status": "E1-B stopped after pending round list and detail. The available account is excluded and the published workflow has no return transition into approval.",
+  "browser_operator_report": {
+    "source": "user-provided browser agent report",
+    "request_type_picker": "No matches found",
+    "selected_account": "Appeared under Excluded approvers and was cleared",
+    "forge_panel": "Opened, but List approvals did not become available",
+    "forge_http_result": null
+  },
+  "browser_retry": {
+    "source": "user-provided browser agent report",
+    "forge_control_issue": "E0TEST-1",
+    "forge_panel": "Stayed on loading placeholders; Read this issue, List approvals and consent prompt did not appear.",
+    "forge_http_result": null,
+    "workflow": {
+      "add_workflow_menu": "Add Existing only",
+      "copy_action_visible": false,
+      "isolated_workflow_verified": false,
+      "current_account_excluded_on": "E0TEST-5",
+      "renewal_path_observed": false
+    },
+    "request_type": {
+      "name": "E1-B Approval Test",
+      "visibility": "hidden",
+      "present": true
+    },
+    "additional_changes": false,
+    "native_trials_run": false,
+    "wrong_actor_and_deliberate_denial": "inconclusive"
+  },
+  "pagination_scope": "Only one final page observed. Multi-page behavior remains untested.",
+  "workflow_final_check": {
+    "source": "user-provided browser verification",
+    "eligible_approver_available": false,
+    "exclusion": "Published workflow excludes the reporter, the available account.",
+    "approved_destination": "Waiting for support",
+    "only_incoming_transition_to_approval": "Create Issue",
+    "same_request_renewal_supported": false,
+    "approval_submitted": false,
+    "fixture_or_workflow_changed": false
+  }
+}

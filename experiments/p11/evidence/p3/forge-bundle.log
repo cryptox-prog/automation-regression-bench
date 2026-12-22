@@ -1,0 +1,15 @@
+file:///tmp/p2-forge16/node_modules/@forge/cli/node_modules/@forge/bundler/out/wrapper-provider.js:107
+            throw new WrapperNetworkError(e instanceof Error ? e.message : 'Networking error when retrieving runtime component, retry the command.');
+                  ^
+
+WrapperNetworkError: Request timed out after 30000ms
+    at NetworkWrapperProvider.getFileFromCDN (file:///tmp/p2-forge16/node_modules/@forge/cli/node_modules/@forge/bundler/out/wrapper-provider.js:107:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async NetworkWrapperProvider.getNodeRuntimeWrapper (file:///tmp/p2-forge16/node_modules/@forge/cli/node_modules/@forge/bundler/out/wrapper-provider.js:112:28)
+    at async getRuntimeArtifacts (file:///tmp/p2-forge16/node_modules/@forge/cli/node_modules/@forge/bundler/out/runtime.js:18:21)
+    at async NodeBundler.getOutput (file:///tmp/p2-forge16/node_modules/@forge/cli/node_modules/@forge/bundler/out/runtime.js:55:75)
+    at async file:///tmp/p2-forge16/node_modules/@forge/cli/node_modules/@forge/bundler/out/webpack.js:110:29 {
+  requestId: undefined
+}
+
+Node.js v24.23.0

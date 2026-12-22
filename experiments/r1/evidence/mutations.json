@@ -1,0 +1,298 @@
+{
+  "mode": "Offline only. No native executions or behavioral claims.",
+  "input": "e1a/evidence/guarded-on.json",
+  "sha256": "922924874c979ebf3c9a848906213601d45db5b5f8659a0a2a1940a2718af3ef",
+  "catalogue": "r1/evidence/e1a-discovery.json",
+  "limits": "One two-rule family. Probe checks measure inclusion of relevant inputs, not activation, path completeness, or outcomes. Disabled configurations are analyzed but cannot run.",
+  "results": [
+    {
+      "name": "Remove Review guard",
+      "expected": {
+        "kind": "guards",
+        "edge": "possible",
+        "probe": "both review values"
+      },
+      "actual": {
+        "diff": [
+          "E1A-R2 Transition on Low · guards changed"
+        ],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (possible)"
+        ],
+        "cases": 4,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "Change Accepted to Pending",
+      "expected": {
+        "kind": "guards",
+        "edge": "possible",
+        "probe": "both review values"
+      },
+      "actual": {
+        "diff": [
+          "E1A-R2 Transition on Low · guards changed"
+        ],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (possible)"
+        ],
+        "cases": 4,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "Change priority target to High",
+      "expected": {
+        "kind": "effects",
+        "edge": "possible",
+        "probe": "due date path"
+      },
+      "actual": {
+        "diff": [
+          "E1A-R1 Set Low on marker change · effects changed"
+        ],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (possible)"
+        ],
+        "cases": 4,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "Disable receiver",
+      "expected": {
+        "kind": "enabled",
+        "edge": "disabled",
+        "probe": "disabled warning"
+      },
+      "actual": {
+        "diff": [
+          "E1A-R2 Transition on Low · enabled changed"
+        ],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (disabled)"
+        ],
+        "cases": 4,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "Initiate on Review",
+      "expected": {
+        "kind": "trigger",
+        "edge": "possible",
+        "probe": "review edit"
+      },
+      "actual": {
+        "diff": [
+          "E1A-R1 Set Low on marker change · trigger changed"
+        ],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (possible)"
+        ],
+        "cases": 6,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "Change destination to In Progress",
+      "expected": {
+        "kind": "effects",
+        "edge": "possible",
+        "probe": "direct priority path"
+      },
+      "actual": {
+        "diff": [
+          "E1A-R2 Transition on Low · effects changed"
+        ],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (possible)"
+        ],
+        "cases": 4,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "Disallow other automation",
+      "expected": {
+        "kind": "chain",
+        "edge": "chaining off",
+        "probe": "direct and chained inputs"
+      },
+      "actual": {
+        "diff": [
+          "E1A-R2 Transition on Low · chain changed"
+        ],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (chaining off)"
+        ],
+        "cases": 4,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "Remove upstream rule",
+      "expected": {
+        "kind": "removed",
+        "edge": "none",
+        "probe": "direct and chained inputs"
+      },
+      "actual": {
+        "diff": [
+          "E1A-R1 Set Low on marker change removed",
+          "Rule list or order changed"
+        ],
+        "edges": [],
+        "cases": 4,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "Edit description only",
+      "expected": {
+        "kind": "no semantic change",
+        "edge": "possible",
+        "probe": "same input set"
+      },
+      "actual": {
+        "diff": [],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (possible)"
+        ],
+        "cases": 4,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "Smart value",
+      "expected": {
+        "kind": "guards",
+        "edge": "possible",
+        "probe": "direct and chained inputs"
+      },
+      "actual": {
+        "diff": [
+          "E1A-R2 Transition on Low · guards changed",
+          "E1A-R2 Transition on Low · effects changed",
+          "E1A-R2 Transition on Low · branch or expression changed"
+        ],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (possible)"
+        ],
+        "cases": 6,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "External action inside a branch",
+      "expected": {
+        "kind": "abstain",
+        "edge": "none",
+        "probe": "unsupported nested action"
+      },
+      "actual": {
+        "kind": "abstain",
+        "reason": "Unsupported action, condition or branch. Remove external integrations, unbounded targets and unsupported components."
+      },
+      "pass": true
+    },
+    {
+      "name": "Unbounded related write",
+      "expected": {
+        "kind": "abstain",
+        "edge": "none",
+        "probe": "unbounded targets"
+      },
+      "actual": {
+        "kind": "abstain",
+        "reason": "Use a fixture parent, subtask or link. A search or unrelated target could affect pre-existing issues."
+      },
+      "pass": true
+    },
+    {
+      "name": "Reassigned import identifiers",
+      "expected": {
+        "kind": "no semantic change",
+        "edge": "possible",
+        "probe": "same input set"
+      },
+      "actual": {
+        "diff": [],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (possible)"
+        ],
+        "cases": 4,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    },
+    {
+      "name": "Reverse condition operator",
+      "expected": {
+        "kind": "guards",
+        "edge": "possible",
+        "probe": "direct and chained inputs"
+      },
+      "actual": {
+        "diff": [
+          "E1A-R2 Transition on Low · guards changed",
+          "E1A-R2 Transition on Low · effects changed",
+          "E1A-R2 Transition on Low · branch or expression changed"
+        ],
+        "edges": [
+          "E1A-R1 Set Low on marker change → E1A-R2 Transition on Low via Priority (possible)"
+        ],
+        "cases": 6,
+        "duplicates": 0,
+        "relevant": true
+      },
+      "detected": true,
+      "graph": true,
+      "pass": true
+    }
+  ]
+}

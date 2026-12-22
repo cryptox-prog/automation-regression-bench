@@ -1,0 +1,149 @@
+{
+  "started": {
+    "outcome": "edit-accepted",
+    "editStatus": 204,
+    "observation": {
+      "checkpointSeconds": 60,
+      "retryUntilSeconds": 90,
+      "pollSeconds": 5,
+      "requiredEffect": "Correlated Automation for Jira priority change from Medium to Low",
+      "coverage": "Terminal state and bounded complete issue changelog on a fresh fixture"
+    },
+    "configuration": {
+      "hash": "5e2fc94865f2484979d5a4f961450ed2b9978182aa7bdfb9e16fbc2c755e13ec",
+      "export": "../e1a/evidence/baseline-on.json"
+    },
+    "before": {
+      "statuses": {
+        "issue": 200,
+        "history": 200
+      },
+      "issue": {
+        "id": "10016",
+        "state": {
+          "status": "To Do",
+          "review": "Pending",
+          "priority": "Medium",
+          "duedate": null
+        }
+      },
+      "entries": []
+    },
+    "receipt": {
+      "issueKey": "E1A-12",
+      "revision": "baseline",
+      "historyIds": [],
+      "startedAt": 1796728777284
+    }
+  },
+  "observed": {
+    "elapsedSeconds": 6.893,
+    "current": {
+      "statuses": {
+        "issue": 200,
+        "history": 200
+      },
+      "issue": {
+        "id": "10016",
+        "state": {
+          "status": "Done",
+          "review": "Pending",
+          "priority": "Low",
+          "duedate": "2026-12-22"
+        }
+      },
+      "entries": [
+        {
+          "id": "10075",
+          "created": "2026-12-08T16:49:37.838+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "duedate",
+              "from": null,
+              "to": "2026-12-22 00:00:00.0"
+            }
+          ]
+        },
+        {
+          "id": "10076",
+          "created": "2026-12-08T16:49:40.708+0530",
+          "actor": "Automation for Jira",
+          "changes": [
+            {
+              "field": "priority",
+              "from": "Medium",
+              "to": "Low"
+            }
+          ]
+        },
+        {
+          "id": "10077",
+          "created": "2026-12-08T16:49:43.338+0530",
+          "actor": "Automation for Jira",
+          "changes": [
+            {
+              "field": "status",
+              "from": "To Do",
+              "to": "Done"
+            },
+            {
+              "field": "resolution",
+              "from": null,
+              "to": "Done"
+            }
+          ]
+        }
+      ]
+    },
+    "configuration": {
+      "hash": "5e2fc94865f2484979d5a4f961450ed2b9978182aa7bdfb9e16fbc2c755e13ec",
+      "export": "../e1a/evidence/baseline-on.json"
+    },
+    "outcome": "observed assertion failure",
+    "entries": [
+      {
+        "id": "10075",
+        "created": "2026-12-08T16:49:37.838+0530",
+        "actor": "other actor",
+        "changes": [
+          {
+            "field": "duedate",
+            "from": null,
+            "to": "2026-12-22 00:00:00.0"
+          }
+        ]
+      },
+      {
+        "id": "10076",
+        "created": "2026-12-08T16:49:40.708+0530",
+        "actor": "Automation for Jira",
+        "changes": [
+          {
+            "field": "priority",
+            "from": "Medium",
+            "to": "Low"
+          }
+        ]
+      },
+      {
+        "id": "10077",
+        "created": "2026-12-08T16:49:43.338+0530",
+        "actor": "Automation for Jira",
+        "changes": [
+          {
+            "field": "status",
+            "from": "To Do",
+            "to": "Done"
+          },
+          {
+            "field": "resolution",
+            "from": null,
+            "to": "Done"
+          }
+        ]
+      }
+    ]
+  },
+  "polls": 1
+}

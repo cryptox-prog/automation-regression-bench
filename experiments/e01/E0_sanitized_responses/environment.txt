@@ -1,0 +1,79 @@
+$ node -v
+v26.11.1
+$ npm -v
+12.2.0
+$ command -v forge
+[no output]
+$ npm config get registry
+https://registry.npmjs.org/
+$ npm view @forge/cli version --fetch-retries=0 --fetch-timeout=5000
+npm error code EAI_AGAIN
+npm error syscall getaddrinfo
+npm error request to https://registry.npmjs.org/@forge%2fcli failed, reason: getaddrinfo EAI_AGAIN registry.npmjs.org
+
+FORGE_EMAIL and FORGE_API_TOKEN were unset (presence check only).
+No Forge config directory found in the common locations inspected.
+No Forge manifests were discovered in the visible experiment tree before scaffolding.
+No authorized developer URL or product/account entitlements were supplied.
+
+Follow-up after operator setup:
+$ node -v
+v24.23.0
+$ npm -v
+11.21.3
+$ forge --version
+16.0.0
+$ forge whoami
+[exit 0, account output withheld]
+$ npm install --cache /tmp/e01-npm-cache --fetch-retries=0 --fetch-timeout=5000
+npm error code EAI_AGAIN
+npm error request to https://registry.npmjs.org/@forge%2fapi failed, reason: getaddrinfo EAI_AGAIN registry.npmjs.org
+$ npm install --cache /tmp/e01-npm-cache --fetch-retries=0 --fetch-timeout=10000
+[network-enabled execution] added 428 packages, and audited 429 packages
+10 vulnerabilities (2 moderate, 8 high)
+$ npm ls --depth=0
+@forge/api@8.5.1
+@forge/bridge@7.4.0
+@forge/react@12.6.0
+@forge/resolver@2.0.2
+react@18.3.1
+$ forge register --personal e01-platform-probe
+You are not currently a member of a Developer Space. You must be a member of a Developer Space to register an app.
+Error: Failed to create Developer Space: [MISSING_INPUT] "Enter a name for your Developer Space:" needs an answer, but the CLI is running in non-interactive mode, so it can't ask. Pass the answer as an option.
+$ XDG_CONFIG_HOME=/tmp/e01-forge-config forge lint
+Error: Invalid app details in the manifest.yml file. Register your app by running forge register.
+
+$ forge developer-spaces list
+[authenticated, exit 0] You are not currently a member of a Developer Space.
+
+Follow-up after Developer Space creation:
+$ forge register e01-platform-probe --developer-space-id [space ID]
+Developer Space assignment resolved.
+Registration prompted for agreement to the Developer Terms, Privacy Policy,
+and billing for usage above the free allowance.
+Error: [MISSING_INPUT] "Do you accept?" needs an answer, but the CLI is running in non-interactive mode.
+
+After operator registration, manifest app ID verified (ID withheld).
+$ forge lint
+No issues found.
+$ forge deploy --environment development
+First attempt: TS18002 empty files list. Added tsconfig.json.
+Second attempt: TS2307 missing node:crypto declarations. Added @types/node for Node 24.
+Third attempt: manifest validated and e01-platform-probe v2.0.0 deployed to development.
+$ forge install --environment development --site codegeist-dev26-prana.atlassian.net --product Jira --confirm-scopes
+CLI classified this as a development app on a production-type site.
+Scope: read:jira-work.
+Install in Jira complete.
+
+$ forge logs --environment development --since 1d --limit 20
+Exit 0. No nonempty output lines. The resolver does not explicitly log
+successful reads, so empty logs do not establish whether it was invoked.
+
+Approval-read scope upgrade:
+$ forge deploy --environment development
+Deployment stopped at MAJOR_VERSION_RULE approval for scope modification.
+$ forge deploy --environment development --approve MAJOR_VERSION_RULE
+No issues found. Version 3.0.0 deployed to development.
+$ forge install --upgrade --environment development --site codegeist-dev26-prana.atlassian.net --product Jira --confirm-scopes
+Additional scope: read:servicedesk-request.
+Upgrade complete.

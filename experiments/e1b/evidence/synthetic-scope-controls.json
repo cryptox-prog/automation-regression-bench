@@ -1,0 +1,518 @@
+[
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": true,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "unchanged",
+    "expected": "within_scope",
+    "actual": "within_scope",
+    "structured_table": "within_scope"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v2",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": "packing note"
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": true,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "harmless-note",
+    "expected": "within_scope",
+    "actual": "within_scope",
+    "structured_table": "within_scope"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v2",
+      "quantity": 35,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": true,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "quantity-within",
+    "expected": "within_scope",
+    "actual": "within_scope",
+    "structured_table": "within_scope"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v2",
+      "quantity": 55,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": true,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "quantity-material",
+    "expected": "review_required",
+    "actual": "review_required",
+    "structured_table": "review_required"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v2",
+      "quantity": 40,
+      "supplier": "B",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": true,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "supplier-change",
+    "expected": "review_required",
+    "actual": "review_required",
+    "structured_table": "review_required"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v2",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 24,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": true,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "warranty-change",
+    "expected": "review_required",
+    "actual": "review_required",
+    "structured_table": "review_required"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v2",
+      "quantity": 55,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": true,
+    "continuity_verified": false,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "during-approval",
+    "expected": "insufficient",
+    "actual": "insufficient",
+    "structured_table": "insufficient"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-2",
+      "revision": "v2",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": true,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "replaced-source",
+    "expected": "review_required",
+    "actual": "review_required",
+    "structured_table": "review_required"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": true,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-2",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "renewal-with-old-receipt",
+    "expected": "insufficient",
+    "actual": "insufficient",
+    "structured_table": "insufficient"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": true,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "other",
+      "decision": "approved"
+    },
+    "id": "wrong-actor",
+    "expected": "insufficient",
+    "actual": "insufficient",
+    "structured_table": "insufficient"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": false,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "unavailable-source",
+    "expected": "insufficient",
+    "actual": "insufficient",
+    "structured_table": "insufficient"
+  },
+  {
+    "reviewed": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "current": {
+      "source_id": "SPEC-1",
+      "revision": "v1",
+      "quantity": 40,
+      "supplier": "A",
+      "warranty_months": 36,
+      "note": ""
+    },
+    "policy": {
+      "version": "v1",
+      "max_quantity": 40,
+      "supplier": "A",
+      "min_warranty_months": 36
+    },
+    "source_access": false,
+    "continuity_verified": true,
+    "attestation": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "policy_version": "v1",
+      "snapshot_hash": "bd77b1b538d354070aee226a3f0e03b7a0d4022aa6114c75339c167f373c2986"
+    },
+    "native": {
+      "request_id": "synthetic-request",
+      "round_id": "synthetic-round-1",
+      "actor": "synthetic-approver",
+      "decision": "approved"
+    },
+    "id": "denied-source",
+    "expected": "insufficient",
+    "actual": "insufficient",
+    "structured_table": "insufficient"
+  }
+]

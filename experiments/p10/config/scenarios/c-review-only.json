@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "title": "C \u00b7 Review edit alone leaves Priority and status unchanged",
+  "initial": {
+    "status": "10009",
+    "priority": "3",
+    "review": "10032",
+    "dueDate": null
+  },
+  "edits": [
+    {
+      "field": "review",
+      "value": "10033",
+      "checkpoint": {
+        "waitSeconds": 60,
+        "timeoutSeconds": 90,
+        "required": [],
+        "forbidden": [
+          {
+            "field": "status",
+            "to": "10001",
+            "actor": "automation"
+          }
+        ],
+        "assertions": [
+          {
+            "field": "status",
+            "op": "eq",
+            "value": "10009"
+          },
+          {
+            "field": "priority",
+            "op": "eq",
+            "value": "3"
+          },
+          {
+            "field": "review",
+            "op": "eq",
+            "value": "10033"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "pending": {
+    "http": 200,
+    "project": "10002",
+    "type": "10011",
+    "status": {
+      "id": "10009",
+      "name": "To Do"
+    },
+    "priority": {
+      "id": "4",
+      "name": "Low"
+    },
+    "review": {
+      "id": "10032",
+      "value": "Pending"
+    }
+  },
+  "accepted": {
+    "http": 200,
+    "project": "10002",
+    "type": "10011",
+    "status": {
+      "id": "10001",
+      "name": "Done"
+    },
+    "priority": {
+      "id": "4",
+      "name": "Low"
+    },
+    "review": {
+      "id": "10033",
+      "value": "Accepted"
+    }
+  },
+  "createMetadata": {
+    "http": 200,
+    "options": [
+      {
+        "field": "customfield_10058",
+        "allowed": [
+          {
+            "id": "10032",
+            "label": "Pending"
+          },
+          {
+            "id": "10033",
+            "label": "Accepted"
+          }
+        ]
+      },
+      {
+        "field": "priority",
+        "allowed": [
+          {
+            "id": "1",
+            "label": "Highest"
+          },
+          {
+            "id": "2",
+            "label": "High"
+          },
+          {
+            "id": "3",
+            "label": "Medium"
+          },
+          {
+            "id": "4",
+            "label": "Low"
+          },
+          {
+            "id": "5",
+            "label": "Lowest"
+          }
+        ]
+      }
+    ]
+  },
+  "history": {
+    "http": 200,
+    "items": [
+      {
+        "field": "priority",
+        "from": "3",
+        "fromLabel": "Medium",
+        "to": "4",
+        "toLabel": "Low"
+      },
+      {
+        "field": "status",
+        "from": "10009",
+        "fromLabel": "To Do",
+        "to": "10001",
+        "toLabel": "Done"
+      }
+    ]
+  }
+}

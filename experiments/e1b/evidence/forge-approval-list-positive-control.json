@@ -1,0 +1,21 @@
+{
+  "source": "user-provided sanitized panel response",
+  "caller_context": "Forge asUser",
+  "issue": "E0TEST-1",
+  "request_type": "Get IT help",
+  "start": 0,
+  "capture": {
+    "mode": "approvals",
+    "response": {
+      "status": 200,
+      "body": {
+        "size": 0,
+        "start": 0,
+        "limit": 10,
+        "isLastPage": true,
+        "values": []
+      }
+    }
+  },
+  "fixture_changed": false
+}

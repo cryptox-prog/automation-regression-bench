@@ -1,0 +1,301 @@
+{
+  "cloud": true,
+  "rules": [
+    {
+      "id": 492239759719677,
+      "clientKey": "redacted-fef65081db44",
+      "name": "E1A-R1 Set Low on marker change",
+      "state": "ENABLED",
+      "description": "",
+      "authorAccountId": "redacted-4efe482e7090",
+      "actor": {
+        "type": "ACCOUNT_ID",
+        "value": "redacted-93dd94ba68b4"
+      },
+      "created": 1796565580963,
+      "updated": 1796565580963,
+      "trigger": {
+        "id": "c267b5cb-4667-5651-84fd-a4aa9b4a274a",
+        "parentId": null,
+        "conditionParentId": null,
+        "component": "TRIGGER",
+        "type": "jira.issue.field.changed",
+        "value": {
+          "eventFilters": [
+            "ari:cloud:jira:8242b349-89c7-52cf-ad02-91fe6d7d4c7b:project/10002"
+          ],
+          "changeType": "ANY_CHANGE",
+          "fields": [
+            {
+              "value": "duedate",
+              "type": "field"
+            }
+          ],
+          "actions": []
+        },
+        "conditions": [],
+        "children": [],
+        "schemaVersion": 2,
+        "connectionId": null,
+        "checksum": null
+      },
+      "components": [
+        {
+          "id": "4309b920-51ab-5bc5-b956-c96747cf79ec",
+          "parentId": null,
+          "conditionParentId": null,
+          "component": "ACTION",
+          "type": "jira.issue.edit",
+          "value": {
+            "operations": [
+              {
+                "field": {
+                  "type": "ID",
+                  "value": "priority"
+                },
+                "fieldType": "priority",
+                "type": "SET",
+                "value": {
+                  "type": "ID",
+                  "value": "4"
+                }
+              }
+            ],
+            "advancedFields": null,
+            "sendNotifications": true
+          },
+          "conditions": [],
+          "children": [],
+          "schemaVersion": 12,
+          "connectionId": null,
+          "checksum": null
+        }
+      ],
+      "canOtherRuleTrigger": false,
+      "notifyOnError": "FIRSTERROR",
+      "projects": [],
+      "labels": [],
+      "tags": [
+        {
+          "id": 492243199132620,
+          "ruleIdUuid": "491f2c7b-cfd6-559f-9502-eb118a9a2813",
+          "tagType": "IS_RULE_AN_ORCHESTRATION",
+          "tagValue": "redacted-b5bea41b6c62"
+        },
+        {
+          "id": 492243216171640,
+          "ruleIdUuid": "491f2c7b-cfd6-559f-9502-eb118a9a2813",
+          "tagType": "ORCHESTRATION_CONFIG_ID",
+          "tagValue": "redacted-fbad9ebbdf6f"
+        },
+        {
+          "id": 492243199132619,
+          "ruleIdUuid": "491f2c7b-cfd6-559f-9502-eb118a9a2813",
+          "tagType": "ORCHESTRATION_VERSION",
+          "tagValue": "redacted-6b86b273ff34"
+        }
+      ],
+      "ruleScope": {
+        "resources": [
+          "ari:cloud:jira:8242b349-89c7-52cf-ad02-91fe6d7d4c7b:project/10002"
+        ]
+      },
+      "ruleHome": {
+        "ruleLifecycleHome": {
+          "locationARI": "ari:cloud:jira:8242b349-89c7-52cf-ad02-91fe6d7d4c7b:project/10002"
+        },
+        "ruleBillingHome": {
+          "locationARI": "ari:cloud:jira-software::site/8242b349-89c7-52cf-ad02-91fe6d7d4c7b"
+        }
+      },
+      "writeAccessType": "OWNER_ONLY",
+      "readAccessType": "UNRESTRICTED",
+      "collaborators": [],
+      "billingType": "NORMAL",
+      "idUuid": "491f2c7b-cfd6-559f-9502-eb118a9a2813",
+      "partitionId": "redacted-fef65081db44",
+      "checksum": {
+        "version": 3,
+        "value": "b443af36a215b028b76f61c827ecb6096678dcf1a67f8756e1e4dc7005dc5082"
+      },
+      "currentVersionId": null,
+      "ruleArchetype": null,
+      "draftId": null,
+      "editRestrictions": null
+    },
+    {
+      "id": 492244040956870,
+      "clientKey": "redacted-fef65081db44",
+      "name": "E1A-R2 Transition on Low",
+      "state": "ENABLED",
+      "description": "",
+      "authorAccountId": "redacted-4efe482e7090",
+      "actor": {
+        "type": "ACCOUNT_ID",
+        "value": "redacted-93dd94ba68b4"
+      },
+      "created": 1796565796407,
+      "updated": 1796579741876,
+      "trigger": {
+        "id": "27b74fa9-65a7-5090-97a4-81ef3cfeb37b",
+        "parentId": null,
+        "conditionParentId": null,
+        "component": "TRIGGER",
+        "type": "jira.issue.field.changed",
+        "value": {
+          "eventFilters": [
+            "ari:cloud:jira:8242b349-89c7-52cf-ad02-91fe6d7d4c7b:project/10002"
+          ],
+          "changeType": "ANY_CHANGE",
+          "fields": [
+            {
+              "value": "priority",
+              "type": "field"
+            }
+          ],
+          "actions": []
+        },
+        "conditions": [],
+        "children": [],
+        "schemaVersion": 2,
+        "connectionId": null,
+        "checksum": null
+      },
+      "components": [
+        {
+          "id": "8a1ab7c5-f499-5267-9603-189617a686f8",
+          "parentId": null,
+          "conditionParentId": null,
+          "component": "CONDITION",
+          "type": "jira.issue.condition",
+          "value": {
+            "selectedField": {
+              "type": "ID",
+              "value": "priority"
+            },
+            "selectedFieldType": "priority",
+            "comparison": "EQUALS",
+            "compareValue": {
+              "type": "ID",
+              "modifier": null,
+              "value": "4",
+              "multiValue": false,
+              "source": null
+            }
+          },
+          "conditions": [],
+          "children": [],
+          "schemaVersion": 3,
+          "connectionId": null,
+          "checksum": null
+        },
+        {
+          "id": "714a6a03-adf7-55e5-afea-36aacfbb8568",
+          "parentId": null,
+          "conditionParentId": null,
+          "component": "CONDITION",
+          "type": "jira.issue.condition",
+          "value": {
+            "selectedField": {
+              "type": "NAME",
+              "value": "Review"
+            },
+            "selectedFieldType": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+            "comparison": "EQUALS",
+            "compareValue": {
+              "type": "NAME",
+              "modifier": null,
+              "value": "Accepted",
+              "multiValue": false,
+              "source": null
+            }
+          },
+          "conditions": [],
+          "children": [],
+          "schemaVersion": 3,
+          "connectionId": null,
+          "checksum": null
+        },
+        {
+          "id": "cf1a2a22-238b-5d00-afae-e606b3bbeb04",
+          "parentId": null,
+          "conditionParentId": null,
+          "component": "ACTION",
+          "type": "jira.issue.transition",
+          "value": {
+            "operations": [],
+            "advancedFields": null,
+            "sendNotifications": true,
+            "destinationStatus": {
+              "type": "NAME",
+              "value": "Done"
+            },
+            "transitionMatch": ""
+          },
+          "conditions": [],
+          "children": [],
+          "schemaVersion": 11,
+          "connectionId": null,
+          "checksum": null
+        }
+      ],
+      "canOtherRuleTrigger": true,
+      "notifyOnError": "FIRSTERROR",
+      "projects": [],
+      "labels": [],
+      "tags": [
+        {
+          "id": 492480798753347,
+          "ruleIdUuid": "7a0090a4-5ddb-56fa-bb36-4e6a2e87c4ab",
+          "tagType": "ORCHESTRATION_CONFIG_ID",
+          "tagValue": "redacted-ce6e5ea02abb"
+        },
+        {
+          "id": 492480781434852,
+          "ruleIdUuid": "7a0090a4-5ddb-56fa-bb36-4e6a2e87c4ab",
+          "tagType": "IS_RULE_UPDATED",
+          "tagValue": "redacted-b5bea41b6c62"
+        },
+        {
+          "id": 492480781434851,
+          "ruleIdUuid": "7a0090a4-5ddb-56fa-bb36-4e6a2e87c4ab",
+          "tagType": "IS_RULE_AN_ORCHESTRATION",
+          "tagValue": "redacted-b5bea41b6c62"
+        },
+        {
+          "id": 492480781434850,
+          "ruleIdUuid": "7a0090a4-5ddb-56fa-bb36-4e6a2e87c4ab",
+          "tagType": "ORCHESTRATION_VERSION",
+          "tagValue": "redacted-e7f6c011776e"
+        }
+      ],
+      "ruleScope": {
+        "resources": [
+          "ari:cloud:jira:8242b349-89c7-52cf-ad02-91fe6d7d4c7b:project/10002"
+        ]
+      },
+      "ruleHome": {
+        "ruleLifecycleHome": {
+          "locationARI": "ari:cloud:jira:8242b349-89c7-52cf-ad02-91fe6d7d4c7b:project/10002"
+        },
+        "ruleBillingHome": {
+          "locationARI": "ari:cloud:jira-software::site/8242b349-89c7-52cf-ad02-91fe6d7d4c7b"
+        }
+      },
+      "writeAccessType": "OWNER_ONLY",
+      "readAccessType": "UNRESTRICTED",
+      "collaborators": [],
+      "billingType": "NORMAL",
+      "idUuid": "7a0090a4-5ddb-56fa-bb36-4e6a2e87c4ab",
+      "partitionId": "redacted-fef65081db44",
+      "checksum": {
+        "version": 3,
+        "value": "a38ebb6393e51e77df41fee8ad783f2321acb916bd89edd0efee1983cb2ddcf3"
+      },
+      "currentVersionId": null,
+      "ruleArchetype": null,
+      "draftId": null,
+      "editRestrictions": null
+    }
+  ]
+}

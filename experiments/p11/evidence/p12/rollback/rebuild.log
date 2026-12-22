@@ -1,0 +1,61 @@
+npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+
+added 433 packages in 10s
+
+38 packages are looking for funding
+  run `npm fund` for details
+
+> automation-regression-bench@0.1.0 typecheck
+> tsc --noEmit
+
+
+> automation-regression-bench@0.1.0 test
+> npm run build:rest && node tests/core.test.cjs && node scripts/smoke.cjs
+
+
+> automation-regression-bench@0.1.0 build:rest
+> tsc -p tsconfig.rest.json
+
+✔ Immutable scenario edits and suite versions survive archival (3.167769ms)
+✔ Ownership, project authorization and fixture rechecks fail closed (0.57854ms)
+✔ Live-shaped metadata supports designated options and rejects environment mapping failures (1.600713ms)
+✔ Typed Priority adapter checks editmeta and sends ID payload (0.338962ms)
+✔ Comparison classifications, changed versions, mappings and missing observations (0.522711ms)
+✔ P1.0 native ledger yields one regression and two unchanged controls (0.257856ms)
+✔ Sequential suite claims, cancellation, interrupted recovery and observation expiry (8.990522ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20.528824
+{
+  "type": "synthetic transport; no Jira operations",
+  "cases": {
+    "A guarded": "observed-pass",
+    "A baseline": "assertion-failure",
+    "B guarded": "observed-pass",
+    "B baseline": "observed-pass",
+    "C guarded": "observed-pass",
+    "C baseline": "observed-pass",
+    "Wrong seed": "initial-state-mismatch",
+    "Missing effect": "inconclusive",
+    "Lost write response": "observed-pass",
+    "Resume after deadline": "inconclusive"
+  }
+}
+
+> automation-regression-bench@0.1.0 build:ui
+> tsc -p tsconfig.ui.json && node scripts/build-custom-ui.cjs
+
+bridge-probe:
+  asset 452.db63bbb043f83ea485ff.js 160 KiB [emitted] [immutable] (id hint: vendors)
+  asset 741.ef1ef246301387675131.js 73 KiB [emitted] [immutable] (id hint: vendors)
+  asset main.js 14.4 KiB [emitted] (name: main)
+
+bench:
+  asset main.js 200 KiB [emitted] (name: main)
+  asset 452.db63bbb043f83ea485ff.js 160 KiB [emitted] [immutable] (id hint: vendors)
+  asset 741.ef1ef246301387675131.js 73 KiB [emitted] [immutable] (id hint: vendors)

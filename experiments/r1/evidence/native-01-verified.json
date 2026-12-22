@@ -1,0 +1,121 @@
+{
+  "receipts": [
+    {
+      "key": "ARBTEST2-31",
+      "initial": {
+        "priority": "High",
+        "start": null,
+        "due": "2031-05-11",
+        "status": "To Do"
+      },
+      "final": {
+        "priority": "High",
+        "start": "2031-05-11",
+        "due": "2031-05-18",
+        "status": "To Do"
+      },
+      "editAcknowledged": "2026-12-22T13:12:27.502Z",
+      "captured": "2026-12-22T13:13:39.787Z",
+      "elapsedMs": 72285,
+      "history": [
+        {
+          "field": "Start date",
+          "at": "2026-12-22T08:12:27.100-0500",
+          "to": "2031-05-11",
+          "actor": "operator"
+        },
+        {
+          "field": "duedate",
+          "at": "2026-12-22T08:12:30.710-0500",
+          "to": "2031-05-18",
+          "actor": "rule actor"
+        }
+      ],
+      "independentCheck": {
+        "at": "2026-12-22T13:17:07.789Z",
+        "ok": true,
+        "expectedDue": "2031-05-18",
+        "observedDue": "2031-05-18",
+        "historyItems": 2
+      }
+    },
+    {
+      "key": "ARBTEST2-32",
+      "initial": {
+        "priority": "Medium",
+        "start": null,
+        "due": "2031-05-11",
+        "status": "To Do"
+      },
+      "final": {
+        "priority": "Medium",
+        "start": "2031-05-11",
+        "due": "2031-05-14",
+        "status": "To Do"
+      },
+      "editAcknowledged": "2026-12-22T13:14:05.837Z",
+      "captured": "2026-12-22T13:15:12.435Z",
+      "elapsedMs": 66598,
+      "history": [
+        {
+          "field": "Start date",
+          "at": "2026-12-22T08:14:05.373-0500",
+          "to": "2031-05-11",
+          "actor": "operator"
+        },
+        {
+          "field": "duedate",
+          "at": "2026-12-22T08:14:08.254-0500",
+          "to": "2031-05-14",
+          "actor": "rule actor"
+        }
+      ],
+      "independentCheck": {
+        "at": "2026-12-22T13:17:09.902Z",
+        "ok": true,
+        "expectedDue": "2031-05-14",
+        "observedDue": "2031-05-14",
+        "historyItems": 2
+      }
+    },
+    {
+      "key": "ARBTEST2-33",
+      "initial": {
+        "priority": "Low",
+        "start": null,
+        "due": "2031-05-11",
+        "status": "To Do"
+      },
+      "final": {
+        "priority": "Low",
+        "start": "2031-05-11",
+        "due": "2031-05-14",
+        "status": "To Do"
+      },
+      "editAcknowledged": "2026-12-22T13:15:41.082Z",
+      "captured": "2026-12-22T13:16:48.458Z",
+      "elapsedMs": 67376,
+      "history": [
+        {
+          "field": "Start date",
+          "at": "2026-12-22T08:15:40.613-0500",
+          "to": "2031-05-11",
+          "actor": "operator"
+        },
+        {
+          "field": "duedate",
+          "at": "2026-12-22T08:15:43.694-0500",
+          "to": "2031-05-14",
+          "actor": "rule actor"
+        }
+      ],
+      "independentCheck": {
+        "at": "2026-12-22T13:17:12.612Z",
+        "ok": true,
+        "expectedDue": "2031-05-14",
+        "observedDue": "2031-05-14",
+        "historyItems": 2
+      }
+    }
+  ]
+}

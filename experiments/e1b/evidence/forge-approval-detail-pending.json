@@ -1,0 +1,26 @@
+{
+  "source": "user-provided sanitized panel response",
+  "caller_context": "Forge asUser",
+  "issue": "E0TEST-5",
+  "requested_round_id": "1",
+  "fixture_changed": false,
+  "capture": {
+    "mode": "approval",
+    "response": {
+      "status": 200,
+      "body": {
+        "id": "1",
+        "name": "Waiting for approval",
+        "finalDecision": "pending",
+        "canAnswerApproval": false,
+        "approvers": [],
+        "createdDate": {
+          "iso8601": "2026-12-05T23:10:50+0530",
+          "jira": "2026-12-05T23:10:50.850+0530",
+          "friendly": "Saturday 11:10 PM",
+          "epochMillis": 1796492450850
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,716 @@
+[
+  {
+    "step": "baseline",
+    "method": "GET",
+    "path": "/issue/E0TEST-1?fields=summary,issuelinks,priority,status,parent,issuetype",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10000",
+      "key": "E0TEST-1",
+      "fields": {
+        "summary": "E0 Smoke Test",
+        "issuetype": {
+          "id": "10001",
+          "name": "[System] Service request",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "issuelinks": [],
+        "priority": {
+          "name": "Highest",
+          "id": "1"
+        },
+        "status": {
+          "name": "Waiting for support",
+          "id": "10002",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "E0 relationship request A",
+    "method": "POST",
+    "path": "/issue",
+    "status": 201,
+    "body": {
+      "id": "10001",
+      "key": "E0TEST-2"
+    }
+  },
+  {
+    "step": "E0 relationship request B",
+    "method": "POST",
+    "path": "/issue",
+    "status": 201,
+    "body": {
+      "id": "10002",
+      "key": "E0TEST-3"
+    }
+  },
+  {
+    "step": "link E0TEST-2",
+    "method": "POST",
+    "path": "/issueLink",
+    "status": 201,
+    "body": null
+  },
+  {
+    "step": "before transition",
+    "method": "GET",
+    "path": "/issue/E0TEST-1?fields=summary,issuelinks,priority,status,parent,issuetype",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10000",
+      "key": "E0TEST-1",
+      "fields": {
+        "summary": "E0 Smoke Test",
+        "issuetype": {
+          "id": "10001",
+          "name": "[System] Service request",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "issuelinks": [
+          {
+            "id": "10000",
+            "type": {
+              "id": "10003",
+              "name": "Relates",
+              "inward": "relates to",
+              "outward": "relates to"
+            },
+            "inwardIssue": {
+              "id": "10001",
+              "key": "E0TEST-2",
+              "fields": {
+                "summary": "E0 relationship request A",
+                "status": {
+                  "name": "Waiting for support",
+                  "id": "10002",
+                  "statusCategory": {
+                    "id": 4,
+                    "key": "indeterminate",
+                    "colorName": "yellow",
+                    "name": "In Progress"
+                  }
+                },
+                "priority": {
+                  "name": "Medium",
+                  "id": "3"
+                },
+                "issuetype": {
+                  "id": "10001",
+                  "name": "[System] Service request",
+                  "subtask": false,
+                  "avatarId": 10300,
+                  "hierarchyLevel": 0
+                }
+              }
+            }
+          }
+        ],
+        "priority": {
+          "name": "Highest",
+          "id": "1"
+        },
+        "status": {
+          "name": "Waiting for support",
+          "id": "10002",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "direct linked issue read",
+    "method": "GET",
+    "path": "/issue/E0TEST-2?fields=summary,issuelinks,priority,status,parent,issuetype",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10001",
+      "key": "E0TEST-2",
+      "fields": {
+        "summary": "E0 relationship request A",
+        "issuetype": {
+          "id": "10001",
+          "name": "[System] Service request",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "issuelinks": [
+          {
+            "id": "10000",
+            "type": {
+              "id": "10003",
+              "name": "Relates",
+              "inward": "relates to",
+              "outward": "relates to"
+            },
+            "outwardIssue": {
+              "id": "10000",
+              "key": "E0TEST-1",
+              "fields": {
+                "summary": "E0 Smoke Test",
+                "status": {
+                  "name": "Waiting for support",
+                  "id": "10002",
+                  "statusCategory": {
+                    "id": 4,
+                    "key": "indeterminate",
+                    "colorName": "yellow",
+                    "name": "In Progress"
+                  }
+                },
+                "priority": {
+                  "name": "Highest",
+                  "id": "1"
+                },
+                "issuetype": {
+                  "id": "10001",
+                  "name": "[System] Service request",
+                  "subtask": false,
+                  "avatarId": 10300,
+                  "hierarchyLevel": 0
+                }
+              }
+            }
+          }
+        ],
+        "priority": {
+          "name": "Medium",
+          "id": "3"
+        },
+        "status": {
+          "name": "Waiting for support",
+          "id": "10002",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "nonexistent issue control",
+    "method": "GET",
+    "path": "/issue/E0TEST-999999?fields=summary,issuelinks,priority,status,parent,issuetype",
+    "status": 404,
+    "body": null
+  },
+  {
+    "step": "available transitions",
+    "method": "GET",
+    "path": "/issue/E0TEST-1/transitions",
+    "status": 200,
+    "body": {
+      "expand": "transitions",
+      "transitions": [
+        {
+          "id": "851",
+          "name": "Respond to customer",
+          "to": {
+            "name": "Waiting for customer",
+            "id": "10004",
+            "statusCategory": {
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "In Progress"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "isLooped": false
+        },
+        {
+          "id": "891",
+          "name": "In progress",
+          "to": {
+            "name": "In Progress",
+            "id": "3",
+            "statusCategory": {
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "In Progress"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "isLooped": false
+        },
+        {
+          "id": "921",
+          "name": "Escalate",
+          "to": {
+            "name": "Escalated",
+            "id": "10008",
+            "statusCategory": {
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "In Progress"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "isLooped": false
+        },
+        {
+          "id": "901",
+          "name": "Cancel request",
+          "to": {
+            "name": "Canceled",
+            "id": "10003",
+            "statusCategory": {
+              "id": 3,
+              "key": "done",
+              "colorName": "green",
+              "name": "Done"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "isLooped": false
+        },
+        {
+          "id": "871",
+          "name": "Pending",
+          "to": {
+            "name": "Pending",
+            "id": "10006",
+            "statusCategory": {
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "In Progress"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "isLooped": false
+        },
+        {
+          "id": "761",
+          "name": "Resolve this issue",
+          "to": {
+            "name": "Resolved",
+            "id": "5",
+            "statusCategory": {
+              "id": 3,
+              "key": "done",
+              "colorName": "green",
+              "name": "Done"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "isLooped": false
+        }
+      ]
+    }
+  },
+  {
+    "step": "controlled transition",
+    "method": "POST",
+    "path": "/issue/E0TEST-1/transitions",
+    "status": 204,
+    "body": null
+  },
+  {
+    "step": "after transition before link swap",
+    "method": "GET",
+    "path": "/issue/E0TEST-1?fields=summary,issuelinks,priority,status,parent,issuetype",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10000",
+      "key": "E0TEST-1",
+      "fields": {
+        "summary": "E0 Smoke Test",
+        "issuetype": {
+          "id": "10001",
+          "name": "[System] Service request",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "issuelinks": [
+          {
+            "id": "10000",
+            "type": {
+              "id": "10003",
+              "name": "Relates",
+              "inward": "relates to",
+              "outward": "relates to"
+            },
+            "inwardIssue": {
+              "id": "10001",
+              "key": "E0TEST-2",
+              "fields": {
+                "summary": "E0 relationship request A",
+                "status": {
+                  "name": "Waiting for support",
+                  "id": "10002",
+                  "statusCategory": {
+                    "id": 4,
+                    "key": "indeterminate",
+                    "colorName": "yellow",
+                    "name": "In Progress"
+                  }
+                },
+                "priority": {
+                  "name": "Medium",
+                  "id": "3"
+                },
+                "issuetype": {
+                  "id": "10001",
+                  "name": "[System] Service request",
+                  "subtask": false,
+                  "avatarId": 10300,
+                  "hierarchyLevel": 0
+                }
+              }
+            }
+          }
+        ],
+        "priority": {
+          "name": "Highest",
+          "id": "1"
+        },
+        "status": {
+          "name": "Waiting for customer",
+          "id": "10004",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "remove first link",
+    "method": "DELETE",
+    "path": "/issueLink/10000",
+    "status": 204,
+    "body": null
+  },
+  {
+    "step": "link E0TEST-3",
+    "method": "POST",
+    "path": "/issueLink",
+    "status": 201,
+    "body": null
+  },
+  {
+    "step": "after link swap",
+    "method": "GET",
+    "path": "/issue/E0TEST-1?fields=summary,issuelinks,priority,status,parent,issuetype",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10000",
+      "key": "E0TEST-1",
+      "fields": {
+        "summary": "E0 Smoke Test",
+        "issuetype": {
+          "id": "10001",
+          "name": "[System] Service request",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "issuelinks": [
+          {
+            "id": "10001",
+            "type": {
+              "id": "10003",
+              "name": "Relates",
+              "inward": "relates to",
+              "outward": "relates to"
+            },
+            "inwardIssue": {
+              "id": "10002",
+              "key": "E0TEST-3",
+              "fields": {
+                "summary": "E0 relationship request B",
+                "status": {
+                  "name": "Waiting for support",
+                  "id": "10002",
+                  "statusCategory": {
+                    "id": 4,
+                    "key": "indeterminate",
+                    "colorName": "yellow",
+                    "name": "In Progress"
+                  }
+                },
+                "priority": {
+                  "name": "Medium",
+                  "id": "3"
+                },
+                "issuetype": {
+                  "id": "10001",
+                  "name": "[System] Service request",
+                  "subtask": false,
+                  "avatarId": 10300,
+                  "hierarchyLevel": 0
+                }
+              }
+            }
+          }
+        ],
+        "priority": {
+          "name": "Highest",
+          "id": "1"
+        },
+        "status": {
+          "name": "Waiting for customer",
+          "id": "10004",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "complete fixture history",
+    "method": "GET",
+    "path": "/issue/E0TEST-1/changelog?startAt=0&maxResults=100",
+    "status": 200,
+    "body": {
+      "maxResults": 100,
+      "startAt": 0,
+      "total": 5,
+      "isLast": true,
+      "values": [
+        {
+          "id": "10001",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T18:30:43.507+0530",
+          "items": [
+            {
+              "field": "priority",
+              "fieldtype": "jira",
+              "fieldId": "priority",
+              "from": "3",
+              "fromString": "Medium",
+              "to": "1",
+              "toString": "Highest"
+            }
+          ]
+        },
+        {
+          "id": "10005",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:39.241+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": null,
+              "fromString": null,
+              "to": "E0TEST-2",
+              "toString": "This work item relates to E0TEST-2"
+            }
+          ]
+        },
+        {
+          "id": "10006",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:43.006+0530",
+          "items": [
+            {
+              "field": "status",
+              "fieldtype": "jira",
+              "fieldId": "status",
+              "from": "10002",
+              "fromString": "Waiting for support",
+              "to": "10004",
+              "toString": "Waiting for customer"
+            }
+          ]
+        },
+        {
+          "id": "10008",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:45.026+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": "E0TEST-2",
+              "fromString": "This work item relates to E0TEST-2",
+              "to": null,
+              "toString": null
+            }
+          ]
+        },
+        {
+          "id": "10010",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:46.256+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": null,
+              "fromString": null,
+              "to": "E0TEST-3",
+              "toString": "This work item relates to E0TEST-3"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "step": "complete fixture history",
+    "method": "GET",
+    "path": "/issue/E0TEST-2/changelog?startAt=0&maxResults=100",
+    "status": 200,
+    "body": {
+      "maxResults": 100,
+      "startAt": 0,
+      "total": 2,
+      "isLast": true,
+      "values": [
+        {
+          "id": "10004",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:39.217+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": null,
+              "fromString": null,
+              "to": "E0TEST-1",
+              "toString": "This work item relates to E0TEST-1"
+            }
+          ]
+        },
+        {
+          "id": "10007",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:44.989+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": "E0TEST-1",
+              "fromString": "This work item relates to E0TEST-1",
+              "to": null,
+              "toString": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "step": "complete fixture history",
+    "method": "GET",
+    "path": "/issue/E0TEST-3/changelog?startAt=0&maxResults=100",
+    "status": 200,
+    "body": {
+      "maxResults": 100,
+      "startAt": 0,
+      "total": 1,
+      "isLast": true,
+      "values": [
+        {
+          "id": "10009",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:46.217+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": null,
+              "fromString": null,
+              "to": "E0TEST-1",
+              "toString": "This work item relates to E0TEST-1"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

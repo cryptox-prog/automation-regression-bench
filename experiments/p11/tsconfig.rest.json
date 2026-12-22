@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": ".rest-build"
+  },
+  "include": [
+    "scripts/rest.ts",
+    "src/adapters.ts",
+    "src/authorization.ts",
+    "src/comparison.ts",
+    "src/configuration-intelligence.ts",
+    "src/domain.ts",
+    "src/engine.ts",
+    "src/evidence-read.ts",
+    "src/jira.ts",
+    "src/onboarding.ts",
+    "src/privacy-cycle.ts",
+    "src/suite.ts"
+  ]
+}

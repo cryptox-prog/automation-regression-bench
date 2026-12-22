@@ -1,0 +1,20 @@
+[
+  {
+    "traceId": "3f8b90bf-4fa4-4682-a499-567f71bf33b8",
+    "status": "ok",
+    "reason": "select_ordered_run_pair",
+    "provenance": "bench-repository"
+  },
+  {
+    "traceId": "a5a45e82-5f21-4ac0-a7ff-fdbd0ebe9ad8",
+    "status": "ok",
+    "reason": "guided_review",
+    "provenance": "bench-repository"
+  },
+  {
+    "traceId": "c83b677b-f782-4bf4-b9d1-68aa3272a22e",
+    "status": "unavailable",
+    "reason": "comparison_unavailable",
+    "provenance": "bench-repository"
+  }
+]

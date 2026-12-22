@@ -1,0 +1,267 @@
+{
+  "http": [
+    200,
+    200,
+    200,
+    200
+  ],
+  "issueTypes": [
+    {
+      "id": "10007",
+      "name": "Subtask",
+      "subtask": true
+    },
+    {
+      "id": "10008",
+      "name": "Epic",
+      "subtask": false
+    },
+    {
+      "id": "10009",
+      "name": "Story",
+      "subtask": false
+    },
+    {
+      "id": "10010",
+      "name": "Bug",
+      "subtask": false
+    },
+    {
+      "id": "10011",
+      "name": "Task",
+      "subtask": false
+    }
+  ],
+  "createPagination": {
+    "startAt": 0,
+    "total": 19,
+    "count": 19
+  },
+  "fields": [
+    {
+      "key": "customfield_10058",
+      "name": "Review",
+      "schema": {
+        "type": "option",
+        "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+        "customId": 10058
+      },
+      "operations": [
+        "set"
+      ],
+      "required": false,
+      "hasDefaultValue": false,
+      "options": [
+        {
+          "id": "10032",
+          "label": "Pending"
+        },
+        {
+          "id": "10033",
+          "label": "Accepted"
+        }
+      ]
+    },
+    {
+      "key": "duedate",
+      "name": "Due date",
+      "schema": {
+        "type": "date",
+        "system": "duedate"
+      },
+      "operations": [
+        "set"
+      ],
+      "required": false,
+      "hasDefaultValue": false
+    },
+    {
+      "key": "issuetype",
+      "name": "Issue Type",
+      "schema": {
+        "type": "issuetype",
+        "system": "issuetype"
+      },
+      "operations": [],
+      "required": true,
+      "hasDefaultValue": false,
+      "options": [
+        {
+          "id": "10011",
+          "label": "Task"
+        }
+      ]
+    },
+    {
+      "key": "labels",
+      "name": "Labels",
+      "schema": {
+        "type": "array",
+        "items": "string",
+        "system": "labels"
+      },
+      "operations": [
+        "add",
+        "set",
+        "remove"
+      ],
+      "required": false,
+      "hasDefaultValue": false
+    },
+    {
+      "key": "priority",
+      "name": "Priority",
+      "schema": {
+        "type": "priority",
+        "system": "priority"
+      },
+      "operations": [
+        "set"
+      ],
+      "required": false,
+      "hasDefaultValue": true,
+      "options": [
+        {
+          "id": "1",
+          "label": "Highest"
+        },
+        {
+          "id": "2",
+          "label": "High"
+        },
+        {
+          "id": "3",
+          "label": "Medium"
+        },
+        {
+          "id": "4",
+          "label": "Low"
+        },
+        {
+          "id": "5",
+          "label": "Lowest"
+        }
+      ]
+    },
+    {
+      "key": "project",
+      "name": "Project",
+      "schema": {
+        "type": "project",
+        "system": "project"
+      },
+      "operations": [
+        "set"
+      ],
+      "required": true,
+      "hasDefaultValue": false,
+      "options": [
+        {
+          "id": "10002",
+          "label": "E1-A"
+        }
+      ]
+    },
+    {
+      "key": "reporter",
+      "name": "Reporter",
+      "schema": {
+        "type": "user",
+        "system": "reporter"
+      },
+      "operations": [
+        "set"
+      ],
+      "required": true,
+      "hasDefaultValue": true
+    },
+    {
+      "key": "summary",
+      "name": "Summary",
+      "schema": {
+        "type": "string",
+        "system": "summary"
+      },
+      "operations": [
+        "set"
+      ],
+      "required": true,
+      "hasDefaultValue": false
+    }
+  ],
+  "statuses": [
+    {
+      "id": "10001",
+      "name": "Done"
+    },
+    {
+      "id": "10009",
+      "name": "To Do"
+    },
+    {
+      "id": "3",
+      "name": "In Progress"
+    }
+  ],
+  "editable": {
+    "summary": {
+      "operations": [
+        "set"
+      ]
+    },
+    "labels": {
+      "operations": [
+        "add",
+        "set",
+        "remove"
+      ]
+    },
+    "duedate": {
+      "operations": [
+        "set"
+      ]
+    },
+    "priority": {
+      "operations": [
+        "set"
+      ],
+      "options": [
+        {
+          "id": "1",
+          "label": "Highest"
+        },
+        {
+          "id": "2",
+          "label": "High"
+        },
+        {
+          "id": "3",
+          "label": "Medium"
+        },
+        {
+          "id": "4",
+          "label": "Low"
+        },
+        {
+          "id": "5",
+          "label": "Lowest"
+        }
+      ]
+    },
+    "customfield_10058": {
+      "operations": [
+        "set"
+      ],
+      "options": [
+        {
+          "id": "10032",
+          "label": "Pending"
+        },
+        {
+          "id": "10033",
+          "label": "Accepted"
+        }
+      ]
+    }
+  }
+}

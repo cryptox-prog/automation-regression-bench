@@ -1,0 +1,21 @@
+{
+  "name": "automation-regression-bench",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@forge/api": "latest",
+    "@forge/bridge": "latest",
+    "@forge/kvs": "2.1.4",
+    "@forge/react": "latest",
+    "@forge/resolver": "latest",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "5.9.2"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:rest": "tsc -p tsconfig.rest.json"
+  }
+}

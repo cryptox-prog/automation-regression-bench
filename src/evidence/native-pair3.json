@@ -1,0 +1,223 @@
+{
+  "method": "Jira issue REST, original four histories and independent recovery using the Bench runner. No hosted KVS records modified.",
+  "targetSeconds": 60,
+  "localMapping": "cdc5f71ecef6ec519af8e27ae6a6fbe1b63009765b6c78530327f3877ecaa39a",
+  "artifacts": [
+    "c4fd8a7bb6674e03fb4ef54f0b147350a81e558cd5cf006611caa64107ddffde",
+    "b0af7821f888829db77e9b478bc8f77fa00962ed98132870b3252076b20e51aa"
+  ],
+  "receipts": [
+    {
+      "key": "ARBP2-18",
+      "type": "Task",
+      "created": "2026-12-20T04:27:59.489-0500",
+      "ownerMatches": true,
+      "status": "To Do",
+      "priority": "Low",
+      "due": "2031-05-11",
+      "review": "Pending",
+      "history": [
+        {
+          "at": "2026-12-20T04:28:08.350-0500",
+          "actor": "operator",
+          "field": "duedate",
+          "from": null,
+          "to": "2031-05-11 00:00:00.0"
+        },
+        {
+          "at": "2026-12-20T04:28:09.991-0500",
+          "actor": "app",
+          "field": "priority",
+          "from": "Critical",
+          "to": "Low"
+        }
+      ]
+    },
+    {
+      "key": "ARBP2-19",
+      "type": "Task",
+      "created": "2026-12-20T04:29:11.146-0500",
+      "ownerMatches": true,
+      "status": "Done",
+      "priority": "Low",
+      "due": "2031-05-11",
+      "review": "Accepted",
+      "history": [
+        {
+          "at": "2026-12-20T04:29:19.325-0500",
+          "actor": "operator",
+          "field": "duedate",
+          "from": null,
+          "to": "2031-05-11 00:00:00.0"
+        },
+        {
+          "at": "2026-12-20T04:29:20.795-0500",
+          "actor": "app",
+          "field": "priority",
+          "from": "Critical",
+          "to": "Low"
+        },
+        {
+          "at": "2026-12-20T04:29:22.320-0500",
+          "actor": "app",
+          "field": "resolution"
+        },
+        {
+          "at": "2026-12-20T04:29:22.320-0500",
+          "actor": "app",
+          "field": "status",
+          "from": "To Do",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "ARBP2-20",
+      "type": "Task",
+      "created": "2026-12-20T04:38:29.437-0500",
+      "ownerMatches": true,
+      "status": "Done",
+      "priority": "Low",
+      "due": "2031-05-11",
+      "review": "Pending",
+      "history": [
+        {
+          "at": "2026-12-20T04:38:37.863-0500",
+          "actor": "operator",
+          "field": "duedate",
+          "from": null,
+          "to": "2031-05-11 00:00:00.0"
+        },
+        {
+          "at": "2026-12-20T04:38:39.291-0500",
+          "actor": "app",
+          "field": "priority",
+          "from": "Critical",
+          "to": "Low"
+        },
+        {
+          "at": "2026-12-20T04:38:40.709-0500",
+          "actor": "app",
+          "field": "resolution"
+        },
+        {
+          "at": "2026-12-20T04:38:40.709-0500",
+          "actor": "app",
+          "field": "status",
+          "from": "To Do",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "ARBP2-21",
+      "type": "Task",
+      "created": "2026-12-20T04:39:40.841-0500",
+      "ownerMatches": true,
+      "status": "Done",
+      "priority": "Low",
+      "due": "2031-05-11",
+      "review": "Accepted",
+      "history": [
+        {
+          "at": "2026-12-20T04:39:49.491-0500",
+          "actor": "operator",
+          "field": "duedate",
+          "from": null,
+          "to": "2031-05-11 00:00:00.0"
+        },
+        {
+          "at": "2026-12-20T04:39:50.993-0500",
+          "actor": "app",
+          "field": "priority",
+          "from": "Critical",
+          "to": "Low"
+        },
+        {
+          "at": "2026-12-20T04:39:52.310-0500",
+          "actor": "app",
+          "field": "resolution"
+        },
+        {
+          "at": "2026-12-20T04:39:52.310-0500",
+          "actor": "app",
+          "field": "status",
+          "from": "To Do",
+          "to": "Done"
+        }
+      ]
+    },
+    {
+      "key": "ARBP2-22",
+      "type": "Task",
+      "created": "2026-12-20T05:15:56.186-0500",
+      "ownerMatches": true,
+      "status": "To Do",
+      "priority": "Low",
+      "due": "2031-05-11",
+      "review": "Pending",
+      "history": [
+        {
+          "at": "2026-12-20T05:16:10.513-0500",
+          "actor": "operator",
+          "field": "duedate",
+          "from": null,
+          "to": "2031-05-11 00:00:00.0"
+        },
+        {
+          "at": "2026-12-20T05:16:11.903-0500",
+          "actor": "app",
+          "field": "priority",
+          "from": "Critical",
+          "to": "Low"
+        }
+      ],
+      "submittedAt": "2026-12-20T10:16:11.341Z",
+      "observedAt": "2026-12-20T10:17:14.798Z",
+      "elapsedMs": 63457,
+      "observedStatus": "To Do"
+    },
+    {
+      "key": "ARBP2-23",
+      "type": "Task",
+      "created": "2026-12-20T05:17:17.531-0500",
+      "ownerMatches": true,
+      "status": "Done",
+      "priority": "Low",
+      "due": "2031-05-11",
+      "review": "Accepted",
+      "history": [
+        {
+          "at": "2026-12-20T05:17:29.385-0500",
+          "actor": "operator",
+          "field": "duedate",
+          "from": null,
+          "to": "2031-05-11 00:00:00.0"
+        },
+        {
+          "at": "2026-12-20T05:17:30.805-0500",
+          "actor": "app",
+          "field": "priority",
+          "from": "Critical",
+          "to": "Low"
+        },
+        {
+          "at": "2026-12-20T05:17:32.370-0500",
+          "actor": "app",
+          "field": "resolution"
+        },
+        {
+          "at": "2026-12-20T05:17:32.370-0500",
+          "actor": "app",
+          "field": "status",
+          "from": "To Do",
+          "to": "Done"
+        }
+      ],
+      "submittedAt": "2026-12-20T10:17:29.961Z",
+      "observedAt": "2026-12-20T10:18:33.039Z",
+      "elapsedMs": 63078,
+      "observedStatus": "Done"
+    }
+  ]
+}

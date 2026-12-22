@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Kolkata",
+  "version": "2.1.0",
+  "client": "MCP Inspector 2.13.0",
+  "source": "User browser packet and correlated Forge development logs",
+  "enablement": {
+    "at": "20:18:14.589",
+    "scope": "B2A app only",
+    "broaderSharingChanged": false
+  },
+  "oauth": {
+    "at": "20:18:16.931",
+    "status": "authorized",
+    "consentLabels": [
+      "Read",
+      "Write",
+      "Search"
+    ],
+    "grantSeparatelyRevoked": false
+  },
+  "toolList": {
+    "at": "20:18:18",
+    "tools": [
+      "b2a-discover-suite_development",
+      "b2a-get-comparison_development"
+    ]
+  },
+  "invocations": [
+    {
+      "at": "20:19:28.391",
+      "input": {
+        "projectKey": "E1A"
+      },
+      "evidenceRefs": [],
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-discover-suite",
+        "traceId": "8daee0b6-4133-4dce-b8fe-6a1d9788a068",
+        "userContextPresent": false,
+        "installationContextPresent": true,
+        "appVersion": "2.1.0",
+        "status": "denied",
+        "reason": "identity_unavailable"
+      }
+    },
+    {
+      "at": "20:20:03.816",
+      "input": {
+        "projectKey": "E1A",
+        "comparisonId": "ffffffff-ffff-4fff-8fff-ffffffffffff"
+      },
+      "evidenceRefs": [],
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "8d2e0fdd-8871-42a7-9ddb-3c1868daa804",
+        "userContextPresent": false,
+        "installationContextPresent": true,
+        "appVersion": "2.1.0",
+        "status": "denied",
+        "reason": "identity_unavailable"
+      }
+    },
+    {
+      "at": "20:21:12.872",
+      "input": {
+        "projectKey": "E1A",
+        "comparisonId": "ffffffff-ffff-4fff-8fff-ffffffffffff"
+      },
+      "evidenceRefs": [],
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "3a843e64-cd85-45c6-a49d-232fd17330ea",
+        "userContextPresent": false,
+        "installationContextPresent": true,
+        "appVersion": "2.1.0",
+        "status": "denied",
+        "reason": "identity_unavailable"
+      }
+    }
+  ],
+  "disablement": {
+    "at": "20:20:26.675",
+    "finalState": "Disabled",
+    "freshConnectionAt": "20:21:42.472",
+    "freshToolsList": "denied: admin must enable external MCP access for the app",
+    "existingSessionReachedForgeAfterDisable": true
+  }
+}

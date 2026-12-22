@@ -1,0 +1,35 @@
+{
+  "credential": "scoped Jira credential",
+  "tenant_lookup": {
+    "status": 200
+  },
+  "fixture": {
+    "status": 200,
+    "issue_type": "10002",
+    "reporter_visible": true
+  },
+  "service_desk": {
+    "status": 401
+  },
+  "request_types": {
+    "status": 401
+  },
+  "customers": {
+    "status": 401
+  },
+  "existing_issues": {
+    "status": 200,
+    "is_last_page": true,
+    "count": 5,
+    "visible_request_types": [
+      {
+        "issue": "E0TEST-1",
+        "issue_type": "10001",
+        "request_type": {
+          "id": "1",
+          "name": "Get IT help"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "test": "approval fixture",
+    "path": "/rest/api/3/issue/E0TEST-5?fields=summary,status,issuetype",
+    "status": 200,
+    "observed": {
+      "key": "E0TEST-5",
+      "id": "10004",
+      "type": "[System] Service request with approvals",
+      "status": "Waiting for approval"
+    }
+  },
+  {
+    "test": "JSM request",
+    "path": "/rest/servicedeskapi/request/E0TEST-5",
+    "status": 401
+  },
+  {
+    "test": "JSM approval list fixture",
+    "path": "/rest/servicedeskapi/request/E0TEST-5/approval?start=0&limit=10",
+    "status": 401
+  },
+  {
+    "test": "JSM approval list control",
+    "path": "/rest/servicedeskapi/request/E0TEST-1/approval?start=0&limit=10",
+    "status": 401
+  }
+]

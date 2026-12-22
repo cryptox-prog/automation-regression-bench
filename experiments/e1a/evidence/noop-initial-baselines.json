@@ -1,0 +1,63 @@
+[
+  {
+    "id": "A05",
+    "configurationHash": "5e2fc94865f2484979d5a4f961450ed2b9978182aa7bdfb9e16fbc2c755e13ec",
+    "componentCount": 5,
+    "b0": {
+      "outcome": "structural warning",
+      "edges": [
+        {
+          "source": "E1A-R1 Set Low on marker change",
+          "target": "E1A-R2 Transition on Low",
+          "field": "priority",
+          "active": true
+        }
+      ],
+      "conflicts": [],
+      "loops": []
+    },
+    "b0Ms": 0.5982070000000022,
+    "b1": {
+      "outcome": "unsupported",
+      "reason": "Same-value write event is unverified",
+      "trace": [
+        {
+          "origin": "user",
+          "field": "duedate",
+          "value": "2026-12-18"
+        },
+        {
+          "rule": "E1A-R1 Set Low on marker change",
+          "guards": []
+        }
+      ],
+      "valuations": 2
+    },
+    "b1Ms": 0.4374890000000278
+  },
+  {
+    "id": "A06",
+    "configurationHash": "5e2fc94865f2484979d5a4f961450ed2b9978182aa7bdfb9e16fbc2c755e13ec",
+    "componentCount": 5,
+    "b0": {
+      "outcome": "structural warning",
+      "edges": [
+        {
+          "source": "E1A-R1 Set Low on marker change",
+          "target": "E1A-R2 Transition on Low",
+          "field": "priority",
+          "active": true
+        }
+      ],
+      "conflicts": [],
+      "loops": []
+    },
+    "b0Ms": 0.058660999999915475,
+    "b1": {
+      "outcome": "initial violation",
+      "trace": [],
+      "valuations": 1
+    },
+    "b1Ms": 0.029618000000027678
+  }
+]

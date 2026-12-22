@@ -1,0 +1,20 @@
+Warning: Your version of Forge CLI is out of date. We recommend you update to the latest version to get the latest features and bug fixes.
+Run npm install -g @forge/cli@latest to update from version 16.0.0 to 16.1.0.
+
+
+Installing your app onto an Atlassian site.
+Press Ctrl+C to cancel.
+
+Your app will be installed with the following scopes:
+- read:jira-work
+- write:jira-work
+- storage:app
+- report:personal-data
+
+WARNING: You are about to install a development app to a production site. If you do not intend to test your app, we strongly recommend that you deploy your app to production and install the production version instead.
+Installing your app in Jira on to staging...
+✔ Install in Jira complete!
+
+Your app in the staging environment is now installed in Jira on arb-judge-p12.atlassian.net. You can install the app into other Atlassian apps by running the forge install command again.
+
+Check it out here: https://arb-judge-p12.atlassian.net/jira/apps/34b87eaa-5a4a-4bab-ad83-e3a96b7b284c/286ec1aa-9a80-409c-9bd8-fecb319b2b14

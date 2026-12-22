@@ -1,0 +1,14 @@
+{
+  "e1a_project": {
+    "http_status": 200
+  },
+  "e1a_project_permissions": {
+    "http_status": 200,
+    "permissions": {
+      "BROWSE_PROJECTS": true,
+      "EDIT_ISSUES": true,
+      "TRANSITION_ISSUES": true,
+      "CREATE_ISSUES": true
+    }
+  }
+}

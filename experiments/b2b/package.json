@@ -1,0 +1,15 @@
+{
+  "name": "b2b-teamwork-graph-probe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test --test-isolation=none"
+  },
+  "dependencies": {
+    "@forge/api": "8.6.0",
+    "@forge/bridge": "7.4.0",
+    "@forge/resolver": "2.0.2"
+  }
+}

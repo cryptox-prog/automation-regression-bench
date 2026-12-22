@@ -1,0 +1,55 @@
+{
+  "vulnerabilities": {
+    "info": 0,
+    "low": 0,
+    "moderate": 2,
+    "high": 8,
+    "critical": 0,
+    "total": 10
+  },
+  "dependencies": {
+    "prod": 430,
+    "dev": 2,
+    "optional": 0,
+    "peer": 1,
+    "peerOptional": 0,
+    "total": 432
+  },
+  "advisories": [
+    {
+      "package": "glob",
+      "severity": "moderate",
+      "title": "Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`",
+      "url": "https://github.com/advisories/GHSA-qxr8-q827-836c",
+      "range": ">=13.0.5 <=14.0.5"
+    },
+    {
+      "package": "glob",
+      "severity": "moderate",
+      "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+      "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+      "range": "<=14.0.5"
+    },
+    {
+      "package": "minimatch",
+      "severity": "moderate",
+      "title": "minimatch has potential denial of service via globparts amplification",
+      "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+      "range": ">=7.0.0 <11.0.1"
+    },
+    {
+      "package": "minimatch",
+      "severity": "moderate",
+      "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+      "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+      "range": ">=7.4.0 <=11.0.7"
+    },
+    {
+      "package": "prosemirror-view",
+      "severity": "high",
+      "title": "ProseMirror has a XSS vulnerability in prosemirror-view's paste handling",
+      "url": "https://github.com/advisories/GHSA-c8x8-7fp4-3x9w",
+      "range": "<1.42.3"
+    }
+  ]
+}

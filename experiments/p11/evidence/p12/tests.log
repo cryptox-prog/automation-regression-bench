@@ -1,0 +1,38 @@
+
+> automation-regression-bench@0.1.0 test
+> npm run build:rest && node tests/core.test.cjs && node scripts/smoke.cjs
+
+
+> automation-regression-bench@0.1.0 build:rest
+> tsc -p tsconfig.rest.json
+
+✔ Immutable scenario edits and suite versions survive archival (6.202099ms)
+✔ Ownership, project authorization and fixture rechecks fail closed (1.204146ms)
+✔ Live-shaped metadata supports designated options and rejects environment mapping failures (1.73223ms)
+✔ Typed Priority adapter checks editmeta and sends ID payload (2.127339ms)
+✔ Comparison classifications, changed versions, mappings and missing observations (1.372533ms)
+✔ P1.0 native ledger yields one regression and two unchanged controls (0.44055ms)
+✔ Sequential suite claims, cancellation, interrupted recovery and observation expiry (18.388418ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 40.319424
+{
+  "type": "synthetic transport; no Jira operations",
+  "cases": {
+    "A guarded": "observed-pass",
+    "A baseline": "assertion-failure",
+    "B guarded": "observed-pass",
+    "B baseline": "observed-pass",
+    "C guarded": "observed-pass",
+    "C baseline": "observed-pass",
+    "Wrong seed": "initial-state-mismatch",
+    "Missing effect": "inconclusive",
+    "Lost write response": "observed-pass",
+    "Resume after deadline": "inconclusive"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "source": "user-provided sanitized panel response",
+  "caller_context": "Forge asUser",
+  "issue": "E0TEST-5",
+  "request_type": "E1-B Approval Test",
+  "work_type": "10002",
+  "request_type_persisted_after_reload": true,
+  "approvers_and_workflow_unchanged": true,
+  "capture": {
+    "mode": "approvals",
+    "response": {
+      "status": 200,
+      "body": {
+        "size": 1,
+        "start": 0,
+        "limit": 10,
+        "isLastPage": true,
+        "values": [
+          {
+            "id": "1",
+            "name": "Waiting for approval",
+            "finalDecision": "pending",
+            "canAnswerApproval": false,
+            "approvers": [],
+            "createdDate": {
+              "iso8601": "2026-12-05T23:10:50+0530",
+              "jira": "2026-12-05T23:10:50.850+0530",
+              "friendly": "Saturday 11:10 PM",
+              "epochMillis": 1796492450850
+            }
+          }
+        ]
+      }
+    }
+  }
+}

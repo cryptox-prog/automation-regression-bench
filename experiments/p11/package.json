@@ -1,0 +1,31 @@
+{
+  "name": "automation-regression-bench",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@forge/api": "8.6.0",
+    "@forge/bridge": "7.4.0",
+    "@forge/kvs": "2.1.4",
+    "@forge/resolver": "2.0.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/react": "18.3.32",
+    "typescript": "5.9.2",
+    "webpack": "5.109.2"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:rest": "tsc -p tsconfig.rest.json",
+    "test": "npm run build:rest && node tests/core.test.cjs && node tests/configuration-intelligence.test.cjs && node tests/privacy.test.cjs && node tests/evidence-read.test.cjs && node scripts/smoke.cjs",
+    "build:ui": "tsc -p tsconfig.ui.json && node scripts/build-custom-ui.cjs"
+  },
+  "overrides": {
+    "prosemirror-view": "1.42.3",
+    "glob": "14.0.6",
+    "minimatch": "11.0.10",
+    "css-what": "8.1.0"
+  }
+}

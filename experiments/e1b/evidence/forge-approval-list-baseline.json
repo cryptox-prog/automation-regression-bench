@@ -1,0 +1,15 @@
+{
+  "source": "user-provided sanitized panel response",
+  "caller_context": "Forge asUser",
+  "issue": "E0TEST-5",
+  "start": 0,
+  "capture": {
+    "mode": "approvals",
+    "response": {
+      "status": 404,
+      "error": "http-error"
+    }
+  },
+  "detail_attempted": false,
+  "fixture_changed": false
+}

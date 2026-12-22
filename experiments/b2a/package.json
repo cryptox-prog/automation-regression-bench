@@ -1,0 +1,15 @@
+{
+  "name": "b2a-rovo-mcp-probe",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-isolation=none",
+    "build:consent": "node scripts/build-consent.cjs"
+  },
+  "dependencies": {
+    "@forge/api": "8.6.0",
+    "@forge/bridge": "7.4.0",
+    "@forge/resolver": "2.0.2"
+  }
+}

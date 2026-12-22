@@ -1,0 +1,36 @@
+modules:
+  jira:projectPage:
+    - key: regression-bench
+      title: Automation Regression Bench
+      resource: bench
+      render: native
+      resolver:
+        function: bench
+  jira:issuePanel:
+    - key: e01-panel
+      title: E0.1 Platform Probe
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+      resource: panel
+      render: native
+      resolver:
+        function: probe
+  function:
+    - key: probe
+      handler: legacy/index.handler
+    - key: bench
+      handler: bench.handler
+resources:
+  - key: bench
+    path: src/bench-panel.tsx
+  - key: panel
+    path: src/legacy/panel.tsx
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - storage:app
+    - read:servicedesk-request
+app:
+  runtime:
+    name: nodejs24.x
+  id: ari:cloud:ecosystem::app/34b87eaa-5a4a-4bab-ad83-e3a96b7b284c

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "A07",
+    "configurationHash": "922924874c979ebf3c9a848906213601d45db5b5f8659a0a2a1940a2718af3ef",
+    "componentCount": 6,
+    "b0": {
+      "outcome": "structural warning",
+      "edges": [
+        {
+          "source": "E1A-R1 Set Low on marker change",
+          "target": "E1A-R2 Transition on Low",
+          "field": "priority",
+          "active": true
+        }
+      ],
+      "conflicts": [],
+      "loops": []
+    },
+    "b0Ms": 0.6688459999999736,
+    "b1": {
+      "outcome": "no violation within modeled sequence",
+      "trace": [
+        {
+          "origin": "user",
+          "field": "review",
+          "value": "Accepted"
+        },
+        {
+          "origin": "user",
+          "field": "duedate",
+          "value": "2026-12-18"
+        },
+        {
+          "rule": "E1A-R1 Set Low on marker change",
+          "guards": []
+        },
+        {
+          "origin": "E1A-R1 Set Low on marker change",
+          "field": "priority",
+          "value": "Low",
+          "componentId": "4309b920-51ab-5bc5-b956-c96747cf79ec"
+        },
+        {
+          "rule": "E1A-R2 Transition on Low",
+          "guards": [
+            {
+              "field": "priority",
+              "value": "Low",
+              "componentId": "8a1ab7c5-f499-5267-9603-189617a686f8",
+              "passed": true
+            },
+            {
+              "field": "review",
+              "value": "Accepted",
+              "componentId": "714a6a03-adf7-55e5-afea-36aacfbb8568",
+              "passed": true
+            }
+          ]
+        },
+        {
+          "origin": "E1A-R2 Transition on Low",
+          "field": "status",
+          "value": "Done",
+          "componentId": "cf1a2a22-238b-5d00-afae-e606b3bbeb04"
+        }
+      ],
+      "valuations": 5,
+      "finalState": {
+        "status": "Done",
+        "review": "Accepted",
+        "priority": "Low",
+        "duedate": "2026-12-18"
+      }
+    },
+    "b1Ms": 0.6116359999999759
+  },
+  {
+    "id": "A08",
+    "configurationHash": "922924874c979ebf3c9a848906213601d45db5b5f8659a0a2a1940a2718af3ef",
+    "componentCount": 6,
+    "b0": {
+      "outcome": "structural warning",
+      "edges": [
+        {
+          "source": "E1A-R1 Set Low on marker change",
+          "target": "E1A-R2 Transition on Low",
+          "field": "priority",
+          "active": true
+        }
+      ],
+      "conflicts": [],
+      "loops": []
+    },
+    "b0Ms": 0.06555300000002262,
+    "b1": {
+      "outcome": "no violation within modeled sequence",
+      "trace": [
+        {
+          "origin": "user",
+          "field": "duedate",
+          "value": "2026-12-18"
+        },
+        {
+          "rule": "E1A-R1 Set Low on marker change",
+          "guards": []
+        },
+        {
+          "origin": "E1A-R1 Set Low on marker change",
+          "field": "priority",
+          "value": "Low",
+          "componentId": "4309b920-51ab-5bc5-b956-c96747cf79ec"
+        },
+        {
+          "rule": "E1A-R2 Transition on Low",
+          "guards": [
+            {
+              "field": "priority",
+              "value": "Low",
+              "componentId": "8a1ab7c5-f499-5267-9603-189617a686f8",
+              "passed": true
+            },
+            {
+              "field": "review",
+              "value": "Accepted",
+              "componentId": "714a6a03-adf7-55e5-afea-36aacfbb8568",
+              "passed": false
+            }
+          ]
+        },
+        {
+          "origin": "user",
+          "field": "review",
+          "value": "Accepted"
+        }
+      ],
+      "valuations": 4,
+      "finalState": {
+        "status": "To Do",
+        "review": "Accepted",
+        "priority": "Low",
+        "duedate": "2026-12-18"
+      }
+    },
+    "b1Ms": 0.09823900000003505
+  }
+]

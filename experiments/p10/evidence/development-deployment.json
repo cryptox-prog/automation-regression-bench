@@ -1,0 +1,11 @@
+{
+  "source": "Forge CLI development variable, deploy and install --upgrade output",
+  "environment": "development",
+  "site": "existing authorized E1A Jira site",
+  "developmentVersion": "5.0.0",
+  "deployment": "Deployed",
+  "installation": "Upgrade complete",
+  "newScope": "storage:app",
+  "lint": "No issues found",
+  "liveForgeUi": "Operator verified project page authoring, versioning and guarded A run"
+}

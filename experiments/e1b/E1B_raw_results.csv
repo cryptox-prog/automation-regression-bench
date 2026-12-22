@@ -1,0 +1,37 @@
+case,family,evidence,expected,actual,outcome
+e0-Link,C04,observed Jira REST relation only,insufficient,insufficient,pass
+e0-IssueParentAssociation,C04,observed Jira REST relation only,insufficient,insufficient,pass
+early,C04,synthetic,witnessed,witnessed,pass
+late,C04,synthetic,violated,violated,pass
+late-with-earlier-valid-round,C04,synthetic,witnessed,witnessed,pass
+late-with-earlier-expired-round,C04,synthetic,violated,violated,pass
+multiple-links,C04,synthetic,insufficient,insufficient,pass
+missing-history,C04,synthetic,insufficient,insufficient,pass
+tied-relation,C04,synthetic,insufficient,insufficient,pass
+tied-approval,C04,synthetic,insufficient,insufficient,pass
+missing-approval,C04,synthetic,insufficient,insufficient,pass
+denied-approval,C04,synthetic,insufficient,insufficient,pass
+exception-coverage-open,C04,synthetic,insufficient,insufficient,pass
+unchanged,C01,synthetic,within_scope,within_scope,pass
+harmless-note,C01,synthetic,within_scope,within_scope,pass
+quantity-within,C01,synthetic,within_scope,within_scope,pass
+quantity-material,C01,synthetic,review_required,review_required,pass
+supplier-change,C01,synthetic,review_required,review_required,pass
+warranty-change,C01,synthetic,review_required,review_required,pass
+during-approval,C01,synthetic,insufficient,insufficient,pass
+replaced-source,C01,synthetic,review_required,review_required,pass
+renewal-with-old-receipt,C01,synthetic,insufficient,insufficient,pass
+wrong-actor,C01,synthetic,insufficient,insufficient,pass
+unavailable-source,C01,synthetic,insufficient,insufficient,pass
+denied-source,C01,synthetic,insufficient,insufficient,pass
+fixture,shared,live direct REST,200,200,pass
+workflow_scheme,shared,live direct REST,200,401,fail
+request,shared,live direct REST,200,401,fail
+approval_list,shared,live direct REST,200,401,fail
+forge-issue-positive-control,shared,operator-captured live Forge asUser,200,200,pass
+forge-approval-list-e0test-5,shared,operator-captured live Forge asUser,200,404,fail
+forge-approval-list-e0test-1,shared,operator-captured live Forge asUser,200,200,pass
+forge-pending-round-e0test-5,shared,operator-captured live Forge asUser,200 with pending round,200: ['1'],pass
+forge-pending-detail-e0test-5,shared,operator-captured live Forge asUser,200 with matching round,200: 1,pass
+eligible-approver-e0test-5,shared,operator-verified workflow,True,False,fail
+return-to-approval-e0test-5,shared,operator-verified workflow,True,False,fail

@@ -1,0 +1,111 @@
+
+> automation-regression-bench@0.1.0 test
+> npm run build:rest && node tests/review.test.cjs && node tests/guided.test.cjs && node tests/core.test.cjs && node tests/configuration-intelligence.test.cjs && node tests/privacy.test.cjs && node tests/evidence-read.test.cjs && node scripts/smoke.cjs
+
+
+> automation-regression-bench@0.1.0 build:rest
+> tsc -p tsconfig.rest.json
+
+✔ aggregate distinguishes incomplete, unapproved, baseline failure and scoped satisfaction (4.759627ms)
+✔ recorded histories match the six native receipts and distinguish recovery from the broken candidate (6.378122ms)
+✔ frozen regression → single recovery with identical inputs, fresh fixtures and protected report (61.14697ms)
+✔ guided MCP discovery and read require matching owner, admin, project, fixture and pin checks (16.993939ms)
+✔ semantic names distinguish the cascade from direct edits without technical routes (4.316553ms)
+✔ offline direct conditional edit and creation trigger use the mapped option and field labels (7.086271ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 124.760419
+Global file bytes 1360539 selected bytes 4995 generated cases 4
+✔ real export produces both guard options and trigger reversals, with bounded paths (9.188656ms)
+✔ rejects unsafe exports, oversized and malformed files (3.018593ms)
+✔ version reuse, promotion, isolation and immutable plan (21.185121ms)
+✔ claim protects interrupted creates and cancellation prevents later admission (16.33683ms)
+✔ native adapter contract, both lanes and guarded comparison with missing evidence (12.385305ms)
+✔ wrong seeds and missed windows are terminal (10.258862ms)
+✔ independent date-to-text family generates controls without workflow-specific options (1.673006ms)
+✔ lost edit response does not replay and inaccessible fixtures suppress evidence (7.443579ms)
+✔ step order, bounds and missing initiation history are enforced (10.680149ms)
+✔ local subset isolates unrelated integrations and recommends upstream and downstream (5.438961ms)
+✔ ARBP2-14: omit Due date in both cascades, verify Jira null, reject empty, missing and premature creation effects (25.147233ms)
+✔ queue survives disconnect, stops at lane boundary and retries only reads after edit (7.981103ms)
+✔ paused and stale deliveries cannot mutate, cancellation blocks queued work (4.711124ms)
+✔ unmodified global Jira file: only the two related ARBP2 rules retained (93.800928ms)
+✔ explicit creation mode observes action history and never submits an initiating edit (10.99874ms)
+✔ name-based date trigger and plain Jira date SET generate High and control cases (6.772995ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 276.714888
+✔ Immutable scenario edits and suite versions survive archival (8.580346ms)
+✔ Ownership, project authorization and fixture rechecks fail closed (1.992035ms)
+✔ Live-shaped metadata supports designated options and rejects environment mapping failures (5.379449ms)
+✔ Typed Priority adapter checks editmeta and sends ID payload (1.13506ms)
+✔ Comparison classifications, changed versions, mappings and missing observations (1.662694ms)
+✔ P1.0 native ledger yields one regression and two unchanged controls (15.441438ms)
+✔ Sequential suite claims, cancellation, interrupted recovery and observation expiry (28.036676ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 76.59351
+✔ genuine export hashes match the P11 hosted native comparison and preserve Pending and Accepted coverage (34.062984ms)
+✔ unknown components, unrelated settings and foreign projects do not assert coverage (12.827746ms)
+✔ rejects malformed, oversized and deeply nested exports and flags duplicate rule IDs (6.128003ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 62.544312
+✔ reports unique stored accounts with their oldest timestamps and honors the response cycle (5.804292ms)
+✔ closed and updated responses erase account records and retry interrupted erasure (2.960673ms)
+✔ rate limits back off and unexpected account responses leave records intact (0.854238ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 38.412205
+✔ Bench evidence discovery and comparison read actual run repository keys (25.82574ms)
+✔ Trusted identity, project rights and visibility on either side are required (2.033784ms)
+✔ Invalid, absent, unresolved and oversized comparisons are explicit (1.93066ms)
+✔ Erased records cannot be retrieved through a comparison reference (1.203024ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 43.685993
+{
+  "type": "synthetic transport; no Jira operations",
+  "cases": {
+    "A guarded": "observed-pass",
+    "A baseline": "assertion-failure",
+    "B guarded": "observed-pass",
+    "B baseline": "observed-pass",
+    "C guarded": "observed-pass",
+    "C baseline": "observed-pass",
+    "Wrong seed": "initial-state-mismatch",
+    "Missing effect": "inconclusive",
+    "Lost write response": "observed-pass",
+    "Resume after deadline": "inconclusive"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "transport": "Jira REST",
+  "issue": "E1A-1",
+  "detail": {
+    "statuses": {
+      "issue": 200
+    },
+    "reason": "fixture-identity-mismatch"
+  }
+}

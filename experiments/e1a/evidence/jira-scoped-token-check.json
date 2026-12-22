@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "http_status": 200,
+    "administer": true
+  },
+  "identity": {
+    "http_status": 401
+  },
+  "known_e0_project": {
+    "http_status": 200
+  },
+  "known_e0_issue": {
+    "http_status": 200,
+    "field_keys": [
+      "priority",
+      "status"
+    ]
+  },
+  "known_e0_changelog": {
+    "http_status": 200,
+    "total": 5
+  }
+}

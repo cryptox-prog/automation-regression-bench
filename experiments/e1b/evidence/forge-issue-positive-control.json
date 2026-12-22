@@ -1,0 +1,36 @@
+{
+  "source": "user-provided sanitized panel response",
+  "caller_context": "Forge asUser",
+  "consent_prompt_observed": false,
+  "devtools_verified": false,
+  "capture": {
+    "mode": "issue",
+    "response": {
+      "status": 200,
+      "body": {
+        "id": "10000",
+        "key": "E0TEST-1",
+        "fields": {
+          "summary": "E0 Smoke Test",
+          "status": {
+            "name": "Waiting for customer"
+          },
+          "priority": {
+            "name": "Highest"
+          },
+          "issuelinks": [
+            {
+              "type": {
+                "name": "Relates"
+              },
+              "inwardIssue": {
+                "id": "10002",
+                "key": "E0TEST-3"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

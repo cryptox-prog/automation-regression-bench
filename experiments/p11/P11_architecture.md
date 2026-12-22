@@ -1,0 +1,13 @@
+# P1.1 architecture and domain changes
+
+P1.1 lives alongside P1.0 in `p11`. It targets the existing development app identity. Its manifest exposes the Bench Jira project page as Custom UI and a separate read-only diagnostic page. Suite runs stay behind the existing Bench resolver. The E0/E2-A issue probe and service-desk scope are omitted from this product manifest. Their sources and evidence remain in the prior milestones.
+
+A Jira global administrator can discover the live project's issue type, creation fields, priority and select options, workflow statuses, and automation account from a prior known issue if available. They explicitly designate the trusted project as disposable. Current project permissions and actual Jira edit metadata gate writes. The environment configuration and export references are separate records. The development E1A mapping remains available only when trusted cloud and project match the existing deployment variable.
+
+Each operator has a private scenario and suite library. Saved scenarios retain immutable versions. The suite version pins full versions in order. A suite run pins its suite, complete mapping and configuration references, operator and sequential admission policy. Every unique child fixture is created by the authenticated Jira user. Each native operation has an immutable conditional claim and an expected starting snapshot. A lost write response is reconciled from issue state and history within the declared window. A lost creation response may require manual discovery by the deterministic run label.
+
+The browser polls short invocations and can reopen runs without issuing writes. Explicit resume requires the same scope and configuration attestation. Cancellation atomically marks the suite and prevents future slot admissions once observed. An already admitted scenario and effects from already-triggered Automation may continue. Scenarios run sequentially. A future concurrency policy would need a separate partitioning/admission mechanism and native contention tests.
+
+Comparison matches exact scenario versions under compatible mappings and retains before/after configurations, evidence and classifications. If either result is inconclusive, missing or not behaviorally comparable, the comparison makes that explicit. A pass describes the declared observation window and accessible tracked issue changes. No API asserts live rule or full site-wide safety.
+
+The REST driver uses the same suite scheduler, checkpoint evaluator and Jira adapters with an atomic filesystem journal. Existing single-scenario commands remain available. The native audit remains an operator collection step for independently attributing execution to a particular Automation rule.

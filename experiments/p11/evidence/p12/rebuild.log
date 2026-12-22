@@ -1,0 +1,39 @@
+v24.23.0
+11.21.3
+npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
+
+added 203 packages in 2s
+
+35 packages are looking for funding
+  run `npm fund` for details
+
+> automation-regression-bench@0.1.0 build:ui
+> tsc -p tsconfig.ui.json && node scripts/build-custom-ui.cjs
+
+bridge-probe:
+  asset 452.db63bbb043f83ea485ff.js 160 KiB [emitted] [immutable] (id hint: vendors)
+  asset 741.ef1ef246301387675131.js 73 KiB [emitted] [immutable] (id hint: vendors)
+  asset main.js 14.4 KiB [emitted] (name: main)
+
+bench:
+  asset main.js 200 KiB [emitted] (name: main)
+  asset 452.db63bbb043f83ea485ff.js 160 KiB [emitted] [immutable] (id hint: vendors)
+  asset 741.ef1ef246301387675131.js 73 KiB [emitted] [immutable] (id hint: vendors)
+static/bench/dist/452.db63bbb043f83ea485ff.js: OK
+static/bench/dist/741.ef1ef246301387675131.js: OK
+static/bench/dist/index.html: OK
+static/bench/dist/main.js: OK
+static/bench/dist/styles.css: OK
+static/bridge-probe/dist/452.db63bbb043f83ea485ff.js: OK
+static/bridge-probe/dist/741.ef1ef246301387675131.js: OK
+static/bridge-probe/dist/index.html: OK
+static/bridge-probe/dist/main.js: OK
+3e25ae4faf94d4eb88461498dcb848188206b68282d444b83c21c1c80422ef0f  static/bench/dist/452.db63bbb043f83ea485ff.js
+ae4410dba2c7d22ec82458ac7fe5a410219e6c74c2cf032e38c1206a17760b92  static/bench/dist/741.ef1ef246301387675131.js
+4740c0d8355ce6c8055fb11a62ce5f9336f3033acfd51ef37ee2c1a2156bacd5  static/bench/dist/index.html
+83683e8818cc0bc3a64da0638f8fbc044763013557bf63506b60eecefa9131ae  static/bench/dist/main.js
+db4dcdd280fb97643bd82553cf39a4cf268e686441c53732db030d86b3c12d37  static/bench/dist/styles.css
+3e25ae4faf94d4eb88461498dcb848188206b68282d444b83c21c1c80422ef0f  static/bridge-probe/dist/452.db63bbb043f83ea485ff.js
+ae4410dba2c7d22ec82458ac7fe5a410219e6c74c2cf032e38c1206a17760b92  static/bridge-probe/dist/741.ef1ef246301387675131.js
+e70cb235025f72cd25954ef569f612ec4a78ea382c4b07db12b65e701c4f2f75  static/bridge-probe/dist/index.html
+f0c045c7d4270d4eceb4aa216da94a00e43c84c26840a83430420fb9735ea3a2  static/bridge-probe/dist/main.js

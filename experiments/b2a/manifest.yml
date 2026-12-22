@@ -1,0 +1,81 @@
+modules:
+  jira:globalPage:
+    - key: b2a-consent-check
+      resource: consent-check
+      resolver:
+        function: consent-resolver
+      title: B2A Jira access check
+  rovo:agent:
+    - key: b2a-review-agent
+      name: B2A Regression Reviewer
+      description: Investigate synthetic Jira automation regression receipts.
+      prompt: resource:review-prompt;review.txt
+      conversationStarters:
+        - Find a synthetic suite and investigate its comparison
+      actions:
+        - b2a-discover-suite
+        - b2a-get-comparison
+  rovo:mcp:
+    - key: b2a-mcp
+      name: B2A Regression Bench
+      tools:
+        - b2a-discover-suite
+        - b2a-get-comparison
+  action:
+    - key: b2a-discover-suite
+      name: Discover regression suite
+      description: Finds the synthetic regression suite and its pinned comparison IDs
+        in the designated Jira project.
+      actionVerb: GET
+      function: discover-suite
+      inputs:
+        projectKey:
+          title: Jira project key
+          type: string
+          required: true
+          description: Exact Jira project key for the synthetic suite.
+    - key: b2a-get-comparison
+      name: Get comparison receipt
+      description: Retrieves a synthetic revision comparison receipt by its exact
+        immutable ID.
+      actionVerb: GET
+      function: get-comparison
+      inputs:
+        projectKey:
+          title: Jira project key
+          type: string
+          required: true
+          description: Exact Jira project key for the synthetic suite.
+        comparisonId:
+          title: Comparison ID
+          type: string
+          required: true
+          description: Exact immutable comparison UUID returned by suite discovery.
+  function:
+    - key: consent-resolver
+      handler: index.consentResolver
+    - key: discover-suite
+      handler: index.discoverSuite
+    - key: get-comparison
+      handler: index.getComparison
+resources:
+  - key: consent-check
+    path: src/frontend/dist
+  - key: review-prompt
+    path: resources
+permissions:
+  scopes:
+    - read:jira-work
+    - read:jira-user
+app:
+  id: ari:cloud:ecosystem::app/ef3115e5-cb78-4196-8eb2-4e2389189efa
+  runtime:
+    name: nodejs24.x
+  rovo:
+    tag: b2abench
+    description: Discover synthetic Jira automation test suites and inspect revision
+      comparison receipts.
+    keywords:
+      - automation
+      - regression
+      - evidence

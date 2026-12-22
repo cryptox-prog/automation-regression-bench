@@ -1,0 +1,255 @@
+{
+  "source": "Read-only Jira REST issue and changelog cross-check",
+  "capturedAt": "2026-12-08T13:01:17.603Z",
+  "fixtures": [
+    {
+      "issueKey": "E1A-22",
+      "runId": "aa5953c1-b94a-480c-8c14-ca668ad05b2b",
+      "issueHttp": 200,
+      "historyHttp": 200,
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "Done",
+        "review": "Accepted",
+        "priority": "Low",
+        "dueDate": "2026-12-22"
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10101",
+          "at": "2026-12-08T18:13:42.440+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "duedate",
+              "from": null,
+              "to": "2026-12-22",
+              "fromLabel": null,
+              "toLabel": "2026-12-22 00:00:00.0"
+            }
+          ]
+        },
+        {
+          "id": "10102",
+          "at": "2026-12-08T18:13:44.481+0530",
+          "actor": "Automation for Jira",
+          "changes": [
+            {
+              "field": "priority",
+              "from": "3",
+              "to": "4",
+              "fromLabel": "Medium",
+              "toLabel": "Low"
+            }
+          ]
+        },
+        {
+          "id": "10103",
+          "at": "2026-12-08T18:13:47.130+0530",
+          "actor": "Automation for Jira",
+          "changes": [
+            {
+              "field": "status",
+              "from": "10009",
+              "to": "10001",
+              "fromLabel": "To Do",
+              "toLabel": "Done"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issueKey": "E1A-23",
+      "runId": "e6899ce2-b4e8-43d9-a0dc-caa0b201c6dc",
+      "issueHttp": 200,
+      "historyHttp": 200,
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "To Do",
+        "review": "Accepted",
+        "priority": "Medium",
+        "dueDate": null
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10105",
+          "at": "2026-12-08T18:16:01.977+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "customfield_10058",
+              "from": "10032",
+              "to": "10033",
+              "fromLabel": "Pending",
+              "toLabel": "Accepted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issueKey": "E1A-24",
+      "runId": "71c34261-d4e1-4207-b754-ad524759d86c",
+      "issueHttp": 200,
+      "historyHttp": 200,
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "To Do",
+        "review": "Pending",
+        "priority": "Medium",
+        "dueDate": null
+      },
+      "historyComplete": true,
+      "history": []
+    },
+    {
+      "issueKey": "E1A-25",
+      "runId": "5323b343-1a25-4d43-b007-4ecc3b2d5ac0",
+      "issueHttp": 200,
+      "historyHttp": 200,
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "Done",
+        "review": "Pending",
+        "priority": "Low",
+        "dueDate": "2026-12-22"
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10108",
+          "at": "2026-12-08T18:21:32.842+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "duedate",
+              "from": null,
+              "to": "2026-12-22",
+              "fromLabel": null,
+              "toLabel": "2026-12-22 00:00:00.0"
+            }
+          ]
+        },
+        {
+          "id": "10109",
+          "at": "2026-12-08T18:21:34.906+0530",
+          "actor": "Automation for Jira",
+          "changes": [
+            {
+              "field": "priority",
+              "from": "3",
+              "to": "4",
+              "fromLabel": "Medium",
+              "toLabel": "Low"
+            }
+          ]
+        },
+        {
+          "id": "10110",
+          "at": "2026-12-08T18:21:37.018+0530",
+          "actor": "Automation for Jira",
+          "changes": [
+            {
+              "field": "status",
+              "from": "10009",
+              "to": "10001",
+              "fromLabel": "To Do",
+              "toLabel": "Done"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issueKey": "E1A-26",
+      "runId": "beee6d08-33cb-44d5-95a4-e85847b77237",
+      "issueHttp": 200,
+      "historyHttp": 200,
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "Done",
+        "review": "Accepted",
+        "priority": "Low",
+        "dueDate": "2026-12-22"
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10112",
+          "at": "2026-12-08T18:23:28.410+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "duedate",
+              "from": null,
+              "to": "2026-12-22",
+              "fromLabel": null,
+              "toLabel": "2026-12-22 00:00:00.0"
+            }
+          ]
+        },
+        {
+          "id": "10113",
+          "at": "2026-12-08T18:23:30.972+0530",
+          "actor": "Automation for Jira",
+          "changes": [
+            {
+              "field": "priority",
+              "from": "3",
+              "to": "4",
+              "fromLabel": "Medium",
+              "toLabel": "Low"
+            }
+          ]
+        },
+        {
+          "id": "10114",
+          "at": "2026-12-08T18:23:33.420+0530",
+          "actor": "Automation for Jira",
+          "changes": [
+            {
+              "field": "status",
+              "from": "10009",
+              "to": "10001",
+              "fromLabel": "To Do",
+              "toLabel": "Done"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issueKey": "E1A-27",
+      "runId": "3db261b3-58a9-4129-a89e-f3e4c9518cfc",
+      "issueHttp": 200,
+      "historyHttp": 200,
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "To Do",
+        "review": "Accepted",
+        "priority": "Medium",
+        "dueDate": null
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10116",
+          "at": "2026-12-08T18:25:34.522+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "customfield_10058",
+              "from": "10032",
+              "to": "10033",
+              "fromLabel": "Pending",
+              "toLabel": "Accepted"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

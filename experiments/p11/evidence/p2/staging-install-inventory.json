@@ -1,0 +1,30 @@
+[
+  {
+    "environment": "staging",
+    "site": "arb-judge-p12.atlassian.net",
+    "product": "Jira",
+    "majorVersion": "2 (Out-of-date)",
+    "appVersion": "2"
+  },
+  {
+    "environment": "production",
+    "site": "jasonevans0071.atlassian.net",
+    "product": "Jira",
+    "majorVersion": "3 (Latest)",
+    "appVersion": "3"
+  },
+  {
+    "environment": "development",
+    "site": "codegeist-dev26-prana.atlassian.net",
+    "product": "Jira",
+    "majorVersion": "6 (Latest)",
+    "appVersion": "6"
+  },
+  {
+    "environment": "staging",
+    "site": "one-atlas-yeam.atlassian.net",
+    "product": "Jira",
+    "majorVersion": "3 (Latest)",
+    "appVersion": "3"
+  }
+]

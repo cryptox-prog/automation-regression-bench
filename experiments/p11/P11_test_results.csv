@@ -1,0 +1,18 @@
+workstream,test,status,evidence,validation_scope
+W1,Immutable scenario edits and archived suite versions,PASS,evidence/core-test-output.txt,Local memory store
+W1,Owner and project isolation plus fixture access denial,PASS,evidence/core-test-output.txt,Local service and transport guards
+W2,Discovery mapping and required field rejection,PASS,evidence/core-test-output.txt,Local mapping against sanitized live-shaped metadata
+W2,Jira create/status/edit metadata endpoints,PASS,evidence/e1a-discovery.json,Native read-only
+W2,Typed Priority payload and rejected unsupported edit value,PASS,evidence/core-test-output.txt,Local transport contract
+W3,Sequential mutation claims; interrupted and expired receipts; queued cancellation,PASS,evidence/core-test-output.txt,Local simulated storage and Jira
+W3,Existing engine including initial mismatch and missing effects,PASS,evidence/engine-smoke.json,Local simulated storage and Jira
+W3,A and E sequentially in guarded E1A,PASS,evidence/rest-suite-guarded.json,Native Jira via standalone REST; filesystem journal
+W3,Native edit interruption and cancellation of future slot,PASS,evidence/rest-suite-recovery.json,"Native Jira via standalone REST; process stopped and resumed, no second fixture"
+W3,Hosted Forge KVS interruption and cancellation,PASS,evidence/forge-hosted-recovery-operator.json,Reopened and resumed the same hosted suite. One initiating edit on E; queued C cancelled without a fixture.
+W4,All comparison classifications and compatible mappings,PASS,evidence/core-test-output.txt,Local unit test
+W4,P1.0 ledger: one regression and two unchanged controls,PASS,evidence/core-test-output.txt,Historical fixtures evaluated locally
+W3,Hosted Custom UI connection check,PASS,evidence/forge-project-page-blocker.md,The read-only bridge invocation confirmed signed-in Jira browse permission on the existing installation.
+W3,Migrated Bench Custom UI build and local rendering,PASS,evidence/development-install.json,"Version 6.2.0 deployed. Checked TS, bundle and static React controls locally. Hosted suite still unverified."
+W3,Hosted Forge E to C guarded suite,PASS,evidence/forge-guarded-e-c-operator.json,"Operator-reported Custom UI suite on two fresh Jira fixtures. Hosted interruption, cancellation and comparison remain unreported."
+W3,Hosted guarded rerun,PASS,evidence/forge-guarded-rerun-operator.json,Exact pinned suite executed again against two new fixtures.
+W4,Hosted revision classification,PASS,evidence/forge-hosted-revision-comparison.json,Compatible pinned suite runs. Direct Priority E regressed and Review-only C stayed passing.

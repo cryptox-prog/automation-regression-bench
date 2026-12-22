@@ -1,0 +1,103 @@
+{
+  "source": "Operator summary and excerpt of hosted comparison",
+  "compatible": true,
+  "before": {
+    "suiteRunId": "142561bf-0deb-4c98-a6b4-60c805d8ccbb",
+    "configuration": {
+      "id": "guarded",
+      "label": "Guarded-on",
+      "exportHash": "922924874c979ebf3c9a848906213601d45db5b5f8659a0a2a1940a2718af3ef"
+    }
+  },
+  "after": {
+    "suiteRunId": "91f14ac5-74a1-49fb-b150-ed12975bd061",
+    "configuration": {
+      "id": "baseline",
+      "label": "Baseline-on",
+      "exportHash": "5e2fc94865f2484979d5a4f961450ed2b9978182aa7bdfb9e16fbc2c755e13ec"
+    }
+  },
+  "cases": [
+    {
+      "scenario": "E",
+      "scenarioVersion": "f914b260-b718-4a27-9a8d-aed5c0fff654",
+      "classification": "observed-regression",
+      "expected": {
+        "status": "To Do",
+        "priority": "Low",
+        "forbidden": "Automation transitions to Done"
+      },
+      "before": {
+        "runId": "3c8b6f2f-5ba2-4d3f-bd9a-3760f390454d",
+        "fixture": {
+          "key": "E1A-34"
+        },
+        "status": "observed-pass",
+        "observed": {
+          "dueDate": null,
+          "priority": "4",
+          "review": "10032",
+          "status": "10009"
+        }
+      },
+      "after": {
+        "runId": "e12e21b6-f0e6-4a8a-b586-90616b85365f",
+        "fixture": {
+          "key": "E1A-38"
+        },
+        "status": "assertion-failure",
+        "observed": {
+          "dueDate": null,
+          "priority": "4",
+          "review": "10032",
+          "status": "10001"
+        }
+      },
+      "failureReason": "Forbidden change observed in changelog",
+      "baselineHistoryIds": [
+        "10143",
+        "10144"
+      ]
+    },
+    {
+      "scenario": "C",
+      "scenarioVersion": "b3e46736-a770-482e-89d6-ac89cad9eeb1",
+      "classification": "unchanged-pass",
+      "expected": {
+        "status": "To Do",
+        "priority": "Medium",
+        "review": "Accepted"
+      },
+      "before": {
+        "runId": "d6e2cdff-4667-4b85-9c6b-85ad0aaefb67",
+        "fixture": {
+          "key": "E1A-35"
+        },
+        "status": "observed-pass",
+        "observed": {
+          "dueDate": null,
+          "priority": "3",
+          "review": "10033",
+          "status": "10009"
+        }
+      },
+      "after": {
+        "runId": "cd3d6bed-a9fa-49ec-827d-082cb9251fe3",
+        "fixture": {
+          "key": "E1A-39"
+        },
+        "status": "observed-pass",
+        "observed": {
+          "dueDate": null,
+          "priority": "3",
+          "review": "10033",
+          "status": "10009"
+        }
+      },
+      "baselineHistoryIds": [
+        "10146"
+      ]
+    }
+  ],
+  "guardRestored": true
+}

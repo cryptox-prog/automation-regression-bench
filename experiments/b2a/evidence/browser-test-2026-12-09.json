@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-09",
+  "source": "User-supplied signed-in browser test packet",
+  "installedApp": {
+    "name": "B2A Regression Bench",
+    "environment": "Development",
+    "version": "2.1.0",
+    "status": "Up to date",
+    "connectedTo": "Jira Apps"
+  },
+  "nativeRovo": {
+    "status": "blocked",
+    "observed": "No Rovo Chat entry in the E1A header, Jira homepage, sidebar, or app switcher",
+    "agentPickerReached": false,
+    "promptsSent": 0
+  },
+  "adminTools": {
+    "status": "blocked for individual tool discovery",
+    "observed": [
+      "Expose tools to MCP-compatible apps Disabled",
+      "Enable tools",
+      "Enable app sharing to see all details"
+    ],
+    "individualToolNamesVisible": false,
+    "externalExposureFinal": "Disabled"
+  },
+  "studio": {
+    "status": "blocked",
+    "siteSelectorAt": "2026-12-09T18:57:44+05:30",
+    "observed": [
+      "0 results found",
+      "No agents",
+      "No options"
+    ],
+    "exactSiteSearchFoundSite": false,
+    "privateAgentCreated": false
+  },
+  "authorizationControls": {
+    "status": "blocked",
+    "approvedSecondSessionAvailable": false,
+    "ownerBoundIdentityWithoutBrowseAvailable": false,
+    "browserOwnerBindingMatchVerified": false,
+    "liveDenialObserved": false
+  },
+  "externalMcp": {
+    "status": "skipped",
+    "reason": "External enablement approval was absent in this run",
+    "oauthAttempted": false,
+    "toolsListAttempted": false,
+    "toolsCallAttempted": false,
+    "oauthGrantsCreatedOrRevoked": false
+  },
+  "browserForgeLogs": {
+    "status": "blocked",
+    "observed": "Browser agent workspace reported Node v24.22.3 and could not locate the B2A manifest or a forge executable on PATH"
+  },
+  "traceIds": [],
+  "jiraIssuesAutomationPermissionsOrSettingsChanged": false,
+  "operatorForgeLogs": {
+    "environment": "development",
+    "window": "previous 3 hours at approximately 19:20 IST",
+    "exitCode": 0,
+    "b2aActionEntriesFound": 0
+  },
+  "externalMcpFollowUp": {
+    "status": "blocked",
+    "enablement": "awaiting confirmation at point of change",
+    "exposureStart": "Disabled",
+    "exposureEnd": "Disabled",
+    "compatibleFreeClientFound": false,
+    "broaderSharingRequired": null,
+    "oauthAttempted": false,
+    "toolsCalled": false
+  }
+}

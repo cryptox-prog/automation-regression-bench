@@ -1,0 +1,14 @@
+{
+  "source": "Signed-in browser packet",
+  "version": "2.4.0",
+  "adminConfirmedVersion": true,
+  "pageHeadingVisible": true,
+  "readyStatusVisible": false,
+  "accessCheckButtonVisible": false,
+  "iframePresentInInspectedMainContent": false,
+  "consoleError": "Failed to open iframe bridge TimeoutError: Handshake timeout: no response within 20000ms",
+  "accessCheckInvoked": false,
+  "consentPromptVisible": false,
+  "accountConnectedApps": "No apps have been added.",
+  "externalExposureFinal": "Disabled"
+}

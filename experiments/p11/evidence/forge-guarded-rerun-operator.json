@@ -1,0 +1,40 @@
+{
+  "source": "Operator report of signed-in Bench receipt and Jira history",
+  "suiteRunId": "2ae1f9dd-5b68-43ff-ae64-b6a8485a95d3",
+  "suiteVersion": "f7e04a80-d681-4730-b353-c3f83de11cb1",
+  "revision": "guarded-on",
+  "scenarioVersions": {
+    "E": "f914b260-b718-4a27-9a8d-aed5c0fff654",
+    "C": "b3e46736-a770-482e-89d6-ac89cad9eeb1"
+  },
+  "cases": [
+    {
+      "scenario": "E",
+      "issueKey": "E1A-36",
+      "runId": "eb1182c9-ad4e-4c25-9427-cd3432104209",
+      "result": "observed-pass",
+      "completedAt": "2026-12-09T15:20:11.969+05:30",
+      "initiatingEdit": {
+        "historyId": "10139",
+        "at": "2026-12-09T15:19:06.251+05:30",
+        "change": "Priority Medium \u2192 Low"
+      }
+    },
+    {
+      "scenario": "C",
+      "issueKey": "E1A-37",
+      "runId": "4326acd1-70b7-453f-acf2-53671aba963f",
+      "result": "observed-pass",
+      "completedAt": "2026-12-09T15:21:51.716+05:30"
+    }
+  ],
+  "reloadOccurred": false,
+  "resumeOccurred": false,
+  "cancelRequested": false,
+  "limit": "The first scenario reached its checkpoint before reload or cancellation. The new C fixture was created.",
+  "toolErrors": [
+    "MCP request timed out",
+    "Chat API request timed out",
+    "Delete selection matched three buttons"
+  ]
+}

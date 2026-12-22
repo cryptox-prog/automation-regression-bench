@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "rootDir": "src", "outDir": ".ui-build", "module": "ESNext" },
+  "include": ["src/guided.tsx"]
+}

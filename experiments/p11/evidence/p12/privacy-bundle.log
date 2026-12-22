@@ -1,0 +1,9 @@
+[
+  'bench.cjs',
+  'bench.cjs.map',
+  'diagnostic.cjs',
+  'diagnostic.cjs.map',
+  'privacy.cjs',
+  'privacy.cjs.map'
+]
+[ '__forge__.cjs', '__forge_wrapper__.cjs', 'runtime.json' ]

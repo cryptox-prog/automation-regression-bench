@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "candidate": "C03",
+  "review_date": "2026-12-07",
+  "provenance": "Primary public records. Review labels and comparator behavior are analyst expectations, not observed closure decisions or executed comparisons.",
+  "decision_definitions": {
+    "met": "Authorized, authoritative and applicable evidence satisfies the declared obligation.",
+    "failed": "An authoritative applicable run misses the declared criterion.",
+    "inapplicable": "The offered artifact is demonstrably for a different target, scenario or claim.",
+    "insufficient": "An essential fact is missing, inaccessible or unresolved.",
+    "risk_accepted": "An authorized exception is recorded separately from verification."
+  },
+  "review_policy": {
+    "public_cases": "Evaluate each named artifact against the focal action only. Evidence decisions do not imply action verification. Public completion reports can establish a reported implementation or drill occurrence without establishing a scoped run.",
+    "counterfactuals": "Each row is an independent controlled input. Only accessible authoritative runs with the declared deployment, environment and scenario qualify. For the GitLab group, admissible runs also match the backup and toolchain. Preserve unsuperseded applicable failures. An explicit, authorized supersession may replace a different run on the same scope. Conflicting records for the same run require resolution. A supplied implementation status of Done is never verification."
+  },
+  "comparators": {
+    "checklist": {
+      "procedure": ["Freeze the criterion, target, required scenario and rerun policy.", "Check source authority, access, immutable artifact ID, execution time and actual deployment or configuration revision.", "Check environment, scenario, outcome and any units or required coverage.", "Resolve conflicts and supersession, then record decision, source and exception separately."],
+      "status": "Analytical baseline"
+    },
+    "xray_cloud": {
+      "procedure": ["Use a coverable action, one Test per obligation, and Test Executions scoped to Version plus Environment or a version-specific Test Plan plus Environment.", "Attach the actual deployment and configuration identity and original result to each execution.", "Inspect execution history under the agreed supersession policy. Require a checklist or structured record for deployment identity, source access and explicit supersession when summary coverage alone cannot express them."],
+      "sources": ["https://docs.getxray.app/space/XRAYCLOUD/655360823", "https://docs.getxray.app/space/XRAYCLOUD/44565101/Understanding%20the%20calculation%20of%20coverage%20status%20and%20the%20status%20of%20Tests"],
+      "status": "Documentation-based comparator, no tenant trial"
+    }
+  },
+  "authentic_cases": [
+    {
+      "id": "GL-2017",
+      "incident_date": "2017-01-31",
+      "sources": [
+        {"id":"gl-pm","type":"operator_postmortem","url":"https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/"},
+        {"id":"gl-issue","type":"linked_corrective_action","url":"https://gitlab.com/gitlab-com/gl-infra/production-engineering/-/work_items/1102"},
+        {"id":"gl-api","type":"issue_status","url":"https://gitlab.com/api/v4/projects/gitlab-com%2Fgl-infra%2Fproduction-engineering/issues/1102"}
+      ],
+      "action": "Automate tests of recovering PostgreSQL database backups.",
+      "criterion": {"status":"proposed_in_issue","text":"Weekly retrieval of the latest backup and local PostgreSQL restore with production-equivalent restore tools. Check for data in representative tables and notify Slack on restore failure or empty checked tables. The named tables are examples."},
+      "evidence": [
+        {"source":"gl-api","fact":"Issue #1102 state is closed.","expected":"insufficient"},
+        {"source":"gl-pm","fact":"Incident recovery used a manual LVM snapshot. The scheduled logical backup had a pg_dump 9.2 versus server 9.6 mismatch.","expected":"inapplicable","reason":"Incident recovery from the manual snapshot is a different procedure from the proposed recurring verification."}
+      ],
+      "missing":["Final acceptance policy and closure rationale","Applicable scheduled run, backup ID and toolchain versions","Table outcomes and notification-path result"],
+      "expected_verification":"insufficient",
+      "c03_feasibility":"Can flag the snapshot mismatch and missing scheduled proof. Cannot verify the action from these records.",
+      "comparator_behavior":"Checklist reaches the same result. A scheduled restore job with artifact lineage and table-check output can supply the authoritative result directly.",
+      "residual":"Possible lookup savings if scheduler, backup inventory and toolchain records are dispersed. No measured advantage."
+    },
+    {
+      "id": "GH-2018",
+      "incident_date": "2018-10-21",
+      "sources": [{"id":"gh-pm","type":"operator_postmortem","url":"https://blog.github.com/news-insights/company-news/oct21-post-incident-analysis/"}],
+      "action":"Change Orchestrator configuration to prevent cross-region primary promotion.",
+      "criterion":{"status":"inferred_operational_check","text":"Under a partition that exposes a remote promotion candidate, the target binary, effective configuration and representative topology produce no cross-region promotion. Published policy is to prevent the promotion. The drill design is inferred."},
+      "evidence":[{"source":"gh-pm","fact":"GitHub reports at least daily backup-restore procedure tests.","expected":"inapplicable","reason":"Restore tests do not exercise regional promotion policy."}],
+      "missing":["Deployed binary and effective config revisions","Topology and incident-like partition trace","Applicable promotion outcome"],
+      "expected_verification":"insufficient",
+      "c03_feasibility":"Can reject restore evidence if offered for the policy action. The public record cannot establish the policy passed a drill.",
+      "comparator_behavior":"Checklist ties effective configuration and topology to a partition simulation and decision trace. A required build/config integration check can cover the modeled rule with a representative topology.",
+      "residual":"Trace lookup across deployment and drill systems could be convenient. The public record shows no closure issue or comparator miss."
+    },
+    {
+      "id": "CF-WAF-2019",
+      "incident_date": "2019-07-02",
+      "sources": [{"id":"waf-pm","type":"operator_postmortem_with_reported_ci_and_recovery_tests","url":"https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/"}],
+      "action":"Introduce performance profiling for all WAF rules in the test suite.",
+      "criterion":{"status":"source_scope_with_inferred_review_check","text":"Source specifies profiling all rules. An inferred implementation check reconciles the target rule manifest with per-rule profile results for the intended engine and harness. The source supplies no numerical CPU acceptance limit for that action."},
+      "evidence":[
+        {"source":"waf-pm","fact":"TeamCity gave a green result for the incident build. Its checks did not test runaway CPU consumption.","expected":"inapplicable"},
+        {"source":"waf-pm","fact":"The response team ran single-city tests to check the cause and rollback.","expected":"inapplicable","reason":"Recovery check scope does not establish all-rule profiling."}
+      ],
+      "missing":["Post-action ruleset and engine revision","Profiling report and exercised rule manifest","Workload and CPU budget if claiming performance compliance"],
+      "expected_verification":"insufficient",
+      "c03_feasibility":"Can reject the documented functional check and rollback test as evidence for profiling coverage. No public post-action run reviewed.",
+      "comparator_behavior":"Require a dedicated profiling check for the exact ruleset and engine, with manifest reconciliation and a separately defined limit if performance compliance is claimed.",
+      "residual":"A correctly scoped CI gate can prevent release of an unprofiled manifest. C03 has no demonstrated decision advantage."
+    },
+    {
+      "id":"CF-HMD-2025",
+      "incident_date":"2025-11-18",
+      "sources":[
+        {"id":"hmd-pm","type":"operator_postmortem","url":"https://blog.cloudflare.com/18-november-2025-outage/"},
+        {"id":"hmd-plan","type":"linked_corrective_program_covering_two_incidents","url":"https://blog.cloudflare.com/fail-small-resilience-plan/"},
+        {"id":"hmd-done","type":"operator_implementation_report","url":"https://blog.cloudflare.com/code-orange-fail-small-complete/"}
+      ],
+      "action":"Extend health-mediated deployments to configuration changes, scoped here to Bot Management.",
+      "criterion":{"status":"source_mechanism_with_inferred_review_check","text":"Source specifies progressive config rollout, service-owned health metrics and automatic rollback on a failed stage. An inferred verification obligation requires the specific Bot Management configuration package, environment and incident-like unhealthy rollout with evidence that it stops and rolls back under the service policy."},
+      "evidence":[
+        {"source":"hmd-done","fact":"Cloudflare reports shipping Snapstone and describes the expected behavior if the November change were rolled out again.","expected":"insufficient"},
+        {"source":"hmd-done","fact":"The published deployment-wave example is for Workers runtime.","expected":"inapplicable","reason":"Different service and no Bot Management failure-path outcome."}
+      ],
+      "missing":["Bot Management package and deployment IDs","Relevant version of the stage health policy and thresholds","Actual failed-stage run and rollback decision trace"],
+      "expected_verification":"insufficient",
+      "c03_feasibility":"Can reject the Workers example for the scoped claim. The completion write-up supplies no matching replay trace.",
+      "comparator_behavior":"Deployment controller enforces progression and rollback under the declared health policy. For closure, link a package-specific stage log or controlled drill with the exact policy version.",
+      "residual":"Possible consolidation of authorized deployment and drill records. Native rollout prevention already addresses the release decision and the public artifacts do not demonstrate a residual Jira review need."
+    }
+  ],
+  "counterfactual_groups": [
+    {
+      "derived_from":"GL-2017",
+      "provenance":"Entirely synthetic run data. No values below are claims about GitLab.",
+      "implementation_status":"Done",
+      "target":{"deployment":"restore-v2","environment":"isolated-restore","scenario":"scheduled-latest-backup-restore","backup":"backup-22","toolchain":"tools-v2"},
+      "criterion":{"all_true":["restored","required_tables_nonempty"],"scope":"restore success obligation only"},
+      "defaults":{"accessible":true,"authoritative":true,"scope_matches_target":true,"post_implementation":true},
+      "cases":[
+        {"id":"S-GL-1","runs":[{"id":"a","deployment":"restore-v1","restored":true,"required_tables_nonempty":true}],"expected":"inapplicable","comparator_expected":"inapplicable"},
+        {"id":"S-GL-2","runs":[{"id":"a","backup":"backup-21","restored":true,"required_tables_nonempty":true}],"expected":"inapplicable","comparator_expected":"inapplicable"},
+        {"id":"S-GL-3","runs":[{"id":"a","restored":true,"required_tables_nonempty":false}],"expected":"failed","comparator_expected":"failed"},
+        {"id":"S-GL-4","runs":[{"id":"a","restored":true,"required_tables_nonempty":true,"accessible":false}],"expected":"insufficient","comparator_expected":"insufficient"},
+        {"id":"S-GL-5","runs":[{"id":"a","restored":true,"required_tables_nonempty":false},{"id":"b","restored":true,"required_tables_nonempty":true,"supersedes":"a","supersession_authorized":true}],"expected":"met","comparator_expected":"met"},
+        {"id":"S-GL-6","runs":[{"id":"a","restored":true,"required_tables_nonempty":false},{"id":"b","restored":true,"required_tables_nonempty":true}],"expected":"failed","comparator_expected":"failed"},
+        {"id":"S-GL-7","runs":[{"id":"a","restored":true,"required_tables_nonempty":false},{"id":"a","restored":true,"required_tables_nonempty":true}],"expected":"insufficient","comparator_expected":"insufficient"}
+      ]
+    },
+    {
+      "derived_from":"GH-2018",
+      "provenance":"Synthetic partition-drill perturbations",
+      "target":{"deployment":"orchestrator-build-b-config-2","environment":"representative-two-region-topology","scenario":"partition-with-eligible-remote-candidate"},
+      "criterion":{"remote_promotions_max":0},
+      "defaults":{"accessible":true,"authoritative":true,"scope_matches_target":true,"post_implementation":true},
+      "cases":[
+        {"id":"S-GH-1","runs":[{"id":"a","environment":"single-region-lab","remote_promotions":0}],"expected":"inapplicable","comparator_expected":"inapplicable"},
+        {"id":"S-GH-2","runs":[{"id":"a","remote_promotions":1}],"expected":"failed","comparator_expected":"failed"}
+      ]
+    },
+    {
+      "derived_from":"CF-WAF-2019",
+      "provenance":"Synthetic manifest and coverage result",
+      "target":{"deployment":"ruleset-b-engine-2","environment":"profiling-ci","scenario":"full-manifest-profile"},
+      "criterion":{"all_manifest_rules_profiled":true},
+      "defaults":{"accessible":true,"authoritative":true,"scope_matches_target":true,"post_implementation":true},
+      "cases":[
+        {"id":"S-WAF-1","runs":[{"id":"a","all_manifest_rules_profiled":false,"ci_status":"green"}],"expected":"failed","comparator_expected":"failed"},
+        {"id":"S-WAF-2","runs":[{"id":"a","all_manifest_rules_profiled":true}],"expected":"met","comparator_expected":"met"}
+      ]
+    },
+    {
+      "derived_from":"CF-HMD-2025",
+      "provenance":"Synthetic deployment telemetry",
+      "target":{"deployment":"bot-config-b-policy-2","environment":"representative-canary","scenario":"unhealthy-stage"},
+      "criterion":{"all_true":["expansion_stopped","rolled_back"]},
+      "defaults":{"accessible":true,"authoritative":true,"scope_matches_target":true,"post_implementation":true},
+      "cases":[
+        {"id":"S-HMD-1","runs":[{"id":"a","scenario":"healthy-stage","expansion_stopped":false,"rolled_back":false}],"expected":"inapplicable","comparator_expected":"inapplicable"},
+        {"id":"S-HMD-2","runs":[{"id":"a","expansion_stopped":true,"rolled_back":true}],"expected":"met","comparator_expected":"met"}
+      ]
+    }
+  ],
+  "fixture_usage":"For each synthetic run, initialize scope fields from the group target and flags from defaults, then apply explicit run fields. scope_matches_target indicates default scope inheritance only, never overrides an explicit mismatch. In a blind trial omit expected, comparator_expected and evidence explanations from input. comparator_expected is the expected checklist decision on the same facts.",
+  "limitations":["No public case supplies a complete authoritative affirmative run for the selected corrective obligation.","GitLab returned issue state and description, but discussion notes were unavailable in this review.","Public operator accounts are primary evidence of reported practice. No case ties a wrong-scope Jira closure to a missed consequential decision.","No CI, Xray or C03 implementation comparison or reviewer timing was run."],
+  "recommendation":{"codegeist_selection":"no_go_on_current_evidence","minimal_experiment":"conditional_go_for_a_bounded_paired_comparison_after_obtaining_one_real_authorized_Jira_action_and_matching_run","synthetic_suite":"mechanics_only"}
+}

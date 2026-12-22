@@ -1,0 +1,15 @@
+{
+  "type": "synthetic transport; no Jira operations",
+  "cases": {
+    "A guarded": "observed-pass",
+    "A baseline": "assertion-failure",
+    "B guarded": "observed-pass",
+    "B baseline": "observed-pass",
+    "C guarded": "observed-pass",
+    "C baseline": "observed-pass",
+    "Wrong seed": "initial-state-mismatch",
+    "Missing effect": "inconclusive",
+    "Lost write response": "observed-pass",
+    "Resume after deadline": "inconclusive"
+  }
+}

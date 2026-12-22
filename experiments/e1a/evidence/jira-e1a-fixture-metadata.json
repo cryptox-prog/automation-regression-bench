@@ -1,0 +1,51 @@
+{
+  "task_create_metadata": {
+    "http_status": 200,
+    "issue_types": [
+      {
+        "id": "10007",
+        "name": "Subtask"
+      },
+      {
+        "id": "10008",
+        "name": "Epic"
+      },
+      {
+        "id": "10009",
+        "name": "Story"
+      },
+      {
+        "id": "10010",
+        "name": "Bug"
+      },
+      {
+        "id": "10011",
+        "name": "Task"
+      }
+    ],
+    "has_more_fields": false,
+    "fixture_fields": [
+      {
+        "fieldId": "customfield_10058",
+        "key": "customfield_10058",
+        "name": "Review",
+        "required": false
+      },
+      {
+        "fieldId": "duedate",
+        "key": "duedate",
+        "name": "Due date",
+        "required": false
+      },
+      {
+        "fieldId": "priority",
+        "key": "priority",
+        "name": "Priority",
+        "required": false
+      }
+    ]
+  },
+  "priorities": {
+    "http_status": 401
+  }
+}

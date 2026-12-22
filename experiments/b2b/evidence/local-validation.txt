@@ -1,0 +1,34 @@
+
+> b2b-teamwork-graph-probe@0.1.0 test
+> node --test --test-isolation=none
+
+✔ follows a filtered empty page and requires explicit versioned mapping (118.503663ms)
+✔ drops partial GraphQL data on authorization failure with HTTP 200 (7.349586ms)
+✔ repeated cursor and absent or unrelated fixtures stay uncertain (7.473983ms)
+✔ invalid JSON and unsuccessful HTTP responses produce safe receipts (3.433718ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 237.513277
+
+> b2b-teamwork-graph-probe@0.1.0 build
+> node scripts/build.cjs
+
+asset main.js 56.5 KiB [emitted] [minimized] (name: main)
+asset 741.main.js 27.2 KiB [compared for emit] [minimized] (id hint: vendors)
+Node v24.23.0
+@forge/api 8.6.0
+@forge/bridge 7.4.0
+@forge/resolver 2.0.2
+Forge CLI 16.0.0 scope catalog: read:graph:issue:jira
+Forge CLI 16.0.0 scope catalog: read:graph:team:atlassian
+Forge CLI 16.0.0 scope catalog: read:graph:space:confluence
+Forge CLI 16.0.0 scope catalog: read:graph:page:confluence
+Local manifest validation with a synthetic app ID: {"success":true,"errors":[]}
+Unregistered Forge lint correctly requested app registration. A separate temporary manifest with a synthetic app ID reached the CLI authentication gate. Authenticated lint and native installation are pending approval. Offline npm ci hit ENOTCACHED for @babel/types 7.29.18. The build used a local copy of B2A's matching installed dependency tree.
+
+Development 2.1.0 fix verification: local import exported a function handler; five adapter tests passed, including preservation of the Forge authentication challenge. Authenticated Forge lint returned “No issues found.”

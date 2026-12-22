@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Automation Regression Bench</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <div id="sample"></div>
+      <details>
+        <summary>Connection diagnostics</summary>
+        <p>Static Forge frame loaded.</p>
+        <p id="script">Browser script has not started.</p>
+        <button id="check" type="button" disabled>Check Forge connection</button>
+        <p id="result" aria-live="polite">No connection check has run.</p>
+      </details>
+    </main>
+    <script src="./main.js" defer></script>
+  </body>
+</html>

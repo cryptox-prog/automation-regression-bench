@@ -1,0 +1,44 @@
+{
+  "revision": "1",
+  "status": "protocol drafted before execution; freeze exact native mappings and configuration hashes before final comparisons",
+  "classification": "Synthetic adaptation for native Jira execution and comparative benchmarking",
+  "invariant": "At each observable state, status Done implies Review Accepted.",
+  "defaultInitial": {"status": "Open", "review": "Pending", "priority": "Medium", "marker": "unset"},
+  "events": {
+    "marker": "User sets Due date to a fixed future date",
+    "accept": "User changes Review from Pending to Accepted",
+    "wait": "Wait for correlated rule activity and capture the end state before continuing"
+  },
+  "configurations": {
+    "baseline": "R1: any Due date change sets Priority Low. R2: any Priority change transitions to Done when Priority equals Low. Allow flow trigger on R2.",
+    "guarded": "Baseline plus Review equals Accepted condition on R2.",
+    "no-retrigger": "Baseline with Allow flow trigger off on R2.",
+    "restricted": "Baseline with a disposable workflow restriction that denies R2 actor the tested transition.",
+    "unsupported": "Baseline with a relevant smart-value comparison outside the literal-condition subset."
+  },
+  "limits": {
+    "scope": "One isolated issue per sequence, two scoped rules, at most two initiating edits with an observation checkpoint after each",
+    "nativeObservation": "60-second initial observation window per checkpoint. Record delayed, incomplete or ambiguous runs as inconclusive. Absence of an audit entry alone cannot prove quiescence.",
+    "replays": "Rerun the key positive on two fresh issues after the first trial. Score one case per case ID and keep each trial row.",
+    "model": "Set internal work and state caps before the final comparison once native evidence establishes the supported semantics."
+  },
+  "evaluation": {
+    "nativeOracle": "Confirmed starting and final state plus correlated step-level audit for the relevant rule path. Use observable intermediate states only when recorded.",
+    "baselineParity": "Use identical config revision, initial state, field mappings, actor/workflow facts and event sequence. Keep expected labels outside all analyzer inputs.",
+    "scoring": "Count violations, incorrect warnings, false bounded-clear results and unsupported/inconclusive cases separately. An actionable static warning linking the same initiating event and operational problem counts even without an equivalent witness.",
+    "holdout": "Protocol-visible self-holdout: keep held-out cases out of implementation and tuning. Prefer independently run native oracle and counterbalanced timing when available.",
+    "timing": "Record setup, capture, investigation, reproduction and wait time separately. Measure issue writes and native scenarios. Compare discovery at equivalent effort or use the C2 25% median human-time threshold across five matched pairs."
+  },
+  "cases": [
+    {"id":"A01","phase":"pilot","configuration":"baseline","initial":{},"sequence":["marker","wait"],"expected":"new violation","purpose":"Native cascade and unsafe transition"},
+    {"id":"A02","phase":"pilot","configuration":"guarded","initial":{},"sequence":["marker","wait"],"expected":"no violation observed","purpose":"Benign structural overlap with blocked guard"},
+    {"id":"A03","phase":"pilot","configuration":"no-retrigger","initial":{},"sequence":["marker","wait"],"expected":"no violation observed","purpose":"Automation-origin trigger suppression"},
+    {"id":"A04","phase":"pilot","configuration":"guarded","initial":{"review":"Accepted"},"sequence":["marker","wait"],"expected":"no violation observed","purpose":"Guard passes but Done is valid"},
+    {"id":"A05","phase":"holdout","configuration":"baseline","initial":{"priority":"Low"},"sequence":["marker","wait"],"expected":"no violation observed","purpose":"No-op priority write, expected native event behavior to be tested"},
+    {"id":"A06","phase":"holdout","configuration":"baseline","initial":{"status":"Done"},"sequence":["marker","wait"],"expected":"initial violation","purpose":"Pre-existing invariant violation"},
+    {"id":"A07","phase":"holdout","configuration":"guarded","initial":{},"sequence":["accept","wait","marker","wait"],"expected":"no violation observed","purpose":"Acceptance before marker change allows valid Done"},
+    {"id":"A08","phase":"holdout","configuration":"guarded","initial":{},"sequence":["marker","wait","accept","wait"],"expected":"no violation observed","purpose":"Marker first blocks transition. Review change alone does not retry."},
+    {"id":"A09","phase":"holdout","configuration":"restricted","initial":{},"sequence":["marker","wait"],"expected":"no violation observed","purpose":"Actor denied by workflow, with native audit evidence required"},
+    {"id":"A10","phase":"holdout","configuration":"unsupported","initial":{},"sequence":["marker","wait"],"expected":"unsupported by literal model","purpose":"B2 can record observations independently of model support"}
+  ]
+}

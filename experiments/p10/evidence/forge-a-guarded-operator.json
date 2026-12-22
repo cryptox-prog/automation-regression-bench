@@ -1,0 +1,32 @@
+{
+  "source": "Operator report of the Forge project page and displayed receipt",
+  "runId": "65de7cf9-7b82-476b-955b-6f89d3b59d78",
+  "scenarioId": "76065a21-de58-419b-a867-18c4efcabd28",
+  "scenarioVersion": "7069cd5a-55d8-4066-978b-e4a2a533e4e0",
+  "authoredVersions": [
+    "Template A saved",
+    "Status equals Done saved as a new version",
+    "Status does not equal Done restored and saved"
+  ],
+  "configuration": {
+    "id": "guarded",
+    "label": "Guarded-on",
+    "exportHash": "922924874c979ebf3c9a848906213601d45db5b5f8659a0a2a1940a2718af3ef",
+    "attribution": "Operator verified guarded-on and left it enabled"
+  },
+  "issueKey": "E1A-21",
+  "createHttp": 201,
+  "editHttp": 204,
+  "elapsedSeconds": 60.956,
+  "completedAt": "2026-12-08T12:38:12.525Z",
+  "state": {
+    "status": "To Do",
+    "review": "Pending",
+    "priority": "Low",
+    "dueDate": "2026-12-22"
+  },
+  "result": {
+    "classification": "observed-pass",
+    "reason": "All checkpoints satisfied within their declared observation windows."
+  }
+}

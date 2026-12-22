@@ -1,0 +1,17 @@
+{
+  "source": "Forge CLI install list, deploy, and install --upgrade output",
+  "environment": "development",
+  "siteAlias": "existing E1-A Jira site",
+  "previousInstallationMajor": 3,
+  "deployedVersion": "4.0.0",
+  "addedScope": "write:jira-work",
+  "deployment": "Deployed",
+  "installation": "Upgrade complete",
+  "nativeExecution": "No authenticated E2-A panel invocation captured",
+  "followUpDeployment": {
+    "version": "4.1.0",
+    "status": "Deployed",
+    "scopeChange": false,
+    "renderVerified": false
+  }
+}

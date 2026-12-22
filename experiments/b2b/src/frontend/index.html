@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>B2B Native Graph Probe</title></head>
+<body>
+<main>
+  <h1>B2B Native Graph Probe</h1>
+  <form id="probe">
+    <label>Operation <select name="operation">
+      <option value="echo">Graph echo</option>
+      <option value="graphqlError">GraphQL validation error control</option>
+      <option value="schema">Graph query catalog</option>
+      <option value="curatedTeamSpace">Review context with curated team spaces</option>
+      <option value="teamSpace">Review context with persisted team spaces</option>
+      <option value="projectSpace">Review context through Jira project</option>
+    </select></label>
+    <label>Fixture <select name="fixture">
+      <option value="change">Guard removal</option>
+      <option value="unassigned">Missing team</option>
+      <option value="unrelated">Unrelated team</option>
+      <option value="noMatch">Synthetic no-match control</option>
+    </select></label>
+    <button>Run probe</button>
+  </form>
+  <pre id="result" role="status"></pre>
+  <form id="review" hidden>
+    <p>Open the discovered policy in Confluence. Verify its current approved version and compare B2B-R1 with the proposed coverage below.</p>
+    <label>Current approved Confluence version <input name="version" inputmode="numeric" pattern="[1-9][0-9]*" required></label>
+    <label><input type="checkbox" name="confirmed" required> I verified approval on this version and confirm the B2B-R1 mapping to the proposed scenarios.</label>
+    <button>Confirm mapping for this review</button>
+  </form>
+  <pre id="decision" role="status"></pre>
+</main>
+<script src="./main.js"></script>
+</body></html>

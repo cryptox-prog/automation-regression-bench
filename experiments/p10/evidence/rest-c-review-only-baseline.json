@@ -1,0 +1,193 @@
+{
+  "run": {
+    "schema": 1,
+    "id": "950166e6-236d-4f0e-b157-094fd683a9ee",
+    "projectId": "10002",
+    "startedAt": "2026-12-08T13:00:54.530Z",
+    "scenario": {
+      "schema": 1,
+      "title": "C · Review edit alone leaves Priority and status unchanged",
+      "initial": {
+        "status": "10009",
+        "review": "10032",
+        "priority": "3",
+        "dueDate": null
+      },
+      "edits": [
+        {
+          "field": "review",
+          "value": "10033",
+          "checkpoint": {
+            "waitSeconds": 60,
+            "timeoutSeconds": 90,
+            "required": [],
+            "forbidden": [
+              {
+                "field": "status",
+                "to": "10001",
+                "actor": "automation"
+              }
+            ],
+            "assertions": [
+              {
+                "field": "status",
+                "op": "eq",
+                "value": "10009"
+              },
+              {
+                "field": "priority",
+                "op": "eq",
+                "value": "3"
+              },
+              {
+                "field": "review",
+                "op": "eq",
+                "value": "10033"
+              }
+            ]
+          }
+        }
+      ],
+      "id": "96609cec-d401-49da-9469-00f2fb97be64",
+      "version": "f3277193-c151-4972-914f-62a7b84099da",
+      "savedAt": "2026-12-08T13:00:54.512Z"
+    },
+    "configuration": {
+      "id": "baseline",
+      "label": "Baseline-on",
+      "exportHash": "5e2fc94865f2484979d5a4f961450ed2b9978182aa7bdfb9e16fbc2c755e13ec",
+      "kind": "operator-attested",
+      "confirmedAt": "2026-12-08T13:00:54.529Z"
+    }
+  },
+  "events": [
+    {
+      "phase": "create-claim",
+      "at": "2026-12-08T13:00:54.535Z"
+    },
+    {
+      "phase": "create",
+      "at": "2026-12-08T13:00:55.854Z",
+      "fixture": {
+        "id": "10033",
+        "key": "E1A-29",
+        "createdAt": "2026-12-08T13:00:55.854Z"
+      },
+      "httpStatus": 201
+    },
+    {
+      "phase": "seed",
+      "at": "2026-12-08T13:01:10.639Z",
+      "snapshot": {
+        "state": {
+          "status": "10009",
+          "priority": "3",
+          "review": "10032",
+          "dueDate": null
+        },
+        "changes": [],
+        "capturedAt": "2026-12-08T13:01:10.638Z",
+        "http": {
+          "issue": 200,
+          "history": 200
+        }
+      }
+    },
+    {
+      "phase": "edit-0-claim",
+      "at": "2026-12-08T13:01:16.085Z",
+      "snapshot": {
+        "state": {
+          "status": "10009",
+          "priority": "3",
+          "review": "10032",
+          "dueDate": null
+        },
+        "changes": [],
+        "capturedAt": "2026-12-08T13:01:16.084Z",
+        "http": {
+          "issue": 200,
+          "history": 200
+        }
+      }
+    },
+    {
+      "phase": "edit-0",
+      "at": "2026-12-08T13:01:17.385Z",
+      "httpStatus": 204
+    },
+    {
+      "phase": "checkpoint-0",
+      "at": "2026-12-08T13:02:19.460Z",
+      "snapshot": {
+        "state": {
+          "status": "10009",
+          "priority": "3",
+          "review": "10033",
+          "dueDate": null
+        },
+        "changes": [
+          {
+            "id": "10122",
+            "at": "2026-12-08T18:31:16.966+0530",
+            "actor": "initiator",
+            "items": [
+              {
+                "field": "review",
+                "from": "10032",
+                "to": "10033"
+              }
+            ]
+          }
+        ],
+        "capturedAt": "2026-12-08T13:02:19.460Z",
+        "http": {
+          "issue": 200,
+          "history": 200
+        }
+      },
+      "detail": "Checkpoint assertions hold with the required evidence"
+    },
+    {
+      "phase": "terminal",
+      "at": "2026-12-08T13:02:19.462Z",
+      "snapshot": {
+        "state": {
+          "status": "10009",
+          "priority": "3",
+          "review": "10033",
+          "dueDate": null
+        },
+        "changes": [
+          {
+            "id": "10122",
+            "at": "2026-12-08T18:31:16.966+0530",
+            "actor": "initiator",
+            "items": [
+              {
+                "field": "review",
+                "from": "10032",
+                "to": "10033"
+              }
+            ]
+          }
+        ],
+        "capturedAt": "2026-12-08T13:02:19.460Z",
+        "http": {
+          "issue": 200,
+          "history": 200
+        }
+      },
+      "result": {
+        "classification": "observed-pass",
+        "reason": "All checkpoints satisfied within their declared observation windows",
+        "completedAt": "2026-12-08T13:02:19.462Z"
+      }
+    }
+  ],
+  "result": {
+    "classification": "observed-pass",
+    "reason": "All checkpoints satisfied within their declared observation windows",
+    "completedAt": "2026-12-08T13:02:19.462Z"
+  }
+}

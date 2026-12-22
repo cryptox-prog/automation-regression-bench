@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "rootDir": ".", "outDir": ".rest-build" },
+  "include": ["scripts/rest.ts", "src/domain.ts", "src/engine.ts", "src/jira.ts"]
+}

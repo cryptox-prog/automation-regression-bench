@@ -1,0 +1,5 @@
+src/sample-history.ts
+evidence/
+static/*/dist/
+.rest-build/
+.ui-build/

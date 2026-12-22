@@ -1,0 +1,8 @@
+candidate,comparator,evidence,decision_correctness,capture_and_configuration,review_effort,unnecessary_reapproval,source_access,advantage
+C01,Native frozen scope fields plus linked Automation and on-demand review,design only,unmeasured,unmeasured,unmeasured,unmeasured,require caller access to both sources and abstain on failure,inconclusive
+C01,Structured review table with SQL formula,executed synthetic controls,12 of 12 matched reference,same input scope and receipt facts,unmeasured,3 benign controls within scope,missing and denied source controls abstained,decision parity on synthetic controls
+C01,Approval Drift and Linked Docs Review,unexecuted commercial comparators,unknown parity,unmeasured,unmeasured,unmeasured,unverified,inconclusive
+C04,SQLite as-of join,executed synthetic early and late pair,2 of 2 matched reference,manual input normalization with same source facts,unmeasured,not applicable,pre-authorized fixture inputs,decision parity on pair
+C04,Native preventive gate,design only,unmeasured,unmeasured,unmeasured,not applicable,validate under actual transition actor,inconclusive
+C04,Mandatory historized request reference,design only,unmeasured,unmeasured,unmeasured,not applicable,require authorized relation history and reauthorize referenced approval,inconclusive
+C04,Process Advisor or other process mining,unexecuted comparator,unknown parity,unmeasured,unmeasured,not applicable,unverified,inconclusive

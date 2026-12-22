@@ -1,0 +1,41 @@
+{
+  "source": "Read-only Jira REST cross-check",
+  "capturedAt": "2026-12-09T11:28:23.929Z",
+  "fixture": {
+    "key": "E1A-40",
+    "runId": "5ecddae0-fa43-4fe9-b125-0b87eeddfd0d",
+    "http": {
+      "issue": 200,
+      "history": 200
+    },
+    "identityMatches": true,
+    "state": {
+      "status": "10009",
+      "review": "10032",
+      "priority": "4",
+      "dueDate": null
+    },
+    "historyComplete": true,
+    "history": [
+      {
+        "id": "10148",
+        "at": "2026-12-09T16:51:46.207+0530",
+        "actor": "other actor",
+        "changes": [
+          {
+            "field": "priority",
+            "from": "3",
+            "to": "4"
+          }
+        ]
+      }
+    ]
+  },
+  "cancelledChildSearch": {
+    "runId": "41b53e4c-a825-4003-98ac-44c977b36ab6",
+    "http": 200,
+    "isLast": true,
+    "matchingKeys": [],
+    "coverage": "Only issues visible to this Jira caller and indexed at query time."
+  }
+}

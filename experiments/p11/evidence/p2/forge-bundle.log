@@ -1,0 +1,10 @@
+[
+  'bench.cjs',
+  'bench.cjs.map',
+  'diagnostic.cjs',
+  'diagnostic.cjs.map',
+  'evidence-actions.cjs',
+  'evidence-actions.cjs.map',
+  'privacy.cjs',
+  'privacy.cjs.map'
+]

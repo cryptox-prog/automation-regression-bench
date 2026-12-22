@@ -1,0 +1,31 @@
+case,capability,surface,status,observation,evidence
+B2A-01,Forge account authentication,Forge CLI,verified,Existing Forge account authenticated,evidence/platform-preflight.json
+B2A-02,Registration in existing Developer Space,Forge CLI,verified,Registered after explicit terms approval in existing Developer Space,evidence/platform-preflight.json
+B2A-03,Combined Rovo and MCP deployment,Forge development,verified,Forge development versions 2.0.0 and 2.1.0 accepted the exact manifest with app.rovo; 2.1.0 lint clean,evidence/platform-preflight.json
+B2A-04,Jira development installation,Forge development,verified,Jira installation COMPLETE and confirmed Up-to-date by Forge install list,evidence/platform-preflight.json
+B2A-05,Agent selectable,Native Rovo Chat,verified,Native agent selectable on Rovo demo site,evidence/demo-rovo-studio-2026-12-10.json
+B2A-06,Two shared actions and synthetic comparison,Native Rovo Chat,verified,Native Rovo discovered suite and fetched pinned comparison; fabricated ID returned missing,evidence/demo-rovo-studio-success-2026-12-10.json
+B2A-07,Shared handlers and exact ID lookup,Local service,verified,Composition complete and incomplete and fabricated IDs checked locally,evidence/local-tests.txt
+B2A-08,Trusted principal and scope,Local service,verified,Missing identity from trusted argument and wrong installation or project deny,evidence/local-tests.txt
+B2A-09,Owner and Jira permission enforcement,Local service,verified,Stubbed permission outcomes and non-owner enforced,evidence/local-tests.txt
+B2A-10,Trusted user and installation identity,Forge runtime,verified,"Trusted principal and installation matched Jira user context on Native Rovo, Studio and external MCP",evidence/demo-external-mcp-success-2026-12-10.json ; evidence/demo-rovo-studio-success-2026-12-10.json
+B2A-11,Live Jira permissions and non-owner rejection,Forge runtime,partial,"Live identity, Browse and owner-positive across all three surfaces; earlier owner mismatch denied; deliberate no-Browse control untested",evidence/demo-external-mcp-success-2026-12-10.json ; evidence/demo-rovo-studio-2026-12-10.json
+B2A-12,Fixture owner credential preflight,Jira public REST,verified,Scoped project and permissions returned 200 and authenticated account response header resolved owner; myself returned 401,evidence/platform-preflight.json
+B2A-13,App-owned tool discovery,Atlassian Administration,partial,B2A-only external enablement succeeded; independent tools/list identified both tool keys,evidence/external-mcp-test-2026-12-09.json
+B2A-14,App-owned tool discovery and invocation,Rovo Studio,verified,Unpublished Studio draft discovered suite and fetched pinned comparison; fabricated ID returned missing,evidence/demo-rovo-studio-success-2026-12-10.json
+B2A-15,OAuth consent and discover or call,Independent MCP client,verified,Independent Inspector OAuth and tools/list succeeded; pinned synthetic comparison retrieved; fabricated ID missing,evidence/demo-external-mcp-success-2026-12-10.json
+B2A-16,Tool revocation and OAuth grant,Independent MCP client,verified_observed_behavior,Established session reached Forge after disabling; both tested paths requested OAuth after Inspector grant removal,evidence/demo-external-mcp-success-2026-12-10.json
+B2A-17,Prompt clarification and abstention,Native Rovo Chat,partial,Native agent asked for the missing due-date expectation; evidence-grounded abstention pending,evidence/demo-rovo-studio-2026-12-10.json
+B2A-18,Response size and failure sanitization,Local service,verified,Over-limit projection withheld and private exception content excluded,evidence/local-tests.txt
+B2A-19,Judging-period app.rovo metadata,Stable and next CLI validators,verified_with_toolchain_discrepancy,Standalone validators reject app.rovo; actual Forge deploy validated it with CLI 16.0.0,evidence/platform-preflight.json
+B2A-20,App-specific MCP endpoint OAuth challenge,Unauthenticated HTTP initialize,verified,Unauthenticated initialize returned a 401 OAuth challenge,evidence/platform-preflight.json
+B2A-21,Administrative installation confirmation,Atlassian Administration,verified,Browser showed Development 2.1.0 Up to date connected to Jira Apps,evidence/browser-test-2026-12-09.json
+B2A-22,Development action log window,Forge CLI,verified,Log query succeeded and found zero B2A action entries in the three-hour window,evidence/browser-test-2026-12-09.json
+B2A-23,Independent client and OAuth metadata readiness,MCP Inspector and Atlassian OAuth discovery,verified,Inspector loopback HTTP 200; Atlassian discovery advertises dynamic registration and S256 PKCE,evidence/mcp-client-preflight.json
+B2A-24,Jira app consent route on 2.2.0,Jira and Atlassian Account,blocked,No B2A page or account connected app entry was visible; external exposure stayed disabled,evidence/jira-consent-preflight.json
+B2A-25,Read-only Jira app consent page deployment,Forge development,verified,Version 2.3.0 deployed with clean lint; signed-in page and app consent pending,evidence/platform-preflight.json
+B2A-26,Jira UI Kit app consent page browser check,Jira signed-in browser,blocked,Heading visible and loading placeholders persisted; access button and prompt absent,evidence/jira-consent-ui-kit-browser.json
+B2A-27,Custom UI Jira consent page deployment,Forge development,verified,Version 2.4.0 deployed with clean lint; browser execution pending,evidence/platform-preflight.json
+B2A-28,Jira Custom UI consent browser check,Jira signed-in browser,blocked,Confirmed 2.4.0; heading visible but iframe bridge timed out before the access check could run,evidence/jira-consent-custom-ui-browser.json
+B2A-29,Rovo demo site installation and binding,Forge development,verified,Demo installed and MOBL bound; Native Rovo and Studio browser invocation verified,evidence/demo-installation.json ; evidence/demo-rovo-studio-success-2026-12-10.json
+B2A-30,Demo fixture-owner binding audit,Native Rovo and Forge,verified,Audit found original owner-source mismatch; corrected binding matched all six Native Rovo and Studio calls,evidence/demo-rovo-studio-success-2026-12-10.json

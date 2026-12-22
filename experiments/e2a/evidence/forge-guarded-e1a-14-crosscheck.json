@@ -1,0 +1,45 @@
+{
+  "transport": "Jira REST",
+  "issue": "E1A-14",
+  "detail": {
+    "statuses": {
+      "issue": 200,
+      "history": 200
+    },
+    "issue": {
+      "id": "10018",
+      "state": {
+        "status": "To Do",
+        "review": "Pending",
+        "priority": "Low",
+        "duedate": "2026-12-22"
+      }
+    },
+    "entries": [
+      {
+        "id": "10079",
+        "created": "2026-12-08T16:58:08.003+0530",
+        "actor": "other actor",
+        "changes": [
+          {
+            "field": "duedate",
+            "from": null,
+            "to": "2026-12-22 00:00:00.0"
+          }
+        ]
+      },
+      {
+        "id": "10080",
+        "created": "2026-12-08T16:58:10.251+0530",
+        "actor": "Automation for Jira",
+        "changes": [
+          {
+            "field": "priority",
+            "from": "Medium",
+            "to": "Low"
+          }
+        ]
+      }
+    ]
+  }
+}

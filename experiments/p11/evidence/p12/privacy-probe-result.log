@@ -1,0 +1,4 @@
+INFO    2026-12-11T14:16:08.916Z 5bafb02b-9085-497f-8313-e0b0454784ee P12 privacy probe HTTP 200
+INFO    2026-12-11T14:16:09.131Z 5bafb02b-9085-497f-8313-e0b0454784ee P12 privacy probe closed record erased true
+INFO    2026-12-11T14:16:09.132Z 5bafb02b-9085-497f-8313-e0b0454784ee P12 privacy probe active record preserved true
+INFO    2026-12-11T14:16:09.261Z 5bafb02b-9085-497f-8313-e0b0454784ee P12 privacy probe fixture cleanup complete

@@ -1,0 +1,60 @@
+{
+  "transport": "direct REST with existing Jira credential",
+  "tenant_lookup": {
+    "status": 200
+  },
+  "fields": {
+    "status": 200
+  },
+  "fixture": {
+    "status": 200,
+    "issue_id": "10004",
+    "status_name": "Waiting for approval",
+    "issue_type": "[System] Service request with approvals",
+    "fields": [
+      {
+        "id": "customfield_10047",
+        "name": "Approver groups",
+        "present": true,
+        "populated": false,
+        "count": null
+      },
+      {
+        "id": "customfield_10025",
+        "name": "Approvals",
+        "present": false,
+        "populated": false,
+        "count": null
+      },
+      {
+        "id": "customfield_10010",
+        "name": "Request Type",
+        "present": true,
+        "populated": false,
+        "count": null
+      },
+      {
+        "id": "customfield_10003",
+        "name": "Approvers",
+        "present": true,
+        "populated": false,
+        "count": null
+      }
+    ]
+  },
+  "workflow_scheme": {
+    "status": 401
+  },
+  "transitions": {
+    "status": 200,
+    "names": [
+      "Cancel request"
+    ]
+  },
+  "request": {
+    "status": 401
+  },
+  "approval_list": {
+    "status": 401
+  }
+}

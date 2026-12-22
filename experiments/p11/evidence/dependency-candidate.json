@@ -1,0 +1,17 @@
+{
+  "context": "isolated install; not deployed or applied to p11 lockfile",
+  "overrides": {
+    "prosemirror-view": "1.42.3",
+    "glob": "14.0.6",
+    "minimatch": "11.0.10"
+  },
+  "audit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "typecheckExit": 0
+}

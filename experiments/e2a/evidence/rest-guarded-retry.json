@@ -1,0 +1,118 @@
+{
+  "transport": "Jira REST",
+  "issue": "E1A-16",
+  "started": {
+    "outcome": "edit-accepted",
+    "editStatus": 204,
+    "observation": {
+      "checkpointSeconds": 60,
+      "retryUntilSeconds": 90,
+      "pollSeconds": 5,
+      "requiredEffect": "Correlated Automation for Jira priority change from Medium to Low",
+      "coverage": "Terminal state and bounded complete issue changelog on a fresh fixture"
+    },
+    "configuration": {
+      "hash": "922924874c979ebf3c9a848906213601d45db5b5f8659a0a2a1940a2718af3ef",
+      "export": "../e1a/evidence/guarded-on.json"
+    },
+    "before": {
+      "statuses": {
+        "issue": 200,
+        "history": 200
+      },
+      "issue": {
+        "id": "10020",
+        "state": {
+          "status": "To Do",
+          "review": "Pending",
+          "priority": "Medium",
+          "duedate": null
+        }
+      },
+      "entries": []
+    },
+    "receipt": {
+      "issueKey": "E1A-16",
+      "revision": "guarded",
+      "historyIds": [],
+      "startedAt": 1796729729643
+    }
+  },
+  "observed": {
+    "elapsedSeconds": 65.972,
+    "current": {
+      "statuses": {
+        "issue": 200,
+        "history": 200
+      },
+      "issue": {
+        "id": "10020",
+        "state": {
+          "status": "To Do",
+          "review": "Pending",
+          "priority": "Low",
+          "duedate": "2026-12-22"
+        }
+      },
+      "entries": [
+        {
+          "id": "10085",
+          "created": "2026-12-08T17:05:30.344+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "duedate",
+              "from": null,
+              "to": "2026-12-22 00:00:00.0"
+            }
+          ]
+        },
+        {
+          "id": "10086",
+          "created": "2026-12-08T17:05:32.623+0530",
+          "actor": "Automation for Jira",
+          "changes": [
+            {
+              "field": "priority",
+              "from": "Medium",
+              "to": "Low"
+            }
+          ]
+        }
+      ]
+    },
+    "configuration": {
+      "hash": "922924874c979ebf3c9a848906213601d45db5b5f8659a0a2a1940a2718af3ef",
+      "export": "../e1a/evidence/guarded-on.json"
+    },
+    "outcome": "observed pass",
+    "entries": [
+      {
+        "id": "10085",
+        "created": "2026-12-08T17:05:30.344+0530",
+        "actor": "other actor",
+        "changes": [
+          {
+            "field": "duedate",
+            "from": null,
+            "to": "2026-12-22 00:00:00.0"
+          }
+        ]
+      },
+      {
+        "id": "10086",
+        "created": "2026-12-08T17:05:32.623+0530",
+        "actor": "Automation for Jira",
+        "changes": [
+          {
+            "field": "priority",
+            "from": "Medium",
+            "to": "Low"
+          }
+        ]
+      }
+    ]
+  },
+  "polls": 9,
+  "transportErrors": 1
+}

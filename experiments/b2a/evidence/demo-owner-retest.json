@@ -1,0 +1,45 @@
+{
+  "environment": "b2a-demo",
+  "version": "2.1.0",
+  "surface": "Native Rovo",
+  "browserAccountComparison": "blocked",
+  "ownerConfirmed": false,
+  "calls": [
+    {
+      "event": "b2a-action",
+      "operation": "b2a-discover-suite",
+      "traceId": "4125d8ac-9ef1-48be-a590-b4a2ebfe3a34",
+      "userContextPresent": false,
+      "principalContextPresent": true,
+      "installationContextPresent": true,
+      "appVersion": "2.1.0",
+      "jira": {
+        "identityStatus": 200,
+        "identityMatches": true,
+        "permissionStatus": 200,
+        "decision": "allowed"
+      },
+      "status": "denied",
+      "reason": "record_unavailable"
+    },
+    {
+      "event": "b2a-action",
+      "operation": "b2a-get-comparison",
+      "traceId": "b09a2fd4-c518-4702-9380-9abe0a21724d",
+      "userContextPresent": false,
+      "principalContextPresent": true,
+      "installationContextPresent": true,
+      "appVersion": "2.1.0",
+      "jira": {
+        "identityStatus": 200,
+        "identityMatches": true,
+        "permissionStatus": 200,
+        "decision": "allowed"
+      },
+      "status": "denied",
+      "reason": "record_unavailable"
+    }
+  ],
+  "completeComparisonAttempted": false,
+  "externalExposure": "Disabled"
+}

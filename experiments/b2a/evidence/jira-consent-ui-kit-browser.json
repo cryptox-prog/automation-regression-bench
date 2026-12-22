@@ -1,0 +1,12 @@
+{
+  "source": "Signed-in browser packet",
+  "version": "2.3.0",
+  "surface": "Jira Apps / B2A Jira access check",
+  "pageHeadingVisible": true,
+  "observed": "Loading placeholders persisted after one reload; access check button never appeared",
+  "consentPromptVisible": false,
+  "accountConnectedApps": "No apps have been added.",
+  "accessCheckInvoked": false,
+  "externalExposureFinal": "Disabled",
+  "externalMcpRetestAttempted": false
+}

@@ -1,0 +1,48 @@
+{
+  "source": "Operator report and excerpt from the hosted Forge Bench receipt",
+  "appVersion": "6.2.0",
+  "suiteName": "Hosted recovery check",
+  "suiteRunId": "076fed5a-31c4-499f-9c9a-f56872171484",
+  "suiteVersion": "2bac109c-b0dd-4ab9-9999-9ad41cc84a99",
+  "configuration": {"id": "guarded", "label": "Guarded-on"},
+  "observationSeconds": 90,
+  "timeoutSeconds": 120,
+  "launchedRuns": 1,
+  "reloadAt": "2026-12-09T16:52:04.246+05:30",
+  "resumeAt": "2026-12-09T16:52:48.506+05:30",
+  "cancelQueuedAt": "2026-12-09T16:52:55.086+05:30",
+  "cancelRequested": true,
+  "completed": true,
+  "children": [
+    {
+      "scenario": "E",
+      "scenarioVersion": "75c6b5eb-2838-4da2-a119-16d32bae18c6",
+      "runId": "5ecddae0-fa43-4fe9-b125-0b87eeddfd0d",
+      "status": "observed-pass",
+      "completedAt": "2026-12-09T16:53:19.987+05:30",
+      "fixture": {"key": "E1A-40"},
+      "observed": {
+        "status": "To Do",
+        "review": "Pending",
+        "priority": "Low",
+        "changes": [
+          {
+            "actor": "initiator",
+            "id": "10148",
+            "at": "2026-12-09T16:51:46.207+05:30",
+            "items": [{"field": "priority", "from": "3", "to": "4"}]
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "C",
+      "scenarioVersion": "b3e46736-a770-482e-89d6-ac89cad9eeb1",
+      "runId": "41b53e4c-a825-4003-98ac-44c977b36ab6",
+      "status": "cancelled",
+      "fixture": null
+    }
+  ],
+  "guardedOnUnchanged": true,
+  "limitation": "Panel excerpt did not include create or edit HTTP statuses, a refreshed export fingerprint, or expanded native rule audit."
+}

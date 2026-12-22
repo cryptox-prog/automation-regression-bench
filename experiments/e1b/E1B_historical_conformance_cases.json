@@ -1,0 +1,403 @@
+[
+  {
+    "id": "e0-Link",
+    "evidence": "observed Jira REST relation only",
+    "source": "jira-rest-relationship-run.json",
+    "action_id": "10006",
+    "action": "2026-12-05T20:35:43.006+0530",
+    "initial": [],
+    "changes": [
+      {
+        "id": "10005",
+        "at": "2026-12-05T20:35:39.241+0530",
+        "from": null,
+        "to": "E0TEST-2"
+      },
+      {
+        "id": "10008",
+        "at": "2026-12-05T20:35:45.026+0530",
+        "from": "E0TEST-2",
+        "to": null
+      },
+      {
+        "id": "10010",
+        "at": "2026-12-05T20:35:46.256+0530",
+        "from": null,
+        "to": "E0TEST-3"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "E0TEST-3",
+    "approval_access": false,
+    "valid_intervals": [],
+    "approval_complete": false,
+    "exceptions_excluded": false,
+    "relation_at_action": "E0TEST-2",
+    "expected": "insufficient",
+    "actual": "insufficient"
+  },
+  {
+    "id": "e0-IssueParentAssociation",
+    "evidence": "observed Jira REST relation only",
+    "source": "jira-rest-parent-run.json",
+    "action_id": "10013",
+    "action": "2026-12-05T20:39:27.930+0530",
+    "initial": [
+      "10001"
+    ],
+    "changes": [
+      {
+        "id": "10016",
+        "at": "2026-12-05T20:39:29.948+0530",
+        "from": "10001",
+        "to": "10002"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "10002",
+    "approval_access": false,
+    "valid_intervals": [],
+    "approval_complete": false,
+    "exceptions_excluded": false,
+    "relation_at_action": "10001",
+    "expected": "insufficient",
+    "actual": "insufficient"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T12:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": true,
+    "valid_intervals": [
+      {
+        "request": "R1",
+        "start": "2026-12-07T09:00:00Z",
+        "end": null
+      }
+    ],
+    "approval_complete": true,
+    "exceptions_excluded": true,
+    "id": "early",
+    "expected": "witnessed",
+    "actual": "witnessed",
+    "sql": "witnessed"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T12:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": true,
+    "valid_intervals": [
+      {
+        "request": "R1",
+        "start": "2026-12-07T11:00:00Z",
+        "end": null
+      }
+    ],
+    "approval_complete": true,
+    "exceptions_excluded": true,
+    "id": "late",
+    "expected": "violated",
+    "actual": "violated",
+    "sql": "violated"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T12:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": true,
+    "valid_intervals": [
+      {
+        "request": "R1",
+        "start": "2026-12-07T09:00:00Z",
+        "end": null
+      },
+      {
+        "request": "R1",
+        "start": "2026-12-07T11:00:00Z",
+        "end": null
+      }
+    ],
+    "approval_complete": true,
+    "exceptions_excluded": true,
+    "id": "late-with-earlier-valid-round",
+    "expected": "witnessed",
+    "actual": "witnessed"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T12:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": true,
+    "valid_intervals": [
+      {
+        "request": "R1",
+        "start": "2026-12-07T09:00:00Z",
+        "end": "2026-12-07T09:30:00Z"
+      },
+      {
+        "request": "R1",
+        "start": "2026-12-07T11:00:00Z",
+        "end": null
+      }
+    ],
+    "approval_complete": true,
+    "exceptions_excluded": true,
+    "id": "late-with-earlier-expired-round",
+    "expected": "violated",
+    "actual": "violated"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1",
+      "R3"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T12:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": true,
+    "valid_intervals": [
+      {
+        "request": "R1",
+        "start": "2026-12-07T09:00:00Z",
+        "end": null
+      }
+    ],
+    "approval_complete": true,
+    "exceptions_excluded": true,
+    "id": "multiple-links",
+    "expected": "insufficient",
+    "actual": "insufficient"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T12:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": false,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": true,
+    "valid_intervals": [
+      {
+        "request": "R1",
+        "start": "2026-12-07T09:00:00Z",
+        "end": null
+      }
+    ],
+    "approval_complete": true,
+    "exceptions_excluded": true,
+    "id": "missing-history",
+    "expected": "insufficient",
+    "actual": "insufficient"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T10:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": true,
+    "valid_intervals": [
+      {
+        "request": "R1",
+        "start": "2026-12-07T09:00:00Z",
+        "end": null
+      }
+    ],
+    "approval_complete": true,
+    "exceptions_excluded": true,
+    "id": "tied-relation",
+    "expected": "insufficient",
+    "actual": "insufficient"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T12:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": true,
+    "valid_intervals": [
+      {
+        "request": "R1",
+        "start": "2026-12-07T10:00:00Z",
+        "end": null
+      }
+    ],
+    "approval_complete": true,
+    "exceptions_excluded": true,
+    "id": "tied-approval",
+    "expected": "insufficient",
+    "actual": "insufficient"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T12:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": true,
+    "valid_intervals": [],
+    "approval_complete": false,
+    "exceptions_excluded": true,
+    "id": "missing-approval",
+    "expected": "insufficient",
+    "actual": "insufficient"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T12:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": false,
+    "valid_intervals": [
+      {
+        "request": "R1",
+        "start": "2026-12-07T09:00:00Z",
+        "end": null
+      }
+    ],
+    "approval_complete": true,
+    "exceptions_excluded": true,
+    "id": "denied-approval",
+    "expected": "insufficient",
+    "actual": "insufficient"
+  },
+  {
+    "evidence": "synthetic",
+    "action": "2026-12-07T10:00:00Z",
+    "initial": [
+      "R1"
+    ],
+    "changes": [
+      {
+        "at": "2026-12-07T12:00:00Z",
+        "from": "R1",
+        "to": "R2"
+      }
+    ],
+    "relation_complete": true,
+    "current_relation": "R2",
+    "current_approval_status": "approved",
+    "approval_access": true,
+    "valid_intervals": [
+      {
+        "request": "R1",
+        "start": "2026-12-07T11:00:00Z",
+        "end": null
+      }
+    ],
+    "approval_complete": true,
+    "exceptions_excluded": false,
+    "id": "exception-coverage-open",
+    "expected": "insufficient",
+    "actual": "insufficient"
+  }
+]

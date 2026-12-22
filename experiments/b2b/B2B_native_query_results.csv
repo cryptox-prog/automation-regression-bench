@@ -1,0 +1,30 @@
+case,surface,level,status,operation,observation,evidence
+G00,Jira project browser,browser-observed,BLOCKED,MOBL fixture safety,"Task layout has native Team; enabled global create rule and multi-space rule found; applicability to MOBL Tasks remains unverified",evidence/browser-preflight-2026-12-10.md
+G00,Atlassian browser,browser-observed,PASS,Read-only tenant preflight,"Jira and Confluence open; org-admin role and TWG Labs visible; B2B app absent at initial preflight",evidence/browser-preflight-2026-12-10.md
+G01,Forge manifest,local,PASS,SDK and scope vocabulary,"@forge/api 8.6.0 contains asUser requestTeamworkGraph; Forge CLI 16.0.0 recognizes the four scope names",evidence/local-validation.txt
+G01,Forge CLI,native,PASS,B2B registration and Jira install,"Development 2.0.0 installed with four scopes listed; effective grants and user consent pending",evidence/live-setup-2026-12-10.md
+G02,Forge resolver,native,FAIL,Initial user echo and GraphQL error control,Development 2.0.0 failed before any Graph call,evidence/browser-registration-2026-12-10.md
+G02,Forge Graph,native,FAIL,Development 2.1.0 signed-in echo,HTTP 200 with one GraphQL error and no echo match,evidence/browser-registration-2026-12-10.md
+G02,Forge Graph,native,FAIL,Development 2.2.0 echo and control retest,HTTP 200 envelopes; echo diagnostic identified noncompliant operation name,evidence/browser-registration-2026-12-10.md
+G03,Forge resolver,native,FAIL,Initial Graph catalog,Development 2.0.0 failed before any Graph call,evidence/browser-registration-2026-12-10.md
+G02,Forge Graph,native,PASS,User-context echo and deliberate validation error,HTTP 200 echo matched; deliberate invalid field returned one GraphQL error,evidence/browser-registration-2026-12-10.md
+G03,Forge Graph,native,PASS,Runtime catalog,HTTP 200 exposed spacesByAtlassianTeam and customQuery; operation execution pending,evidence/browser-registration-2026-12-10.md
+G03,Forge Graph,native,BLOCKED,Curated team spaces,Requires synthetic fixtures and app-owned starting query key,
+G04,TWG Labs,native,PASS,Persisted query registration,All three primary queries verified in Saved queries under B2B; keys privately transferred and bound for the smoke test,evidence/browser-registration-2026-12-10.md
+G04,Forge Graph,native,BLOCKED,Persisted no-match invocation,App heading opened but probe controls were unavailable; no Graph request,evidence/live-setup-2026-12-10.md
+G04,Jira browser,browser-observed,PASS,Later probe page load,User reported probe loaded on a later attempt; saved-query run pending,evidence/live-setup-2026-12-10.md
+G04,Forge Graph,native,FAIL,Persisted no-match first request,HTTP 200 with two GraphQL errors; no rows or pagination metadata; authorization indeterminate,evidence/live-setup-2026-12-10.md
+G05,Forge Graph,native,BLOCKED,Jira issue to team to space to page,Current-site closeout: no approved disposable project and enabled global create trigger,evidence/browser-preflight-2026-12-10.md
+G06,Forge Graph,native,BLOCKED,Pagination and repeatable path,Fixture safety blocked on the demo site; continuation untested,evidence/browser-preflight-2026-12-10.md
+G07,Jira REST and review UI,native,BLOCKED,Connected review versus REST and manual mapping,Requires approved fixture policy and user confirmation,
+G08,Forge Graph,native,BLOCKED,Unrelated team's policy,Separate synthetic team and issue required,
+G09,Forge Graph,native,BLOCKED,Missing team and scope revoke plus restore,Needs unassigned synthetic issue and authorized app scope control,
+G10,Forge Graph,native,BLOCKED,Restricted policy visibility,Requires approved second user and fixture page restriction,
+G11,Forge Graph,native,BLOCKED,Indexing freshness and aged confirmation,Needs native positive result and timestamps,
+G06,Adapter injected transport,local,PASS,Permission-filtered empty page continuation,Cursor advanced to synthetic policy page,evidence/local-validation.txt
+G09,Adapter injected transport,local,PASS,Permission denial and missing fixture rows,HTTP 200 GraphQL permission error discarded partial result; empty kept ambiguous,evidence/local-validation.txt
+G11,Adapter injected transport,local,PASS,Repeated cursor and stale review,Uncertain output requires verification before mapping,evidence/local-validation.txt
+G12,Project fallback,native,SKIPPED,Issue to Jira project to Confluence space,Eligible only after primary path failure and separate approval,
+G04,TWG Labs,browser-observed,PASS,Three revised persisted queries saved,Required ARI parameter verified; replacement keys bound in Development 2.6.0,evidence/live-setup-2026-12-10.md
+G04,Forge Graph,native,PASS,Revised persisted Jira-to-team no-match,HTTP 200; zero errors and rows; terminal first page,evidence/live-setup-2026-12-10.md
+G13,Jira browser,browser-observed,BLOCKED,Final current-site fixture gate,"25 projects inspected; no approved disposable project; enabled global creation trigger confirmed",evidence/browser-preflight-2026-12-10.md

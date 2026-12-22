@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Kolkata",
+  "environment": "b2a-demo",
+  "version": "2.1.0",
+  "project": "MOBL",
+  "nativeAgentVisible": true,
+  "studioToolsVisible": [
+    "Discover regression suite (b2a-demo)",
+    "Get comparison receipt (b2a-demo)"
+  ],
+  "studioDraftUnpublished": true,
+  "clarificationObserved": true,
+  "calls": [
+    {
+      "surface": "Native Rovo",
+      "submittedAt": "00:05:39",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-discover-suite",
+        "traceId": "0116d8b8-11d9-4893-8e5c-edbdbcb871bb",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.1.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "status": "denied",
+        "reason": "record_unavailable"
+      }
+    },
+    {
+      "surface": "Native Rovo",
+      "submittedAt": "00:06:14",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "d6f4fe0b-ce6f-4a90-a38d-518e382a5415",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.1.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "status": "denied",
+        "reason": "record_unavailable"
+      }
+    },
+    {
+      "surface": "Studio draft",
+      "submittedAt": "00:15:08",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-discover-suite",
+        "traceId": "83d16fb9-56d6-42e1-9949-e94de549ed25",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.1.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "status": "denied",
+        "reason": "record_unavailable"
+      }
+    },
+    {
+      "surface": "Studio draft",
+      "submittedAt": "00:15:08",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "132765fe-f580-427c-aed5-4cdac8f33c7f",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.1.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "status": "denied",
+        "reason": "record_unavailable"
+      }
+    }
+  ],
+  "denialStage": "Fixture owner equality check, inferred from Jira allowed followed by record_unavailable",
+  "closeout": {
+    "at": "00:16:09",
+    "externalExposure": "Disabled",
+    "accountConnectedApps": "No apps have been added.",
+    "externalMcpAttempted": false
+  }
+}

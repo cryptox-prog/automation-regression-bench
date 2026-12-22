@@ -1,0 +1,60 @@
+{
+  "issue": {
+    "http_status": 200,
+    "status": {
+      "id": "10001",
+      "name": "Done"
+    },
+    "priority": {
+      "id": "4",
+      "name": "Low"
+    },
+    "review": {
+      "id": "10032",
+      "value": "Pending"
+    },
+    "due_date": "2026-12-18"
+  },
+  "history": {
+    "http_status": 200,
+    "total": 3,
+    "changes": [
+      {
+        "created": "2026-12-06T23:02:53.504+0530",
+        "actor_alias": "other actor",
+        "items": [
+          {
+            "field": "duedate",
+            "fieldId": "duedate",
+            "fromString": null,
+            "toString": "2026-12-18 00:00:00.0"
+          }
+        ]
+      },
+      {
+        "created": "2026-12-06T23:02:55.854+0530",
+        "actor_alias": "Automation for Jira",
+        "items": [
+          {
+            "field": "priority",
+            "fieldId": "priority",
+            "fromString": "Medium",
+            "toString": "Low"
+          }
+        ]
+      },
+      {
+        "created": "2026-12-06T23:02:58.151+0530",
+        "actor_alias": "Automation for Jira",
+        "items": [
+          {
+            "field": "status",
+            "fieldId": "status",
+            "fromString": "To Do",
+            "toString": "Done"
+          }
+        ]
+      }
+    ]
+  }
+}

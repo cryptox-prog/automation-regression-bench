@@ -1,0 +1,108 @@
+modules:
+  jira:projectPage:
+    - key: regression-bench
+      title: Automation Regression Bench
+      resource: bench
+      resolver:
+        function: bench
+  jira:globalPage:
+    - key: regression-bench-connection
+      title: Automation Regression Bench
+      resource: bridge-check
+      resolver:
+        function: bench-diagnostic
+  consumer:
+    - key: bench-replay-worker
+      queue: bench-replay
+      function: bench-replay
+  scheduledTrigger:
+    - key: bench-privacy-schedule
+      function: bench-privacy
+      interval: hour
+  rovo:agent:
+    - key: bench-investigator
+      name: Bench Regression Investigator
+      description: Investigate recorded Jira automation regression comparisons.
+      prompt: resource:bench-investigation;investigator.txt
+      conversationStarters:
+        - Find my recorded regression comparisons in a Jira project
+      actions:
+        - bench-discover-evidence
+        - bench-get-comparison
+  rovo:mcp:
+    - key: bench-mcp
+      name: Automation Regression Bench
+      tools:
+        - bench-discover-evidence
+        - bench-get-comparison
+  action:
+    - key: bench-discover-evidence
+      name: Discover Bench runs
+      description: Find private completed guided comparisons and earlier suite runs.
+      actionVerb: GET
+      function: bench-discover
+      inputs:
+        projectKey:
+          title: Jira project key
+          type: string
+          description: Exact Jira project key.
+          required: true
+    - key: bench-get-comparison
+      name: Retrieve Bench comparison
+      description: Retrieve a guided change review or compare a pair of earlier runs.
+      actionVerb: GET
+      function: bench-comparison
+      inputs:
+        projectKey:
+          title: Jira project key
+          type: string
+          description: Exact Jira project key.
+          required: true
+        comparisonId:
+          title: Ordered run pair
+          type: string
+          description: Exact guided comparisonId from discovery or the earlier baseline and candidate UUIDs separated by a colon.
+          required: true
+  function:
+    - key: bench-replay
+      handler: bench.consume
+      timeoutSeconds: 240
+    - key: bench-discover
+      handler: evidence-actions.discover
+    - key: bench-comparison
+      handler: evidence-actions.comparison
+    - key: bench
+      handler: bench.handler
+    - key: bench-diagnostic
+      handler: diagnostic.handler
+    - key: bench-privacy
+      handler: privacy.handler
+      timeoutSeconds: 120
+resources:
+  - key: bench-investigation
+    path: resources
+  - key: bench
+    path: static/bench/dist
+  - key: bridge-check
+    path: static/bridge-probe/dist
+permissions:
+  scopes:
+    read:jira-work:
+      allowImpersonation: true
+    write:jira-work:
+      allowImpersonation: true
+    read:jira-user: {}
+    manage:jira-configuration: {}
+    storage:app: {}
+    report:personal-data: {}
+app:
+  runtime:
+    name: nodejs24.x
+  id: ari:cloud:ecosystem::app/34b87eaa-5a4a-4bab-ad83-e3a96b7b284c
+  rovo:
+    tag: arbbench
+    description: Investigate recorded Jira automation regression comparisons.
+    keywords:
+      - automation
+      - regression
+      - evidence

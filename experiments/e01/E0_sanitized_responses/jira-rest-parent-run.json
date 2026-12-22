@@ -1,0 +1,875 @@
+[
+  {
+    "step": "verify disposable parent",
+    "path": "/issue/E0TEST-2?fields=summary,issuetype,parent,status",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10001",
+      "key": "E0TEST-2",
+      "fields": {
+        "summary": "E0 relationship request A",
+        "issuetype": {
+          "id": "10001",
+          "name": "[System] Service request",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "name": "Waiting for support",
+          "id": "10002",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "verify disposable parent",
+    "path": "/issue/E0TEST-3?fields=summary,issuetype,parent,status",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10002",
+      "key": "E0TEST-3",
+      "fields": {
+        "summary": "E0 relationship request B",
+        "issuetype": {
+          "id": "10001",
+          "name": "[System] Service request",
+          "subtask": false,
+          "avatarId": 10300,
+          "hierarchyLevel": 0
+        },
+        "status": {
+          "name": "Waiting for support",
+          "id": "10002",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "create child under first parent",
+    "path": "/issue",
+    "method": "POST",
+    "status": 201,
+    "body": {
+      "id": "10003",
+      "key": "E0TEST-4"
+    }
+  },
+  {
+    "step": "before transition",
+    "path": "/issue/E0TEST-4?fields=summary,issuetype,parent,status",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10003",
+      "key": "E0TEST-4",
+      "fields": {
+        "summary": "E0 native parent action",
+        "issuetype": {
+          "id": "10005",
+          "name": "Sub-task",
+          "subtask": true,
+          "avatarId": 10316,
+          "hierarchyLevel": -1
+        },
+        "parent": {
+          "id": "10001",
+          "key": "E0TEST-2",
+          "fields": {
+            "summary": "E0 relationship request A",
+            "status": {
+              "name": "Waiting for support",
+              "id": "10002",
+              "statusCategory": {
+                "id": 4,
+                "key": "indeterminate",
+                "colorName": "yellow",
+                "name": "In Progress"
+              }
+            },
+            "priority": {
+              "name": "Medium",
+              "id": "3"
+            },
+            "issuetype": {
+              "id": "10001",
+              "name": "[System] Service request",
+              "subtask": false,
+              "avatarId": 10300,
+              "hierarchyLevel": 0
+            }
+          }
+        },
+        "status": {
+          "name": "Open",
+          "id": "1",
+          "statusCategory": {
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "available transitions",
+    "path": "/issue/E0TEST-4/transitions",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "expand": "transitions",
+      "transitions": [
+        {
+          "id": "41",
+          "name": "Pending",
+          "to": {
+            "name": "Pending",
+            "id": "10006",
+            "statusCategory": {
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "In Progress"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "isLooped": false
+        },
+        {
+          "id": "11",
+          "name": "Start progress",
+          "to": {
+            "name": "Work in progress",
+            "id": "10005",
+            "statusCategory": {
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "In Progress"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "isLooped": false
+        },
+        {
+          "id": "61",
+          "name": "Mark as done",
+          "to": {
+            "name": "Done",
+            "id": "10001",
+            "statusCategory": {
+              "id": 3,
+              "key": "done",
+              "colorName": "green",
+              "name": "Done"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "isLooped": false
+        }
+      ]
+    }
+  },
+  {
+    "step": "fixture changelog",
+    "path": "/issue/E0TEST-4/changelog?startAt=0&maxResults=100",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "maxResults": 100,
+      "startAt": 0,
+      "total": 0,
+      "isLast": true,
+      "values": []
+    }
+  },
+  {
+    "step": "fixture changelog",
+    "path": "/issue/E0TEST-2/changelog?startAt=0&maxResults=100",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "maxResults": 100,
+      "startAt": 0,
+      "total": 3,
+      "isLast": true,
+      "values": [
+        {
+          "id": "10004",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:39.217+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": null,
+              "fromString": null,
+              "to": "E0TEST-1",
+              "toString": "This work item relates to E0TEST-1"
+            }
+          ]
+        },
+        {
+          "id": "10007",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:44.989+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": "E0TEST-1",
+              "fromString": "This work item relates to E0TEST-1",
+              "to": null,
+              "toString": null
+            }
+          ]
+        },
+        {
+          "id": "10011",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:38:55.438+0530",
+          "items": [
+            {
+              "field": "Sub-task",
+              "fieldtype": "jira",
+              "fieldId": "subtask",
+              "from": null,
+              "fromString": null,
+              "to": "10003",
+              "toString": "E0TEST-4"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "step": "fixture changelog",
+    "path": "/issue/E0TEST-3/changelog?startAt=0&maxResults=100",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "maxResults": 100,
+      "startAt": 0,
+      "total": 1,
+      "isLast": true,
+      "values": [
+        {
+          "id": "10009",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:46.217+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": null,
+              "fromString": null,
+              "to": "E0TEST-1",
+              "toString": "This work item relates to E0TEST-1"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "step": "verify child",
+    "path": "/issue/E0TEST-4?fields=summary,issuetype,parent,status",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10003",
+      "key": "E0TEST-4",
+      "fields": {
+        "summary": "E0 native parent action",
+        "issuetype": {
+          "id": "10005",
+          "name": "Sub-task",
+          "subtask": true,
+          "avatarId": 10316,
+          "hierarchyLevel": -1
+        },
+        "parent": {
+          "id": "10001",
+          "key": "E0TEST-2",
+          "fields": {
+            "summary": "E0 relationship request A",
+            "status": {
+              "name": "Waiting for support",
+              "id": "10002",
+              "statusCategory": {
+                "id": 4,
+                "key": "indeterminate",
+                "colorName": "yellow",
+                "name": "In Progress"
+              }
+            },
+            "priority": {
+              "name": "Medium",
+              "id": "3"
+            },
+            "issuetype": {
+              "id": "10001",
+              "name": "[System] Service request",
+              "subtask": false,
+              "avatarId": 10300,
+              "hierarchyLevel": 0
+            }
+          }
+        },
+        "status": {
+          "name": "Open",
+          "id": "1",
+          "statusCategory": {
+            "id": 2,
+            "key": "new",
+            "colorName": "blue-gray",
+            "name": "To Do"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "inspect transition screen metadata",
+    "path": "/issue/E0TEST-4/transitions?expand=transitions.fields",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "expand": "transitions",
+      "transitions": [
+        {
+          "id": "41",
+          "name": "Pending",
+          "to": {
+            "name": "Pending",
+            "id": "10006",
+            "statusCategory": {
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "In Progress"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "fields": {
+            "issuelinks": {
+              "required": false,
+              "schema": {
+                "type": "array",
+                "items": "issuelinks",
+                "system": "issuelinks"
+              },
+              "name": "Linked Issues",
+              "key": "issuelinks",
+              "autoCompleteUrl": "https://api.atlassian.com/ex/jira/6d6d4532-0ffc-441d-b2b9-fe1e1d820d56/rest/api/3/issue/picker?currentProjectId=&showSubTaskParent=true&showSubTasks=true&currentIssueKey=E0TEST-4&query=",
+              "operations": [
+                "add",
+                "copy"
+              ]
+            },
+            "customfield_10054": {
+              "required": false,
+              "schema": {
+                "type": "option",
+                "custom": "com.atlassian.jira.plugin.system.customfieldtypes:select",
+                "customId": 10054
+              },
+              "name": "Pending reason",
+              "key": "customfield_10054",
+              "operations": [
+                "set"
+              ],
+              "allowedValues": [
+                {
+                  "value": "More info required",
+                  "id": "10028"
+                },
+                {
+                  "value": "Awaiting approval",
+                  "id": "10029"
+                },
+                {
+                  "value": "Waiting on vendor",
+                  "id": "10030"
+                },
+                {
+                  "value": "Pending on change request",
+                  "id": "10031"
+                }
+              ]
+            }
+          },
+          "isLooped": false
+        },
+        {
+          "id": "11",
+          "name": "Start progress",
+          "to": {
+            "name": "Work in progress",
+            "id": "10005",
+            "statusCategory": {
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "In Progress"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "fields": {
+            "assignee": {
+              "required": false,
+              "schema": {
+                "type": "user",
+                "system": "assignee"
+              },
+              "name": "Assignee",
+              "key": "assignee",
+              "autoCompleteUrl": "https://api.atlassian.com/ex/jira/6d6d4532-0ffc-441d-b2b9-fe1e1d820d56/rest/api/3/user/assignable/search?issueKey=E0TEST-4&query=",
+              "operations": [
+                "set"
+              ]
+            }
+          },
+          "isLooped": false
+        },
+        {
+          "id": "61",
+          "name": "Mark as done",
+          "to": {
+            "name": "Done",
+            "id": "10001",
+            "statusCategory": {
+              "id": 3,
+              "key": "done",
+              "colorName": "green",
+              "name": "Done"
+            }
+          },
+          "hasScreen": true,
+          "isGlobal": false,
+          "isInitial": false,
+          "isAvailable": true,
+          "isConditional": false,
+          "fields": {
+            "issuelinks": {
+              "required": false,
+              "schema": {
+                "type": "array",
+                "items": "issuelinks",
+                "system": "issuelinks"
+              },
+              "name": "Linked Issues",
+              "key": "issuelinks",
+              "autoCompleteUrl": "https://api.atlassian.com/ex/jira/6d6d4532-0ffc-441d-b2b9-fe1e1d820d56/rest/api/3/issue/picker?currentProjectId=&showSubTaskParent=true&showSubTasks=true&currentIssueKey=E0TEST-4&query=",
+              "operations": [
+                "add",
+                "copy"
+              ]
+            },
+            "resolution": {
+              "required": true,
+              "schema": {
+                "type": "resolution",
+                "system": "resolution"
+              },
+              "name": "Resolution",
+              "key": "resolution",
+              "operations": [
+                "set"
+              ],
+              "allowedValues": []
+            }
+          },
+          "isLooped": false
+        }
+      ]
+    }
+  },
+  {
+    "step": "transition child",
+    "path": "/issue/E0TEST-4/transitions",
+    "method": "POST",
+    "status": 204,
+    "body": null
+  },
+  {
+    "step": "after transition before reparent",
+    "path": "/issue/E0TEST-4?fields=summary,issuetype,parent,status",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10003",
+      "key": "E0TEST-4",
+      "fields": {
+        "summary": "E0 native parent action",
+        "issuetype": {
+          "id": "10005",
+          "name": "Sub-task",
+          "subtask": true,
+          "avatarId": 10316,
+          "hierarchyLevel": -1
+        },
+        "parent": {
+          "id": "10001",
+          "key": "E0TEST-2",
+          "fields": {
+            "summary": "E0 relationship request A",
+            "status": {
+              "name": "Waiting for support",
+              "id": "10002",
+              "statusCategory": {
+                "id": 4,
+                "key": "indeterminate",
+                "colorName": "yellow",
+                "name": "In Progress"
+              }
+            },
+            "priority": {
+              "name": "Medium",
+              "id": "3"
+            },
+            "issuetype": {
+              "id": "10001",
+              "name": "[System] Service request",
+              "subtask": false,
+              "avatarId": 10300,
+              "hierarchyLevel": 0
+            }
+          }
+        },
+        "status": {
+          "name": "Work in progress",
+          "id": "10005",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "set second parent",
+    "path": "/issue/E0TEST-4",
+    "method": "PUT",
+    "status": 204,
+    "body": null
+  },
+  {
+    "step": "after reparent",
+    "path": "/issue/E0TEST-4?fields=summary,issuetype,parent,status",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+      "id": "10003",
+      "key": "E0TEST-4",
+      "fields": {
+        "summary": "E0 native parent action",
+        "issuetype": {
+          "id": "10005",
+          "name": "Sub-task",
+          "subtask": true,
+          "avatarId": 10316,
+          "hierarchyLevel": -1
+        },
+        "parent": {
+          "id": "10002",
+          "key": "E0TEST-3",
+          "fields": {
+            "summary": "E0 relationship request B",
+            "status": {
+              "name": "Waiting for support",
+              "id": "10002",
+              "statusCategory": {
+                "id": 4,
+                "key": "indeterminate",
+                "colorName": "yellow",
+                "name": "In Progress"
+              }
+            },
+            "priority": {
+              "name": "Medium",
+              "id": "3"
+            },
+            "issuetype": {
+              "id": "10001",
+              "name": "[System] Service request",
+              "subtask": false,
+              "avatarId": 10300,
+              "hierarchyLevel": 0
+            }
+          }
+        },
+        "status": {
+          "name": "Work in progress",
+          "id": "10005",
+          "statusCategory": {
+            "id": 4,
+            "key": "indeterminate",
+            "colorName": "yellow",
+            "name": "In Progress"
+          }
+        }
+      }
+    }
+  },
+  {
+    "step": "final fixture changelog",
+    "path": "/issue/E0TEST-4/changelog?startAt=0&maxResults=100",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "maxResults": 100,
+      "startAt": 0,
+      "total": 2,
+      "isLast": true,
+      "values": [
+        {
+          "id": "10013",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:39:27.930+0530",
+          "items": [
+            {
+              "field": "status",
+              "fieldtype": "jira",
+              "fieldId": "status",
+              "from": "1",
+              "fromString": "Open",
+              "to": "10005",
+              "toString": "Work in progress"
+            }
+          ]
+        },
+        {
+          "id": "10016",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:39:29.948+0530",
+          "items": [
+            {
+              "field": "IssueParentAssociation",
+              "fieldtype": "jira",
+              "from": "10001",
+              "fromString": "E0TEST-2",
+              "to": "10002",
+              "toString": "E0TEST-3"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "step": "final fixture changelog",
+    "path": "/issue/E0TEST-2/changelog?startAt=0&maxResults=100",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "maxResults": 100,
+      "startAt": 0,
+      "total": 4,
+      "isLast": true,
+      "values": [
+        {
+          "id": "10004",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:39.217+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": null,
+              "fromString": null,
+              "to": "E0TEST-1",
+              "toString": "This work item relates to E0TEST-1"
+            }
+          ]
+        },
+        {
+          "id": "10007",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:44.989+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": "E0TEST-1",
+              "fromString": "This work item relates to E0TEST-1",
+              "to": null,
+              "toString": null
+            }
+          ]
+        },
+        {
+          "id": "10011",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:38:55.438+0530",
+          "items": [
+            {
+              "field": "Sub-task",
+              "fieldtype": "jira",
+              "fieldId": "subtask",
+              "from": null,
+              "fromString": null,
+              "to": "10003",
+              "toString": "E0TEST-4"
+            }
+          ]
+        },
+        {
+          "id": "10015",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:39:29.934+0530",
+          "items": [
+            {
+              "field": "Sub-task",
+              "fieldtype": "jira",
+              "fieldId": "subtask",
+              "from": "10003",
+              "fromString": "E0TEST-4",
+              "to": null,
+              "toString": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "step": "final fixture changelog",
+    "path": "/issue/E0TEST-3/changelog?startAt=0&maxResults=100",
+    "method": "GET",
+    "status": 200,
+    "body": {
+      "maxResults": 100,
+      "startAt": 0,
+      "total": 2,
+      "isLast": true,
+      "values": [
+        {
+          "id": "10009",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:35:46.217+0530",
+          "items": [
+            {
+              "field": "Link",
+              "fieldtype": "jira",
+              "from": null,
+              "fromString": null,
+              "to": "E0TEST-1",
+              "toString": "This work item relates to E0TEST-1"
+            }
+          ]
+        },
+        {
+          "id": "10014",
+          "author": {
+            "accountId": "actor-4efe482e709031685c23e004",
+            "active": true,
+            "accountType": "atlassian"
+          },
+          "created": "2026-12-05T20:39:29.922+0530",
+          "items": [
+            {
+              "field": "Sub-task",
+              "fieldtype": "jira",
+              "fieldId": "subtask",
+              "from": null,
+              "fromString": null,
+              "to": "10003",
+              "toString": "E0TEST-4"
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

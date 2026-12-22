@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Kolkata",
+  "source": "Browser packet and correlated Forge development logs",
+  "site": "one-atlas-yeam.atlassian.net",
+  "environment": "b2a-demo",
+  "version": "2.3.0",
+  "project": "MOBL",
+  "client": "MCP Inspector 2.13.0",
+  "preliminaryAttempt": {
+    "enabledAt": "16:42:02",
+    "oauthPromptAt": "16:42:36",
+    "restoredDisabledAt": "16:44:48",
+    "grantCreated": false
+  },
+  "enabledAt": "16:50:27",
+  "oauth": {
+    "acceptedAt": "16:50:30",
+    "consentLabels": [
+      "Read",
+      "Write",
+      "Search"
+    ]
+  },
+  "tools": [
+    "b2a-discover-suite_b2a-demo",
+    "b2a-get-comparison_b2a-demo"
+  ],
+  "comparison": {
+    "id": "60d2f760-bcfe-4cd6-94a3-dc2bcd16b187",
+    "reportedClassification": "observed-regression",
+    "provenance": "synthetic"
+  },
+  "calls": [
+    {
+      "at": "16:51:18",
+      "case": "suite discovery",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-discover-suite",
+        "traceId": "96c26e3b-2622-4de6-9e1b-79046bf535cb",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.3.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": true,
+        "status": "ok",
+        "reason": "retrieved"
+      }
+    },
+    {
+      "at": "16:51:41",
+      "case": "pinned comparison",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "5dc01181-cf1f-4634-9c1e-9ad895dd24c1",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.3.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": true,
+        "status": "ok",
+        "reason": "retrieved"
+      }
+    },
+    {
+      "at": "16:51:55",
+      "case": "fabricated comparison ID",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "6019ea8e-bcca-41a8-99b0-441d8b9a877b",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.3.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": true,
+        "status": "missing",
+        "reason": "record_unavailable"
+      }
+    },
+    {
+      "at": "16:52:22",
+      "case": "established session after disable",
+      "forge": {
+        "event": "b2a-action",
+        "operation": "b2a-get-comparison",
+        "traceId": "a8556abb-d9c1-48e4-8809-cab99f4de22c",
+        "userContextPresent": false,
+        "principalContextPresent": true,
+        "installationContextPresent": true,
+        "appVersion": "2.3.0",
+        "jira": {
+          "identityStatus": 200,
+          "identityMatches": true,
+          "permissionStatus": 200,
+          "decision": "allowed"
+        },
+        "fixtureOwnerMatches": true,
+        "status": "missing",
+        "reason": "record_unavailable"
+      }
+    }
+  ],
+  "cleanup": {
+    "externalExposure": "Disabled",
+    "disabledAt": "16:52:13",
+    "inspectorGrantRemovedAt": "16:53:45",
+    "separateB2AGrantListed": false,
+    "existingSessionAfterGrantRemoval": {
+      "at": "16:54:36",
+      "observed": "Atlassian requested authorization again",
+      "handlerResponseObserved": false
+    },
+    "freshSessionAfterGrantRemoval": {
+      "at": "16:55:25",
+      "observed": "Atlassian required OAuth before listing",
+      "grantAccepted": false
+    }
+  }
+}

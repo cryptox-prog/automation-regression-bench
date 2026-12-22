@@ -1,0 +1,198 @@
+{
+  "source": "Read-only Jira issue and changelog cross-check",
+  "capturedAt": "2026-12-09T11:11:09.463Z",
+  "fixtures": [
+    {
+      "key": "E1A-34",
+      "runId": "3c8b6f2f-5ba2-4d3f-bd9a-3760f390454d",
+      "http": {
+        "issue": 200,
+        "history": 200
+      },
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "10009",
+        "review": "10032",
+        "priority": "4",
+        "dueDate": null
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10135",
+          "at": "2026-12-09T15:00:00.446+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "priority",
+              "from": "3",
+              "to": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E1A-35",
+      "runId": "d6e2cdff-4667-4b85-9c6b-85ad0aaefb67",
+      "http": {
+        "issue": 200,
+        "history": 200
+      },
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "10009",
+        "review": "10033",
+        "priority": "3",
+        "dueDate": null
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10137",
+          "at": "2026-12-09T15:01:49.434+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "customfield_10058",
+              "from": "10032",
+              "to": "10033"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E1A-36",
+      "runId": "eb1182c9-ad4e-4c25-9427-cd3432104209",
+      "http": {
+        "issue": 200,
+        "history": 200
+      },
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "10009",
+        "review": "10032",
+        "priority": "4",
+        "dueDate": null
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10139",
+          "at": "2026-12-09T15:19:06.251+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "priority",
+              "from": "3",
+              "to": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E1A-37",
+      "runId": "4326acd1-70b7-453f-acf2-53671aba963f",
+      "http": {
+        "issue": 200,
+        "history": 200
+      },
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "10009",
+        "review": "10033",
+        "priority": "3",
+        "dueDate": null
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10141",
+          "at": "2026-12-09T15:20:45.500+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "customfield_10058",
+              "from": "10032",
+              "to": "10033"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E1A-38",
+      "runId": "e12e21b6-f0e6-4a8a-b586-90616b85365f",
+      "http": {
+        "issue": 200,
+        "history": 200
+      },
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "10001",
+        "review": "10032",
+        "priority": "4",
+        "dueDate": null
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10143",
+          "at": "2026-12-09T15:28:51.409+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "priority",
+              "from": "3",
+              "to": "4"
+            }
+          ]
+        },
+        {
+          "id": "10144",
+          "at": "2026-12-09T15:28:53.720+0530",
+          "actor": "Automation for Jira",
+          "changes": [
+            {
+              "field": "status",
+              "from": "10009",
+              "to": "10001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "E1A-39",
+      "runId": "cd3d6bed-a9fa-49ec-827d-082cb9251fe3",
+      "http": {
+        "issue": 200,
+        "history": 200
+      },
+      "fixtureIdentityMatches": true,
+      "state": {
+        "status": "10009",
+        "review": "10033",
+        "priority": "3",
+        "dueDate": null
+      },
+      "historyComplete": true,
+      "history": [
+        {
+          "id": "10146",
+          "at": "2026-12-09T15:29:30.504+0530",
+          "actor": "other actor",
+          "changes": [
+            {
+              "field": "customfield_10058",
+              "from": "10032",
+              "to": "10033"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

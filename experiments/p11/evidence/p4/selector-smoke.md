@@ -1,0 +1,3 @@
+# Local browser verification, 18 December 2026
+
+Chromium rendered the final app entrypoint with a mocked Forge listing and comparison based on the historical E1A receipt. The listed runs included the real revision fingerprints, labels and an identical synthetic suite pin. Importing the genuine sanitized pair showed the removed Review condition. Compare displayed labelled baseline/candidate options and the single matching-pair shortcut. Clicking it invoked the expected ordered mock comparison and showed the structural association and the matching scenario suggestion. Actual staging 3.2.0 selector review remains to be completed.

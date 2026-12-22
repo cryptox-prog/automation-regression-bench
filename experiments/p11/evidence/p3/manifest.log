@@ -1,0 +1,12 @@
+{
+  "success": false,
+  "errors": [
+    {
+      "message": "app should NOT have additional property 'rovo'",
+      "reference": "valid-document-required",
+      "level": "error",
+      "line": 86,
+      "column": 14
+    }
+  ]
+}

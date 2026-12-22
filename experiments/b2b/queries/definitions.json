@@ -1,0 +1,46 @@
+[
+  {
+    "name": "b2b-issue-team-v2",
+    "cypher": "MATCH (team:AtlassianTeam)-[:atlassian_team_assigned_jira_work_item]->(issue:JiraWorkItem {ari: $id}) RETURN DISTINCT team",
+    "paramsSchema": [
+      {
+        "name": "id",
+        "type": "ARI",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "b2b-team-space-v2",
+    "cypher": "MATCH (team:AtlassianTeam {ari: $id})-[:atlassian_team_links_space_entity]->(space:ConfluenceSpace) RETURN DISTINCT space",
+    "paramsSchema": [
+      {
+        "name": "id",
+        "type": "ARI",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "b2b-space-page-v2",
+    "cypher": "MATCH (space:ConfluenceSpace {ari: $id})-[:confluence_space_has_confluence_page]->(page:ConfluencePage) RETURN DISTINCT page",
+    "paramsSchema": [
+      {
+        "name": "id",
+        "type": "ARI",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "b2b-project-space",
+    "cypher": "MATCH (issue:JiraWorkItem {ari: $id})<-[:jira_space_has_jira_work_item]-(project:JiraSpace)<-[:confluence_space_links_jira_space]-(space:ConfluenceSpace) RETURN DISTINCT project, space",
+    "paramsSchema": [
+      {
+        "name": "id",
+        "type": "ARI",
+        "required": true
+      }
+    ]
+  }
+]
